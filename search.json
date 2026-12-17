@@ -46,7 +46,7 @@
     "href": "p/index.html#unidades",
     "title": "Probabilidad",
     "section": "Unidades",
-    "text": "Unidades\n\nP-01Eventos, probabilidad condicional, independencia y variables aleatoriasGrimmett–Stirzaker, caps. 1 y 20 de 25 · sin empezar · etapa 1lecturaejercicios\nP-02Variables aleatorias discretasGrimmett–Stirzaker, cap. 30 de 25 · sin empezar · etapa 1lecturaejercicios\nP-03Variables aleatorias continuasGrimmett–Stirzaker, cap. 40 de 25 · sin empezar · etapa 2lecturaejercicios\nP-04Funciones generatrices y característicasGrimmett–Stirzaker, cap. 5por armar · etapa 2\nP-05Convergencia de variables aleatoriasGrimmett–Stirzaker, cap. 7por armar · etapa 2\nP-06Fundamentos de la probabilidad con medidaLe Gall, cap. 8por armar · etapa 3\nP-07IndependenciaLe Gall, cap. 9por armar · etapa 3\nP-08Convergencia: leyes de grandes números y TCLLe Gall, cap. 10por armar · etapa 3\nP-09Esperanza condicionalLe Gall, cap. 11por armar · etapa 3"
+    "text": "Unidades\n\nP-01Eventos, probabilidad condicional, independencia y variables aleatoriasGrimmett–Stirzaker, caps. 1 y 20 de 25 · sin empezar · etapa 1claseslecturaejercicios\nP-02Variables aleatorias discretasGrimmett–Stirzaker, cap. 30 de 25 · sin empezar · etapa 1lecturaejercicios\nP-03Variables aleatorias continuasGrimmett–Stirzaker, cap. 40 de 25 · sin empezar · etapa 2lecturaejercicios\nP-04Funciones generatrices y característicasGrimmett–Stirzaker, cap. 5por armar · etapa 2\nP-05Convergencia de variables aleatoriasGrimmett–Stirzaker, cap. 7por armar · etapa 2\nP-06Fundamentos de la probabilidad con medidaLe Gall, cap. 8por armar · etapa 3\nP-07IndependenciaLe Gall, cap. 9por armar · etapa 3\nP-08Convergencia: leyes de grandes números y TCLLe Gall, cap. 10por armar · etapa 3\nP-09Esperanza condicionalLe Gall, cap. 11por armar · etapa 3"
   },
   {
     "objectID": "p/index.html#guía-de-ejercicios",
@@ -151,7 +151,7 @@
     "href": "m/index.html#unidades",
     "title": "Medida",
     "section": "Unidades",
-    "text": "Unidades\n\nM-01Espacios medibles, medidas y funciones mediblesLe Gall, cap. 10 de 27 · sin empezar · etapa 1lecturaejercicios\nM-02La integral y los teoremas de convergenciaLe Gall, cap. 20 de 24 · sin empezar · etapa 1lecturaejercicios\nM-03Construcción de medidas; la medida de LebesgueLe Gall, cap. 30 de 25 · sin empezar · etapa 1lecturaejercicios\nM-04Espacios LpLe Gall, cap. 40 de 23 · sin empezar · etapa 2lecturaejercicios\nM-05Medidas producto y FubiniLe Gall, cap. 5por armar · etapa 2\nM-06Medidas con signo y Radon–NikodymLe Gall, cap. 6por armar · etapa 2\nM-07Cambio de variables en mathbb RdLe Gall, cap. 7por armar · etapa 2"
+    "text": "Unidades\n\nM-01Espacios medibles, medidas y funciones mediblesLe Gall, cap. 10 de 27 · sin empezar · etapa 1claseslecturaejercicios\nM-02La integral y los teoremas de convergenciaLe Gall, cap. 20 de 24 · sin empezar · etapa 1lecturaejercicios\nM-03Construcción de medidas; la medida de LebesgueLe Gall, cap. 30 de 25 · sin empezar · etapa 1lecturaejercicios\nM-04Espacios LpLe Gall, cap. 40 de 23 · sin empezar · etapa 2lecturaejercicios\nM-05Medidas producto y FubiniLe Gall, cap. 5por armar · etapa 2\nM-06Medidas con signo y Radon–NikodymLe Gall, cap. 6por armar · etapa 2\nM-07Cambio de variables en mathbb RdLe Gall, cap. 7por armar · etapa 2"
   },
   {
     "objectID": "m/index.html#guía-de-ejercicios",
