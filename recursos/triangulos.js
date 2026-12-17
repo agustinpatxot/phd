@@ -85,11 +85,13 @@
     const grillaDiv = document.createElement("div");
     grillaDiv.className = "sim-grilla";
     raiz.appendChild(grillaDiv);
-    const W = 300, H = 300, CX = W / 2, CY = 156, RAD = 124;
+    const W = 300, H = 312, CX = W / 2, CY = 170, RAD = 124;
     const svgE = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "El triángulo geodésico, con vértices que se arrastran" }, grillaDiv);
     svgE.style.touchAction = "none";
+    svgE.style.userSelect = "none";
     const GW = 560, GH = 270;
     const svgG = el("svg", { viewBox: `0 0 ${GW} ${GH}`, role: "img", "aria-label": "El triángulo de comparación en el plano y la distancia de z a x_t contra la de comparación" }, grillaDiv);
+    svgG.style.userSelect = "none";
 
     const pie = document.createElement("div");
     raiz.appendChild(pie);
