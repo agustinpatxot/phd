@@ -26,7 +26,26 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -44,7 +63,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-f78e77189fd14508039200815f341496.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-1aabccc249a6154cf0f03bd4fccafe4a.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-04fb2b5d607964466fea504198423d54.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -161,10 +180,6 @@ window.Quarto = {
 <span class="menu-text">Lecturas</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./encuentros/index.html"> 
-<span class="menu-text">Encuentros</span></a>
-  </li>  
-  <li class="nav-item">
     <a class="nav-link" href="./simulaciones.html"> 
 <span class="menu-text">Simulaciones</span></a>
   </li>  
@@ -197,14 +212,14 @@ window.Quarto = {
 
 
 
-<div class="portada-cabeza ancho"><div><p class="eyebrow">Medias de Fréchet · doctorado en matemática · FCEN–UBA</p><h1>Cuando el baricentro <em>no</em> es único</h1><p class="bajada">Acá llevo el doctorado como si fuera una materia. Qué estoy leyendo, qué ejercicios hice y por dónde sigue el recorrido.</p></div><dl class="datos"><dt>Para arrancar</dt><dd>G-01 · G-02 · L-01 · L-02</dd><dt>Próximo encuentro</dt><dd>primer control · a definir</dd><dt>Ejercicios hechos</dt><dd>0 de 232</dd></dl></div>
+<div class="portada-cabeza ancho"><div><p class="eyebrow">Medias de Fréchet · doctorado en matemática · FCEN–UBA</p><h1>Cuando el baricentro <em>no</em> es único</h1><p class="bajada"></p></div><dl class="datos"><dt>Para arrancar</dt><dd>G-01 · G-02 · L-01 · L-02</dd><dt>Próximo encuentro</dt><dd>primer control · a definir</dd><dt>Ejercicios hechos</dt><dd>0 de 251</dd></dl></div>
 <nav class="secciones ancho" aria-label="Secciones"><div class="ejes">
-<a class="eje" href="m/index.html"><span class="rotulo">M</span><span class="nombre">Medida</span><span class="unidad">M-01 · Espacios medibles, medidas y funciones medibles</span><div class="avance" role="img" aria-label="0 de 99"><span style="width:0%"></span></div><span class="cuenta">0 de 99 ejercicios</span></a>
-<a class="eje" href="p/index.html"><span class="rotulo">P</span><span class="nombre">Probabilidad</span><span class="unidad">P-01 · Eventos, probabilidad condicional, independencia y variables aleatorias</span><div class="avance" role="img" aria-label="0 de 75"><span style="width:0%"></span></div><span class="cuenta">0 de 75 ejercicios</span></a>
-<a class="eje" href="g/index.html"><span class="rotulo">G</span><span class="nombre">Geometría métrica</span><span class="unidad">G-01 · Espacios métricos, a la manera de la geometría métrica</span><div class="avance" role="img" aria-label="0 de 43"><span style="width:0%"></span></div><span class="cuenta">0 de 43 ejercicios</span></a>
-<a class="eje" href="l/index.html"><span class="rotulo">L</span><span class="nombre">Lecturas</span><span class="unidad">L-01 · Espacios geodésicos y funciones convexas (Sturm 2003, §1)</span><div class="avance" role="img" aria-label="0 de 15"><span style="width:0%"></span></div><span class="cuenta">0 de 15 ejercicios</span></a>
+<a class="eje" href="m/index.html"><span class="rotulo">M</span><span class="nombre">Medida</span><span class="unidad">M-01 · Espacios medibles, medidas y funciones medibles</span><div class="avance" role="img" aria-label="0 de 107"><span style="width:0%"></span></div><span class="cuenta">0 de 107 ejercicios</span></a>
+<a class="eje" href="p/index.html"><span class="rotulo">P</span><span class="nombre">Probabilidad</span><span class="unidad">P-01 · Eventos, probabilidad condicional, independencia y variables aleatorias</span><div class="avance" role="img" aria-label="0 de 79"><span style="width:0%"></span></div><span class="cuenta">0 de 79 ejercicios</span></a>
+<a class="eje" href="g/index.html"><span class="rotulo">G</span><span class="nombre">Geometría métrica</span><span class="unidad">G-01 · Espacios métricos, a la manera de la geometría métrica</span><div class="avance" role="img" aria-label="0 de 47"><span style="width:0%"></span></div><span class="cuenta">0 de 47 ejercicios</span></a>
+<a class="eje" href="l/index.html"><span class="rotulo">L</span><span class="nombre">Lecturas</span><span class="unidad">L-01 · Espacios geodésicos y funciones convexas (Sturm 2003, §1)</span><div class="avance" role="img" aria-label="0 de 18"><span style="width:0%"></span></div><span class="cuenta">0 de 18 ejercicios</span></a>
 </div>
-<div class="accesos"><a href="trayecto.html">Trayecto</a><a href="encuentros/index.html">Encuentros</a><a href="simulaciones.html">Simulaciones</a><a href="biblioteca/index.html">Biblioteca</a></div></nav>
+<div class="accesos"><a href="trayecto.html">Trayecto</a><a href="simulaciones.html">Simulaciones</a><a href="biblioteca/index.html">Biblioteca</a></div></nav>
 <div class="portada-figura ancho">
 <div class="sim-frechet" data-modo="portada"></div>
 <script src="recursos/frechet.js"></script>
@@ -212,32 +227,33 @@ window.Quarto = {
 </div>
 <div class="portada-cuerpo ancho">
 <div class="texto">
-<section id="el-tema" class="level2">
-<h2 data-anchor-id="el-tema">El tema</h2>
-<p>Dado un espacio métrico <span class="math inline">(X,d)</span> y una probabilidad <span class="math inline">P</span> sobre <span class="math inline">X</span>, el baricentro de <span class="math inline">P</span> es el punto que minimiza <span class="math inline">F(x)=\int d(x,y)^2\,dP(y)</span>. En <span class="math inline">\mathbb R^n</span> es la esperanza; en un espacio métrico cualquiera puede haber varios, y en el círculo, en la esfera o en espacios de Wasserstein eso es lo habitual.</p>
-<p>Si el baricentro es uno solo, el de la muestra converge a él: lo probaron Ziezold, Bhattacharya–Patrangenaru y Sturm. Si hay varios, se sabe que el de la muestra termina cerca del conjunto de baricentros, pero no cómo se reparte entre ellos. Esa es la pregunta del plan.</p>
+<section id="resumen" class="level2">
+<h2 data-anchor-id="resumen">Resumen</h2>
+<p>Dado un espacio métrico <span class="math inline">(X,d)</span> y una medida de probabilidad <span class="math inline">P</span> sobre <span class="math inline">X</span>, el baricentro de <span class="math inline">P</span> <span class="citation" data-cites="frechet1948 bhattacharya2003">(<a href="#ref-frechet1948" role="doc-biblioref">Fréchet 1948</a>; <a href="#ref-bhattacharya2003" role="doc-biblioref">Bhattacharya y Patrangenaru 2003</a>, Def. 2.1, p.&nbsp;4)</span> es el punto que minimiza</p>
+<p><span class="math display">F(x)=\int_X d(x,y)^2\,dP(y).</span></p>
+<p>En <span class="math inline">\mathbb R^n</span>, el baricentro es único y es la esperanza <span class="citation" data-cites="sturm2003">(<a href="#ref-sturm2003" role="doc-biblioref">Sturm 2003</a>, Prop. 5.4)</span>. En un espacio métrico arbitrario, en cambio, la unicidad no está garantizada. Este es el caso, por ejemplo, del círculo <span class="citation" data-cites="bhattacharya2003">(<a href="#ref-bhattacharya2003" role="doc-biblioref">Bhattacharya y Patrangenaru 2003</a>, Obs. 2.6, p.&nbsp;11)</span>, la esfera <span class="citation" data-cites="bhattacharya2003">(<a href="#ref-bhattacharya2003" role="doc-biblioref">Bhattacharya y Patrangenaru 2003</a>, Ej. 2.2, pp.&nbsp;7–8)</span> o en espacios de Wasserstein.</p>
+<p>Cuando el baricentro es único, Ziezold <span class="citation" data-cites="ziezold1977">(<a href="#ref-ziezold1977" role="doc-biblioref">1977</a>)</span>, Bhattacharya–Patrangenaru <span class="citation" data-cites="bhattacharya2003">(<a href="#ref-bhattacharya2003" role="doc-biblioref">2003</a>, Teo. 2.3, p.&nbsp;8)</span> y Sturm <span class="citation" data-cites="sturm2003">(<a href="#ref-sturm2003" role="doc-biblioref">2003</a>, Prop. 6.6)</span> probaron que el baricentro empírico converge a él. En ausencia de unicidad, se sabe que el empírico termina cerca del conjunto de baricentros <span class="citation" data-cites="bhattacharya2003 evans2024">(<a href="#ref-bhattacharya2003" role="doc-biblioref">Bhattacharya y Patrangenaru 2003</a>, Teo. 2.3(a), p.&nbsp;8; <a href="#ref-evans2024" role="doc-biblioref">Evans y Jaffe 2024</a>, Cor. 4.5)</span>, pero no cómo se reparte entre ellos. Ésta es la pregunta que queremos responder.</p>
 </section>
-<section id="cómo-estudio" class="level2">
-<h2 data-anchor-id="cómo-estudio">Cómo estudio</h2>
+<section id="organización-de-la-página" class="level2">
+<h2 data-anchor-id="organización-de-la-página">Organización de la página</h2>
 <p>Los primeros meses son de formación. Lo organizo como una materia, en los cuatro ejes de arriba, cada uno con su libro de base. Cada unidad tiene una guía de lectura y un tablero de ejercicios, y cada eje, una guía con todos los enunciados.</p>
-<p>Hasta rendir Cálculo Avanzado, a fines de febrero, le dedico unas diez horas por semana. Después, más. En abril empiezo Análisis Real en el DM.</p>
 <p>El orden de las unidades y en qué etapa va cada una está en el <a href="./trayecto.html">trayecto</a>.</p>
 </section>
 <section id="datos" class="level2">
 <h2 data-anchor-id="datos">Datos</h2>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
+<col style="width: 10%">
+<col style="width: 89%">
 </colgroup>
 <tbody>
 <tr class="odd">
 <td>Director</td>
-<td>Pablo</td>
+<td>Pablo Groisman (UBA)</td>
 </tr>
 <tr class="even">
 <td>Codirector</td>
-<td>Sergio</td>
+<td>Sergio I. López (UNAM)</td>
 </tr>
 <tr class="odd">
 <td>Lugar</td>
@@ -253,7 +269,27 @@ window.Quarto = {
 </tr>
 </tbody>
 </table>
-<p>Con Pablo y Sergio nos juntamos cada tanto a ver cómo va. Lo que preparo para cada encuentro y lo que se decide queda en <a href="./encuentros/index.html">Encuentros</a>.</p>
+<p>Con Pablo y Sergio nos juntamos cada tanto a ver cómo va. Lo que preparo para cada encuentro y lo que se decide queda en Encuentros.</p>
+</section>
+<section id="referencias" class="level2">
+<h2 data-anchor-id="referencias">Referencias</h2>
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-bhattacharya2003" class="csl-entry" role="listitem">
+Bhattacharya, Rabi, y Vic Patrangenaru. 2003. <span>«Large sample theory of intrinsic and extrinsic sample means on manifolds <span>I</span>»</span>. <em>The Annals of Statistics</em> 31 (1): 1-29.
+</div>
+<div id="ref-evans2024" class="csl-entry" role="listitem">
+Evans, Steven N., y Adam Quinn Jaffe. 2024. <span>«Limit theorems for <span>Fréchet</span> mean sets»</span>. <em>Bernoulli</em> 30 (1): 419-47.
+</div>
+<div id="ref-frechet1948" class="csl-entry" role="listitem">
+Fréchet, Maurice. 1948. <span>«Les éléments aléatoires de nature quelconque dans un espace distancié»</span>. <em>Annales de l’Institut Henri Poincaré</em> 10: 215-310.
+</div>
+<div id="ref-sturm2003" class="csl-entry" role="listitem">
+Sturm, Karl-Theodor. 2003. <span>«Probability measures on metric spaces of nonpositive curvature»</span>. <em>Contemporary Mathematics</em> 338: 357-90.
+</div>
+<div id="ref-ziezold1977" class="csl-entry" role="listitem">
+Ziezold, Herbert. 1977. <span>«On expected figures and a strong law of large numbers for random elements in quasi-metric spaces»</span>. <em>Transactions of the Seventh Prague Conference on Information Theory, Statistical Decision Functions, Random Processes</em>, 591-602.
+</div>
+</div>
 </section>
 </div>
 </div>

@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Trayecto, de diciembre de 2026 a abril de 2027 – Medias de Fréchet</title>
+<title>Trayecto – Medias de Fréchet</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -44,7 +44,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-f78e77189fd14508039200815f341496.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-d998d25e5a03bea54fd11244c8a7b592.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-c741e557c8d39939bbaba4287d2fd495.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -77,53 +77,10 @@ ul.task-list li input[type="checkbox"] {
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Instrument+Serif:ital@0;1&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;display=swap" rel="stylesheet">
 <meta name="robots" content="noindex, nofollow">
 
-  <script>window.backupDefine = window.define; window.define = undefined;</script><script src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
-  <script>document.addEventListener("DOMContentLoaded", function () {
- var mathElements = document.getElementsByClassName("math");
- var macros = [];
- for (var i = 0; i < mathElements.length; i++) {
-  var texText = mathElements[i].firstChild;
-  if (mathElements[i].tagName == "SPAN") {
-   katex.render(texText.data, mathElements[i], {
-    displayMode: mathElements[i].classList.contains('display'),
-    throwOnError: false,
-    macros: macros,
-    fleqn: false
-   });
-}}});
-  </script>
-  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.css">
-
-<script type="text/javascript">
-const typesetMath = (el) => {
-  if (window.MathJax) {
-    // MathJax Typeset
-    window.MathJax.typeset([el]);
-  } else if (window.katex) {
-    // KaTeX Render
-    var mathElements = el.getElementsByClassName("math");
-    var macros = [];
-    for (var i = 0; i < mathElements.length; i++) {
-      var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
-        window.katex.render(texText.data, mathElements[i], {
-          displayMode: mathElements[i].classList.contains('display'),
-          throwOnError: false,
-          macros: macros,
-          fleqn: false
-        });
-      }
-    }
-  }
-}
-window.Quarto = {
-  typesetMath
-};
-</script>
 
 </head>
 
-<body class="floating nav-fixed quarto-light">
+<body class="floating nav-fixed fullcontent quarto-light">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -161,10 +118,6 @@ window.Quarto = {
 <span class="menu-text">Lecturas</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./encuentros/index.html"> 
-<span class="menu-text">Encuentros</span></a>
-  </li>  
-  <li class="nav-item">
     <a class="nav-link" href="./simulaciones.html"> 
 <span class="menu-text">Simulaciones</span></a>
   </li>  
@@ -183,448 +136,29 @@ window.Quarto = {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
-    <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">En esta página</h2>
-   
-  <ul>
-  <li><a href="#etapas" id="toc-etapas" class="nav-link active" data-scroll-target="#etapas">Etapas</a></li>
-  <li><a href="#etapa-1-semana-por-semana" id="toc-etapa-1-semana-por-semana" class="nav-link" data-scroll-target="#etapa-1-semana-por-semana">Etapa 1, semana por semana</a></li>
-  <li><a href="#trayecto" id="toc-trayecto" class="nav-link" data-scroll-target="#trayecto">Trayecto</a>
-  <ul class="collapse">
-  <li><a href="#m-medida" id="toc-m-medida" class="nav-link" data-scroll-target="#m-medida">M · Medida</a></li>
-  <li><a href="#p-probabilidad" id="toc-p-probabilidad" class="nav-link" data-scroll-target="#p-probabilidad">P · Probabilidad</a></li>
-  <li><a href="#g-geometría-métrica" id="toc-g-geometría-métrica" class="nav-link" data-scroll-target="#g-geometría-métrica">G · Geometría métrica</a></li>
-  <li><a href="#l-lecturas" id="toc-l-lecturas" class="nav-link" data-scroll-target="#l-lecturas">L · Lecturas</a></li>
-  </ul></li>
-  <li><a href="#encuentros" id="toc-encuentros" class="nav-link" data-scroll-target="#encuentros">Encuentros</a></li>
-  </ul>
-</nav>
+    
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-    </div>
+    
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Trayecto, de diciembre de 2026 a abril de 2027</h1>
+<h1 class="title">Trayecto</h1>
 </div>
 </header>
 
 
 
-<p><strong>Dónde estamos:</strong> las nueve unidades de la etapa 1 están armadas (17/12/2026), cada una con su lectura y su tablero. De la etapa 2 ya están armadas M-04 y P-03. De la bibliografía faltan Ziezold, Billingsley y Schötz, que no frenan nada.</p>
-<p><strong>Ritmo:</strong> ~10 h/semana hasta rendir Cálculo Avanzado, más después. Cada eje tiene su día: el <strong>lunes M</strong> (~3 h), el <strong>martes P</strong> (~3 h), y el <strong>jueves y el viernes el bloque G·L</strong> (~2 h cada día). Ese día toca la próxima clase pendiente (<code>Unidades/&lt;U&gt;/clases.md</code>), sin fechas: si una semana no llego, no se corre nada. El bloque G·L sigue el orden G-01, L-01, G-02, L-02, porque se encadenan. Los tiempos se ajustan en cada encuentro.</p>
-<div class="recorrido" style="--etapas:3"><div class="rc-eje"></div><div class="rc-etapa"><span class="eyebrow">Etapa 1</span>21/12/2026 a 26/2/2027</div><div class="rc-etapa"><span class="eyebrow">Etapa 2</span>marzo de 2027</div><div class="rc-etapa"><span class="eyebrow">Etapa 3</span>desde abril de 2027</div><div class="rc-eje"><span class="eyebrow">M</span>Medida</div><div class="rc-celda"><a class="estacion sin-empezar" href="m/M-01-lectura.html" title="Espacios medibles, medidas y funciones medibles · sin empezar"><span class="punto"></span><span class="cod">M-01</span></a><a class="estacion sin-empezar" href="m/M-02-lectura.html" title="La integral y los teoremas de convergencia · sin empezar"><span class="punto"></span><span class="cod">M-02</span></a><a class="estacion sin-empezar" href="m/M-03-lectura.html" title="Construcción de medidas; la medida de Lebesgue · sin empezar"><span class="punto"></span><span class="cod">M-03</span></a></div><div class="rc-celda"><a class="estacion sin-empezar" href="m/M-04-lectura.html" title="Espacios L<sup>p</sup> · sin empezar"><span class="punto"></span><span class="cod">M-04</span></a><a class="estacion por-armar" href="m/index.html" title="Medidas producto y Fubini · por armar"><span class="punto"></span><span class="cod">M-05</span></a><a class="estacion por-armar" href="m/index.html" title="Medidas con signo y Radon–Nikodym · por armar"><span class="punto"></span><span class="cod">M-06</span></a><a class="estacion por-armar" href="m/index.html" title="Cambio de variables en mathbb R<sup>d</sup> · por armar"><span class="punto"></span><span class="cod">M-07</span></a></div><div class="rc-celda"></div><div class="rc-eje"><span class="eyebrow">P</span>Probabilidad</div><div class="rc-celda"><a class="estacion sin-empezar" href="p/P-01-lectura.html" title="Eventos, probabilidad condicional, independencia y variables aleatorias · sin empezar"><span class="punto"></span><span class="cod">P-01</span></a><a class="estacion sin-empezar" href="p/P-02-lectura.html" title="Variables aleatorias discretas · sin empezar"><span class="punto"></span><span class="cod">P-02</span></a></div><div class="rc-celda"><a class="estacion sin-empezar" href="p/P-03-lectura.html" title="Variables aleatorias continuas · sin empezar"><span class="punto"></span><span class="cod">P-03</span></a><a class="estacion por-armar" href="p/index.html" title="Funciones generatrices y características · por armar"><span class="punto"></span><span class="cod">P-04</span></a><a class="estacion por-armar" href="p/index.html" title="Convergencia de variables aleatorias · por armar"><span class="punto"></span><span class="cod">P-05</span></a></div><div class="rc-celda"><a class="estacion por-armar" href="p/index.html" title="Fundamentos de la probabilidad con medida · por armar"><span class="punto"></span><span class="cod">P-06</span></a><a class="estacion por-armar" href="p/index.html" title="Independencia · por armar"><span class="punto"></span><span class="cod">P-07</span></a><a class="estacion por-armar" href="p/index.html" title="Convergencia: leyes de grandes números y TCL · por armar"><span class="punto"></span><span class="cod">P-08</span></a><a class="estacion por-armar" href="p/index.html" title="Esperanza condicional · por armar"><span class="punto"></span><span class="cod">P-09</span></a></div><div class="rc-eje"><span class="eyebrow">G</span>Geometría métrica</div><div class="rc-celda"><a class="estacion sin-empezar" href="g/G-01-lectura.html" title="Espacios métricos, a la manera de la geometría métrica · sin empezar"><span class="punto"></span><span class="cod">G-01</span></a><a class="estacion sin-empezar" href="g/G-02-lectura.html" title="Espacios de longitud · sin empezar"><span class="punto"></span><span class="cod">G-02</span></a></div><div class="rc-celda"><a class="estacion por-armar" href="g/index.html" title="Construcciones: pegados, cocientes, productos · por armar"><span class="punto"></span><span class="cod">G-03</span></a><a class="estacion por-armar" href="g/index.html" title="Curvatura no positiva: espacios CAT(0) · por armar"><span class="punto"></span><span class="cod">G-04</span></a></div><div class="rc-celda"><a class="estacion por-armar" href="g/index.html" title="Centros de masa en curvatura no positiva · por armar"><span class="punto"></span><span class="cod">G-05</span></a></div><div class="rc-eje"><span class="eyebrow">L</span>Lecturas</div><div class="rc-celda"><a class="estacion sin-empezar" href="l/L-01-lectura.html" title="Espacios geodésicos y funciones convexas · sin empezar"><span class="punto"></span><span class="cod">L-01</span></a><a class="estacion sin-empezar" href="l/L-02-lectura.html" title="Espacios NPC globales · sin empezar"><span class="punto"></span><span class="cod">L-02</span></a></div><div class="rc-celda"><a class="estacion por-armar" href="l/index.html" title="Baricentros · por armar"><span class="punto"></span><span class="cod">L-03</span></a><a class="estacion por-armar" href="l/index.html" title="Medias convexas · por armar"><span class="punto"></span><span class="cod">L-04</span></a><a class="estacion por-armar" href="l/index.html" title="Medias intrínsecas y extrínsecas en variedades · por armar"><span class="punto"></span><span class="cod">L-05</span></a></div><div class="rc-celda"><a class="estacion por-armar" href="l/index.html" title="Martingalas en espacios NPC · por armar"><span class="punto"></span><span class="cod">L-06</span></a><a class="estacion por-armar" href="l/index.html" title="Teoremas límite para conjuntos de medias de Fréchet · por armar"><span class="punto"></span><span class="cod">L-07</span></a><a class="estacion por-armar" href="l/index.html" title="El TCL para medias en variedades · por armar"><span class="punto"></span><span class="cod">L-08</span></a></div></div><p class="rc-leyenda"><span class="estacion terminada"><span class="punto"></span>terminada</span><span class="estacion en-curso"><span class="punto"></span>en curso</span><span class="estacion sin-empezar"><span class="punto"></span>armada, sin empezar</span><span class="estacion por-armar"><span class="punto"></span>por armar</span></p>
-<section id="etapas" class="level2">
-<h2 data-anchor-id="etapas">Etapas</h2>
-<p>Las fechas son aproximadas, a confirmar.</p>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Etapa</th>
-<th>Cuándo</th>
-<th>Cómo</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>1</td>
-<td>21/12/2026 a 26/2/2027</td>
-<td>con Cálculo Avanzado en paralelo (se rinde la semana del 22/2), ~10 h por semana</td>
-</tr>
-<tr class="even">
-<td>2</td>
-<td>marzo de 2027</td>
-<td>sin CA, más horas (cuántas, a confirmar)</td>
-</tr>
-<tr class="odd">
-<td>3</td>
-<td>desde abril de 2027</td>
-<td>empieza Análisis Real; M acompaña la cursada</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="etapa-1-semana-por-semana" class="level2">
-<h2 data-anchor-id="etapa-1-semana-por-semana">Etapa 1, semana por semana</h2>
-<p>Las semanas empiezan el lunes. Las horas salen de lo que estima cada lectura: las nueve unidades suman unas 70 h, y hay unas 85 h útiles (las dos primeras semanas tienen las fiestas, la décima es la del examen de CA).</p>
-<p>G y L van en un mismo bloque porque se encadenan: G-02 se apoya en L-01, y L-02 en L-01 y en G-02. P-03 quedó para marzo, porque usa M-03 y en esta primera parte el foco es la geometría (encuentro del 16/12).</p>
-<p>La tabla es la estimación: una semana por clase en M y P, dos clases por semana en G·L. Las unidades que ya tienen clases cuentan sus clases (M-01: 4; P-01: 5); las demás siguen con la estimación de horas y se recalculan cuando tengan las suyas.</p>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>Semana</th>
-<th>lun · M</th>
-<th>mar · P</th>
-<th>jue y vie · G·L</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>1 · 21/12 (fiestas)</td>
-<td>M-01</td>
-<td>P-01</td>
-<td>G-01</td>
-</tr>
-<tr class="even">
-<td>2 · 28/12 (fiestas)</td>
-<td>M-01</td>
-<td>P-01</td>
-<td>G-01</td>
-</tr>
-<tr class="odd">
-<td>3 · 4/1</td>
-<td>M-01</td>
-<td>P-01</td>
-<td>L-01</td>
-</tr>
-<tr class="even">
-<td>4 · 11/1</td>
-<td>M-01</td>
-<td>P-01</td>
-<td>L-01, después G-02</td>
-</tr>
-<tr class="odd">
-<td>5 · 18/1</td>
-<td>M-02</td>
-<td>P-01</td>
-<td>G-02</td>
-</tr>
-<tr class="even">
-<td>6 · 25/1</td>
-<td>M-02</td>
-<td>P-02</td>
-<td>G-02</td>
-</tr>
-<tr class="odd">
-<td>7 · 1/2</td>
-<td>M-02</td>
-<td>P-02</td>
-<td>L-02</td>
-</tr>
-<tr class="even">
-<td>8 · 8/2</td>
-<td>M-03</td>
-<td>P-02</td>
-<td>L-02</td>
-</tr>
-<tr class="odd">
-<td>9 · 15/2</td>
-<td>M-03</td>
-<td>margen</td>
-<td>L-02 o margen</td>
-</tr>
-<tr class="even">
-<td>10 · 22/2</td>
-<td>examen de CA</td>
-<td>—</td>
-<td>—</td>
-</tr>
-</tbody>
-</table>
-<p>M quedó sin margen: la tercera semana de M-03 pasa a marzo, antes de M-04. El margen de P absorbe lo que se atrase en las fiestas; si no hace falta, va a lo que la brújula diga. Al final de la semana 5 estarían hechas M-01, P-01, G-01 y L-01: buen momento para el primer control.</p>
-</section>
-<section id="trayecto" class="level2">
-<h2 data-anchor-id="trayecto">Trayecto</h2>
-<p>Cada eje en orden. Las unidades que todavía no tienen carpeta en <code>Unidades/</code> están por armar; el estado de las que sí la tienen sale de su tablero.</p>
-<section id="m-medida" class="level3">
-<h3 data-anchor-id="m-medida">M · Medida</h3>
-<p>Base: Le Gall, caps. 1 a 7. Ejercicios y segunda lectura: Folland, caps. 1 a 3 y 6.</p>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Unidad</th>
-<th>Qué</th>
-<th>Texto</th>
-<th>Etapa</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>M-01</td>
-<td>Espacios medibles, medidas y funciones medibles</td>
-<td>Le Gall, cap. 1</td>
-<td>1</td>
-</tr>
-<tr class="even">
-<td>M-02</td>
-<td>La integral y los teoremas de convergencia</td>
-<td>Le Gall, cap. 2</td>
-<td>1</td>
-</tr>
-<tr class="odd">
-<td>M-03</td>
-<td>Construcción de medidas; la medida de Lebesgue</td>
-<td>Le Gall, cap. 3</td>
-<td>1</td>
-</tr>
-<tr class="even">
-<td>M-04</td>
-<td>Espacios <span class="math inline">L^p</span></td>
-<td>Le Gall, cap. 4</td>
-<td>2</td>
-</tr>
-<tr class="odd">
-<td>M-05</td>
-<td>Medidas producto y Fubini</td>
-<td>Le Gall, cap. 5</td>
-<td>2</td>
-</tr>
-<tr class="even">
-<td>M-06</td>
-<td>Medidas con signo y Radon–Nikodym</td>
-<td>Le Gall, cap. 6</td>
-<td>2</td>
-</tr>
-<tr class="odd">
-<td>M-07</td>
-<td>Cambio de variables en <span class="math inline">\mathbb R^d</span></td>
-<td>Le Gall, cap. 7</td>
-<td>2</td>
-</tr>
-</tbody>
-</table>
-<p>Desde abril, M sigue la cursada de Análisis Real. Si la cursada va por Folland, se invierten los roles de los dos libros (pregunta abierta para los directores).</p>
-<p>Falta ubicar la diferenciación de Lebesgue y las funciones de variación acotada (Folland §3.4–3.5). G-02 la toma como dato, porque la usa la prueba de BBI Teo. 2.7.6. Candidata: M-06, junto con Radon–Nikodym, que en Folland va en el mismo capítulo.</p>
-<p>Radon–Nikodym para medidas positivas se lee en M-04 (Le Gall §4.4, con la prueba por <span class="math inline">L^2</span>). M-06 se queda con la versión con signo (Le Gall, Teo. 6.6; Folland §3.2, con F 3.8 y F 3.14) y con el dual de <span class="math inline">L^p</span> (Le Gall §6.3; Folland §6.2, ejercicios 17–25, y F 6.14).</p>
-<p>De Folland §6.3, lo que usa Fubini (Teo. 6.18, Minkowski para integrales, ejercicios 26–30 y 32–34) y F 3.12 (Radon–Nikodym en un producto) quedan para M-05.</p>
-</section>
-<section id="p-probabilidad" class="level3">
-<h3 data-anchor-id="p-probabilidad">P · Probabilidad</h3>
-<p>Primero el curso básico como probabilista (Grimmett–Stirzaker); después, la versión con teoría de la medida (Le Gall, parte II), con Durrett caps. 1 a 4 para cotejar.</p>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Unidad</th>
-<th>Qué</th>
-<th>Texto</th>
-<th>Etapa</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>P-01</td>
-<td>Eventos, probabilidad condicional, independencia y variables aleatorias</td>
-<td>Grimmett–Stirzaker, caps. 1 y 2</td>
-<td>1</td>
-</tr>
-<tr class="even">
-<td>P-02</td>
-<td>Variables aleatorias discretas</td>
-<td>Grimmett–Stirzaker, cap. 3</td>
-<td>1</td>
-</tr>
-<tr class="odd">
-<td>P-03</td>
-<td>Variables aleatorias continuas</td>
-<td>Grimmett–Stirzaker, cap. 4</td>
-<td>2</td>
-</tr>
-<tr class="even">
-<td>P-04</td>
-<td>Funciones generatrices y características</td>
-<td>Grimmett–Stirzaker, cap. 5</td>
-<td>2</td>
-</tr>
-<tr class="odd">
-<td>P-05</td>
-<td>Convergencia de variables aleatorias</td>
-<td>Grimmett–Stirzaker, cap. 7</td>
-<td>2</td>
-</tr>
-<tr class="even">
-<td>P-06</td>
-<td>Fundamentos de la probabilidad con medida</td>
-<td>Le Gall, cap. 8</td>
-<td>3</td>
-</tr>
-<tr class="odd">
-<td>P-07</td>
-<td>Independencia</td>
-<td>Le Gall, cap. 9</td>
-<td>3</td>
-</tr>
-<tr class="even">
-<td>P-08</td>
-<td>Convergencia: leyes de grandes números y TCL</td>
-<td>Le Gall, cap. 10</td>
-<td>3</td>
-</tr>
-<tr class="odd">
-<td>P-09</td>
-<td>Esperanza condicional</td>
-<td>Le Gall, cap. 11</td>
-<td>3</td>
-</tr>
-</tbody>
-</table>
-<p>P-09 usa Radon–Nikodym (Le Gall, Teo. 4.11), que se lee en M-04. F 3.17 de Folland (la esperanza condicional por esa vía) quedó para P-09.</p>
-</section>
-<section id="g-geometría-métrica" class="level3">
-<h3 data-anchor-id="g-geometría-métrica">G · Geometría métrica</h3>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Unidad</th>
-<th>Qué</th>
-<th>Texto</th>
-<th>Etapa</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>G-01</td>
-<td>Espacios métricos, a la manera de la geometría métrica</td>
-<td>Burago–Burago–Ivanov, cap. 1</td>
-<td>1</td>
-</tr>
-<tr class="even">
-<td>G-02</td>
-<td>Espacios de longitud</td>
-<td>Burago–Burago–Ivanov, cap. 2</td>
-<td>1</td>
-</tr>
-<tr class="odd">
-<td>G-03</td>
-<td>Construcciones: pegados, cocientes, productos</td>
-<td>Burago–Burago–Ivanov, cap. 3</td>
-<td>2</td>
-</tr>
-<tr class="even">
-<td>G-04</td>
-<td>Curvatura no positiva: espacios CAT(0)</td>
-<td>Bridson–Haefliger II.1–II.2 o Burago–Burago–Ivanov, cap. 9</td>
-<td>2</td>
-</tr>
-<tr class="odd">
-<td>G-05</td>
-<td>Centros de masa en curvatura no positiva</td>
-<td>Jost, §3.2</td>
-<td>3</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="l-lecturas" class="level3">
-<h3 data-anchor-id="l-lecturas">L · Lecturas</h3>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Unidad</th>
-<th>Qué</th>
-<th>Texto</th>
-<th>Etapa</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>L-01</td>
-<td>Espacios geodésicos y funciones convexas</td>
-<td>Sturm (2003), §1</td>
-<td>1</td>
-</tr>
-<tr class="even">
-<td>L-02</td>
-<td>Espacios NPC globales</td>
-<td>Sturm (2003), §2</td>
-<td>1</td>
-</tr>
-<tr class="odd">
-<td>L-03</td>
-<td>Baricentros</td>
-<td>Sturm (2003), §4</td>
-<td>2</td>
-</tr>
-<tr class="even">
-<td>L-04</td>
-<td>Medias convexas</td>
-<td>Sturm (2003), §7</td>
-<td>2</td>
-</tr>
-<tr class="odd">
-<td>L-05</td>
-<td>Medias intrínsecas y extrínsecas en variedades</td>
-<td>Bhattacharya–Patrangenaru I, §1–2</td>
-<td>2</td>
-</tr>
-<tr class="even">
-<td>L-06</td>
-<td>Martingalas en espacios NPC</td>
-<td>Sturm (2002), §1–2</td>
-<td>3</td>
-</tr>
-<tr class="odd">
-<td>L-07</td>
-<td>Teoremas límite para conjuntos de medias de Fréchet</td>
-<td>Evans–Jaffe, intro, §2 y §4</td>
-<td>3</td>
-</tr>
-<tr class="even">
-<td>L-08</td>
-<td>El TCL para medias en variedades</td>
-<td>Bhattacharya–Patrangenaru II, §2.1</td>
-<td>3</td>
-</tr>
-</tbody>
-</table>
-<p>El ejemplo de cinco puntos del plan CONICET vuelve con Evans–Jaffe (L-07). Los §5 y §6 de Sturm (2003) no están en ninguna unidad; el §6 (Jensen para baricentros, Teo. 6.2, p.&nbsp;24) es el que M-04 anuncia. Candidata: L-03, después de los baricentros del §4. El §3 de Sturm (2003) se hojea en L-02. La prueba de la Prop. 2.4 (Reshetnyak), que L-02 toma como dato, se lee en L-03 con el Teo. 4.9.</p>
-</section>
-</section>
-<section id="encuentros" class="level2">
-<h2 data-anchor-id="encuentros">Encuentros</h2>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>Fecha</th>
-<th>Qué</th>
-<th>Hoja</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>16/12/2026</td>
-<td>cómo encarar el proyecto</td>
-<td><a href="./encuentros/2026-12-16.html">2026-12-16</a></td>
-</tr>
-<tr class="even">
-<td>a definir</td>
-<td>primer control</td>
-<td>—</td>
-</tr>
-</tbody>
-</table>
+<p>Hasta que empiece el doctorado, en abril de 2027, estudio por mi cuenta. Lo organicé como una materia con cuatro ejes: medida, probabilidad, geometría métrica y lecturas de papers. Cada eje avanza por unidades, y cada unidad tiene un libro o un paper de base y ejercicios.</p>
+<p>Lo divido en tres etapas. Hasta fines de febrero lo hago en paralelo con el final de Cálculo Avanzado, y el foco está en la geometría métrica. En marzo sigo con más horas. Desde abril curso Análisis Real, y el eje de medida pasa a acompañar la cursada.</p>
+<p>Las fechas son aproximadas. Las ajusto en cada encuentro con Pablo y Sergio.</p>
+<div class="recorrido" style="--etapas:3"><div class="rc-eje"></div><div class="rc-etapa"><span class="eyebrow">Etapa 1</span>diciembre de 2026 a febrero de 2027</div><div class="rc-etapa"><span class="eyebrow">Etapa 2</span>marzo de 2027</div><div class="rc-etapa"><span class="eyebrow">Etapa 3</span>desde abril de 2027</div><div class="rc-eje"><span class="eyebrow">M</span>Medida</div><div class="rc-celda"><span class="estacion sin-empezar" title="Espacios medibles, medidas y funciones medibles · por empezar"><span class="punto"></span><span class="cod">M-01</span></span><span class="estacion sin-empezar" title="La integral y los teoremas de convergencia · por empezar"><span class="punto"></span><span class="cod">M-02</span></span><span class="estacion sin-empezar" title="Construcción de medidas; la medida de Lebesgue · por empezar"><span class="punto"></span><span class="cod">M-03</span></span></div><div class="rc-celda"><span class="estacion sin-empezar" title="Espacios L<sup>p</sup> · por empezar"><span class="punto"></span><span class="cod">M-04</span></span><span class="estacion sin-empezar" title="Medidas producto y Fubini · por empezar"><span class="punto"></span><span class="cod">M-05</span></span><span class="estacion sin-empezar" title="Medidas con signo y Radon–Nikodym · por empezar"><span class="punto"></span><span class="cod">M-06</span></span><span class="estacion sin-empezar" title="Cambio de variables en ℝ<sup>d</sup> · por empezar"><span class="punto"></span><span class="cod">M-07</span></span></div><div class="rc-celda"></div><div class="rc-eje"><span class="eyebrow">P</span>Probabilidad</div><div class="rc-celda"><span class="estacion sin-empezar" title="Eventos, probabilidad condicional, independencia y variables aleatorias · por empezar"><span class="punto"></span><span class="cod">P-01</span></span><span class="estacion sin-empezar" title="Variables aleatorias discretas · por empezar"><span class="punto"></span><span class="cod">P-02</span></span></div><div class="rc-celda"><span class="estacion sin-empezar" title="Variables aleatorias continuas · por empezar"><span class="punto"></span><span class="cod">P-03</span></span><span class="estacion sin-empezar" title="Funciones generatrices y características · por empezar"><span class="punto"></span><span class="cod">P-04</span></span><span class="estacion sin-empezar" title="Convergencia de variables aleatorias · por empezar"><span class="punto"></span><span class="cod">P-05</span></span></div><div class="rc-celda"><span class="estacion sin-empezar" title="Fundamentos de la probabilidad con medida · por empezar"><span class="punto"></span><span class="cod">P-06</span></span><span class="estacion sin-empezar" title="Independencia · por empezar"><span class="punto"></span><span class="cod">P-07</span></span><span class="estacion sin-empezar" title="Convergencia: leyes de grandes números y TCL · por empezar"><span class="punto"></span><span class="cod">P-08</span></span><span class="estacion sin-empezar" title="Esperanza condicional · por empezar"><span class="punto"></span><span class="cod">P-09</span></span></div><div class="rc-eje"><span class="eyebrow">G</span>Geometría métrica</div><div class="rc-celda"><span class="estacion sin-empezar" title="Espacios métricos, a la manera de la geometría métrica · por empezar"><span class="punto"></span><span class="cod">G-01</span></span><span class="estacion sin-empezar" title="Espacios de longitud · por empezar"><span class="punto"></span><span class="cod">G-02</span></span></div><div class="rc-celda"><span class="estacion sin-empezar" title="Construcciones: pegados, cocientes, productos · por empezar"><span class="punto"></span><span class="cod">G-03</span></span><span class="estacion sin-empezar" title="Curvatura no positiva: espacios CAT(0) · por empezar"><span class="punto"></span><span class="cod">G-04</span></span></div><div class="rc-celda"><span class="estacion sin-empezar" title="Centros de masa en curvatura no positiva · por empezar"><span class="punto"></span><span class="cod">G-05</span></span></div><div class="rc-eje"><span class="eyebrow">L</span>Lecturas</div><div class="rc-celda"><span class="estacion sin-empezar" title="Espacios geodésicos y funciones convexas · por empezar"><span class="punto"></span><span class="cod">L-01</span></span><span class="estacion sin-empezar" title="Espacios NPC globales · por empezar"><span class="punto"></span><span class="cod">L-02</span></span></div><div class="rc-celda"><span class="estacion sin-empezar" title="Baricentros · por empezar"><span class="punto"></span><span class="cod">L-03</span></span><span class="estacion sin-empezar" title="Medias convexas · por empezar"><span class="punto"></span><span class="cod">L-04</span></span><span class="estacion sin-empezar" title="Medias intrínsecas y extrínsecas en variedades · por empezar"><span class="punto"></span><span class="cod">L-05</span></span></div><div class="rc-celda"><span class="estacion sin-empezar" title="Martingalas en espacios NPC · por empezar"><span class="punto"></span><span class="cod">L-06</span></span><span class="estacion sin-empezar" title="Teoremas límite para conjuntos de medias de Fréchet · por empezar"><span class="punto"></span><span class="cod">L-07</span></span><span class="estacion sin-empezar" title="El TCL para medias en variedades · por empezar"><span class="punto"></span><span class="cod">L-08</span></span></div></div><p class="rc-leyenda"><span class="estacion terminada"><span class="punto"></span>terminada</span><span class="estacion en-curso"><span class="punto"></span>en curso</span><span class="estacion sin-empezar"><span class="punto"></span>por empezar</span></p>
+<section id="qué-entra-en-cada-etapa" class="level2">
+<h2 data-anchor-id="qué-entra-en-cada-etapa">Qué entra en cada etapa</h2>
+<div class="cronograma"><section class="cr-etapa"><div class="cuando"><span class="eyebrow">Etapa 1</span>Diciembre de 2026 a febrero de 2027</div><dl><dt>Medida</dt><dd><ul><li class="cr-tema sin-empezar" title="por empezar"><span class="punto"></span><span>Espacios medibles, medidas y funciones medibles</span></li><li class="cr-tema sin-empezar" title="por empezar"><span class="punto"></span><span>La integral y los teoremas de convergencia</span></li><li class="cr-tema sin-empezar" title="por empezar"><span class="punto"></span><span>Construcción de medidas; la medida de Lebesgue</span></li></ul></dd><dt>Probabilidad</dt><dd><ul><li class="cr-tema sin-empezar" title="por empezar"><span class="punto"></span><span>Eventos, probabilidad condicional, independencia y variables aleatorias</span></li><li class="cr-tema sin-empezar" title="por empezar"><span class="punto"></span><span>Variables aleatorias discretas</span></li></ul></dd><dt>Geometría métrica</dt><dd><ul><li class="cr-tema sin-empezar" title="por empezar"><span class="punto"></span><span>Espacios métricos, a la manera de la geometría métrica</span></li><li class="cr-tema sin-empezar" title="por empezar"><span class="punto"></span><span>Espacios de longitud</span></li></ul></dd><dt>Lecturas</dt><dd><ul><li class="cr-tema sin-empezar" title="por empezar"><span class="punto"></span><span>Espacios geodésicos y funciones convexas</span></li><li class="cr-tema sin-empezar" title="por empezar"><span class="punto"></span><span>Espacios NPC globales</span></li></ul></dd></dl></section><section class="cr-etapa"><div class="cuando"><span class="eyebrow">Etapa 2</span>Marzo de 2027</div><dl><dt>Medida</dt><dd><ul><li class="cr-tema sin-empezar" title="por empezar"><span class="punto"></span><span>Espacios L<sup>p</sup></span></li><li class="cr-tema sin-empezar" title="por empezar"><span class="punto"></span><span>Medidas producto y Fubini</span></li><li class="cr-tema sin-empezar" title="por empezar"><span class="punto"></span><span>Medidas con signo y Radon–Nikodym</span></li><li class="cr-tema sin-empezar" title="por empezar"><span class="punto"></span><span>Cambio de variables en ℝ<sup>d</sup></span></li></ul></dd><dt>Probabilidad</dt><dd><ul><li class="cr-tema sin-empezar" title="por empezar"><span class="punto"></span><span>Variables aleatorias continuas</span></li><li class="cr-tema sin-empezar" title="por empezar"><span class="punto"></span><span>Funciones generatrices y características</span></li><li class="cr-tema sin-empezar" title="por empezar"><span class="punto"></span><span>Convergencia de variables aleatorias</span></li></ul></dd><dt>Geometría métrica</dt><dd><ul><li class="cr-tema sin-empezar" title="por empezar"><span class="punto"></span><span>Construcciones: pegados, cocientes, productos</span></li><li class="cr-tema sin-empezar" title="por empezar"><span class="punto"></span><span>Curvatura no positiva: espacios CAT(0)</span></li></ul></dd><dt>Lecturas</dt><dd><ul><li class="cr-tema sin-empezar" title="por empezar"><span class="punto"></span><span>Baricentros</span></li><li class="cr-tema sin-empezar" title="por empezar"><span class="punto"></span><span>Medias convexas</span></li><li class="cr-tema sin-empezar" title="por empezar"><span class="punto"></span><span>Medias intrínsecas y extrínsecas en variedades</span></li></ul></dd></dl></section><section class="cr-etapa"><div class="cuando"><span class="eyebrow">Etapa 3</span>Desde abril de 2027</div><dl><dt>Probabilidad</dt><dd><ul><li class="cr-tema sin-empezar" title="por empezar"><span class="punto"></span><span>Fundamentos de la probabilidad con medida</span></li><li class="cr-tema sin-empezar" title="por empezar"><span class="punto"></span><span>Independencia</span></li><li class="cr-tema sin-empezar" title="por empezar"><span class="punto"></span><span>Convergencia: leyes de grandes números y TCL</span></li><li class="cr-tema sin-empezar" title="por empezar"><span class="punto"></span><span>Esperanza condicional</span></li></ul></dd><dt>Geometría métrica</dt><dd><ul><li class="cr-tema sin-empezar" title="por empezar"><span class="punto"></span><span>Centros de masa en curvatura no positiva</span></li></ul></dd><dt>Lecturas</dt><dd><ul><li class="cr-tema sin-empezar" title="por empezar"><span class="punto"></span><span>Martingalas en espacios NPC</span></li><li class="cr-tema sin-empezar" title="por empezar"><span class="punto"></span><span>Teoremas límite para conjuntos de medias de Fréchet</span></li><li class="cr-tema sin-empezar" title="por empezar"><span class="punto"></span><span>El TCL para medias en variedades</span></li></ul></dd></dl></section></div>
 
 
 </section>
