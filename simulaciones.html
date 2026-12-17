@@ -44,7 +44,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-f78e77189fd14508039200815f341496.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-c741e557c8d39939bbaba4287d2fd495.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-ce71a10c795d622a22e0dc798791a598.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -203,6 +203,72 @@ window.Quarto = {
 <p>La media de una muestra <span class="math inline">Y_1,\dots,Y_n</span> minimiza <span class="math inline">F_n(x)=\frac1n\sum_{i=1}^n d(x,Y_i)^2</span>. Con <span class="math inline">\delta=0</span> salta entre los dos baricentros y no se queda en ninguno: termina cerca del conjunto de baricentros, pero como punto no converge. <em>Repetir 400 veces</em> sortea muchas muestras del mismo tamaño y cuenta de qué lado cae la media; por la simetría, tiene que salir mitad y mitad. Con <span class="math inline">\delta&gt;0</span> el baricentro es uno solo y la media se queda cerca de él.</p>
 <div class="sim-frechet" data-modo="completo"></div>
 <script src="recursos/frechet.js"></script>
+</section>
+<section id="la-media-inductiva" class="level2">
+<h2 data-anchor-id="la-media-inductiva">La media inductiva</h2>
+<p>Hay otra forma de promediar, que no pide minimizar nada. Se arranca en <span class="math inline">S_1=Y_1</span>, y <span class="math inline">S_n</span> es el punto del segmento geodésico de <span class="math inline">S_{n-1}</span> a <span class="math inline">Y_n</span> que está a fracción <span class="math inline">1/n</span> del camino (Sturm 2003, Def. 4.6, p.&nbsp;16). En <span class="math inline">\mathbb R^d</span> da el promedio de siempre:</p>
+<p><span class="math display">
+S_n=S_{n-1}+\frac{1}{n}\,(Y_n-S_{n-1})=\frac{1}{n}\sum_{i=1}^n Y_i .
+</span></p>
+<p>En un espacio de curvatura no positiva (NPC), donde entre dos puntos hay una sola geodésica, Sturm prueba que <span class="math inline">S_n</span> converge al baricentro: en probabilidad, y casi seguramente si las <span class="math inline">Y_i</span> están acotadas. Es su ley de grandes números (Teo. 4.7, p.&nbsp;16). El círculo no es NPC, porque dos puntos opuestos se unen por dos arcos, así que ese teorema no dice nada acá. Si <span class="math inline">Y_n</span> cae justo en el punto opuesto a <span class="math inline">S_{n-1}</span>, elijo uno de los dos arcos al azar.</p>
+<p>Abajo corren las dos medias sobre la misma muestra, con la misma <span class="math inline">P</span> que arriba. Con <span class="math inline">\delta=0</span>, la de Fréchet salta de un baricentro al otro. La inductiva elige uno en los primeros puntos y no cambia más de lado: cada paso la corre a lo sumo <span class="math inline">\pi/n</span>. Cuál elige es al azar, mitad y mitad.</p>
+<p>Con <span class="math inline">\delta&gt;0</span> el baricentro es uno solo, cerca de <span class="math inline">(\pi-\delta)/2</span>, pero <span class="math inline">F</span> sigue teniendo un mínimo local del otro lado, cerca de <span class="math inline">-(\pi+\delta)/2</span>. En el círculo, la inductiva avanza por descenso de gradiente: cada movimiento baja por <span class="math inline">\tfrac12\,d(\cdot,Y_n)^2</span>, con tamaño de paso <span class="math inline">1/n</span>. En promedio baja por <span class="math inline">F</span>, pero no sabe cuál de los dos pozos es el más hondo. Con <span class="math inline">\delta=0.2</span> se queda en el equivocado en una de cada cuatro muestras, más o menos. La de Fréchet, con <span class="math inline">n</span> grande, va al baricentro.</p>
+<p>Además, <span class="math inline">S_n</span> depende del orden de la muestra (Sturm 2003, Obs. 4.8 (i), p.&nbsp;16); la media de Fréchet, no. <em>Reordenar</em> vuelve a correr las dos sobre la misma muestra en otro orden. Con <span class="math inline">\delta=0</span> la inductiva termina del otro lado la mitad de las veces. <em>Repetir 400 veces</em> sortea muestras del mismo tamaño y cuenta de qué lado termina cada una. El eje de <span class="math inline">n</span> va en escala logarítmica, para que se vean los primeros pasos.</p>
+<div class="sim-inductiva"></div>
+<script src="recursos/inductiva.js"></script>
+</section>
+<section id="un-árbol-donde-el-baricentro-es-único" class="level2">
+<h2 data-anchor-id="un-árbol-donde-el-baricentro-es-único">Un árbol, donde el baricentro es único</h2>
+<p>Tomo tres segmentos de largo <span class="math inline">1</span> pegados por un extremo, como una Y. Es el trípode <span class="math inline">T</span>: llamo <span class="math inline">o</span> al centro y <span class="math inline">A</span>, <span class="math inline">B</span>, <span class="math inline">C</span> a las ramas. La distancia se mide caminando por el árbol. Si <span class="math inline">s</span> y <span class="math inline">t</span> son las distancias a <span class="math inline">o</span>, dos puntos de la misma rama están a <span class="math inline">|s-t|</span>, y dos de ramas distintas, a <span class="math inline">s+t</span> (Sturm 2003, Ej. 3.2, p.&nbsp;9).</p>
+<p><span class="math inline">T</span> no es euclídeo, pero entre dos puntos hay un solo camino más corto, y con eso alcanza. Los árboles son NPC (Sturm 2003, Prop. 3.4, p.&nbsp;10). Más todavía: los <span class="math inline">\mathbb R</span>-árboles son CAT(<span class="math inline">\kappa</span>) para todo <span class="math inline">\kappa</span>, porque sus triángulos geodésicos son degenerados (Bridson–Haefliger, Ej. II.1.15 (5), p.&nbsp;167). En un espacio NPC, <span class="math inline">F(x)=\int d(x,y)^2\,dP(y)</span> es uniformemente convexa a lo largo de cada geodésica <span class="math inline">z_t</span>:</p>
+<p><span class="math display">
+F(z_t)\le(1-t)\,F(z_0)+t\,F(z_1)-t(1-t)\,d(z_0,z_1)^2 .
+</span></p>
+<p>Entonces tiene un solo mínimo, y el baricentro es único para cualquier <span class="math inline">P</span> (Sturm 2003, Prop. 4.3, p.&nbsp;14). En el círculo esto falla por el lazo: dos puntos opuestos se unen por dos arcos.</p>
+<p>En el trípode el baricentro se calcula. Sobre la rama <span class="math inline">i</span>, a distancia <span class="math inline">t</span> de <span class="math inline">o</span>, y con <span class="math inline">|y|=d(o,y)</span>,</p>
+<p><span class="math display">
+\begin{aligned}
+F(t)&amp;=\int_{\text{rama } i}(t-|y|)^2\,dP(y)+\int_{\text{fuera de } i}(t+|y|)^2\,dP(y)\\
+&amp;=t^2-2t\,b_i+\int |y|^2\,dP(y),
+\end{aligned}
+</span></p>
+<p>donde <span class="math inline">r_i</span> es el primer momento de la rama <span class="math inline">i</span> y <span class="math inline">b_i</span> compara el de <span class="math inline">i</span> con el de las otras dos:</p>
+<p><span class="math display">
+r_i=\int_{\text{rama } i}|y|\,dP(y),\qquad b_i=r_i-\sum_{j\ne i}r_j .
+</span></p>
+<p>Sobre cada rama, <span class="math inline">F</span> es una parábola, con pendiente <span class="math inline">-2b_i</span> en <span class="math inline">o</span> y mínimo en <span class="math inline">t=b_i</span>. A lo sumo un <span class="math inline">b_i</span> es positivo. Si <span class="math inline">b_i&gt;0</span>, el baricentro está sobre la rama <span class="math inline">i</span>, a distancia <span class="math inline">b_i</span> de <span class="math inline">o</span>; si no, es <span class="math inline">o</span> (Sturm 2003, Prop. 5.7, p.&nbsp;22).</p>
+<p>La regla, entonces, no es sobre la masa: el baricentro sale por la rama que tiene más de la mitad del primer momento <span class="math inline">\int|y|\,dP</span>. Si dentro de cada rama la masa se reparte de la misma forma, el momento de cada una es proporcional a su masa y las dos reglas coinciden. Si no, una rama puede tener casi toda la masa, pegada al centro, y no mover el baricentro. Sturm da un ejemplo que cae justo en el borde:</p>
+<p><span class="math display">
+P=\tfrac12\,\delta_{(1,1)}+\tfrac14\,\delta_{(2,1)}+\tfrac14\,\delta_{(3,1)},
+</span></p>
+<p>con <span class="math inline">(i,1)</span> la punta de la rama <span class="math inline">i</span>: la mitad de la masa en una punta y un cuarto en cada una de las otras dos. La primera rama tiene exactamente la mitad del momento, y el baricentro es <span class="math inline">o</span> (Sturm 2003, p.&nbsp;27).</p>
+<p>Abajo, la masa de cada rama se elige con los deslizadores, y se normaliza para que sume <span class="math inline">1</span>. Dentro de <span class="math inline">B</span> y de <span class="math inline">C</span> la masa es uniforme hasta la punta. Dentro de <span class="math inline">A</span> es uniforme entre <span class="math inline">o</span> y el <em>alcance de <span class="math inline">A</span></em>. Con alcance <span class="math inline">1</span>, la regla es la de la masa. Achicándolo, <span class="math inline">A</span> puede tener más de la mitad de la masa y el baricentro igual quedarse en <span class="math inline">o</span>. Arranca en <span class="math inline">\tfrac12</span>, <span class="math inline">\tfrac14</span>, <span class="math inline">\tfrac14</span>, en el borde, como en el ejemplo de Sturm.</p>
+<p>Las tres curvas son <span class="math inline">F</span> sobre cada rama, de <span class="math inline">o</span> a la punta. Las dos barras comparan la masa y el momento de cada rama con la mitad. La media de la muestra se calcula con la misma fórmula, con los momentos de la muestra en lugar de los de <span class="math inline">P</span>. Esos momentos convergen por la ley de grandes números de siempre, así que la media de la muestra va al baricentro.</p>
+<div class="sim-arbol"></div>
+<script src="recursos/arbol.js"></script>
+</section>
+<section id="triángulos-de-comparación" class="level2">
+<h2 data-anchor-id="triángulos-de-comparación">Triángulos de comparación</h2>
+<p>Un triángulo geodésico son tres puntos <span class="math inline">z</span>, <span class="math inline">x_0</span>, <span class="math inline">x_1</span> de un espacio métrico y tres geodésicas que los unen, los lados. Su triángulo de comparación es un triángulo del plano con los mismos tres largos. Existe siempre, porque las tres distancias cumplen la desigualdad triangular. Cada punto de un lado tiene su punto de comparación, a las mismas distancias de los extremos (Bridson–Haefliger, II.1, p.&nbsp;158).</p>
+<p>El espacio es CAT(0) si ningún triángulo es más gordo que su comparación: dos puntos del triángulo nunca están más lejos que sus puntos de comparación (Bridson–Haefliger, Def. II.1.1, p.&nbsp;158). Alcanza con medir desde un vértice. Si <span class="math inline">x_t</span> es el punto del lado de <span class="math inline">x_0</span> a <span class="math inline">x_1</span> que está a fracción <span class="math inline">t</span> de <span class="math inline">x_0</span>, la condición es <span class="math inline">d(z,x_t)\le d(\bar z,\bar x_t)</span> en todos los triángulos (Bridson–Haefliger, Prop. II.1.7 (2), p.&nbsp;161).</p>
+<p>Del lado del plano, la distancia sale de la ley del coseno:</p>
+<p><span class="math display">
+d(\bar z,\bar x_t)^2=(1-t)\,d(z,x_0)^2+t\,d(z,x_1)^2-t(1-t)\,d(x_0,x_1)^2 .
+</span></p>
+<p>Entonces la condición CAT(0) desde <span class="math inline">z</span> dice</p>
+<p><span class="math display">
+d(z,x_t)^2\le(1-t)\,d(z,x_0)^2+t\,d(z,x_1)^2-t(1-t)\,d(x_0,x_1)^2 ,
+</span></p>
+<p>que es la desigualdad (2.3) de Sturm (Sturm 2003, Prop. 2.3, p.&nbsp;5). Con <span class="math inline">t=\tfrac12</span> es la (2.1), con la que Sturm define los espacios NPC (Def. 2.1, p.&nbsp;4). Los dos libros hablan de lo mismo: un espacio NPC es un CAT(0) completo, lo que los dos llaman espacio de Hadamard (Sturm 2003, p.&nbsp;4; Bridson–Haefliger, p.&nbsp;159).</p>
+<p>De acá sale la convexidad de la sección anterior. Si en la (2.3) cambio <span class="math inline">z</span> por un punto <span class="math inline">y</span> sorteado con <span class="math inline">P</span> y promedio, a la izquierda queda <span class="math inline">F(x_t)</span>, y a la derecha,</p>
+<p><span class="math display">
+(1-t)\,F(x_0)+t\,F(x_1)-t(1-t)\,d(x_0,x_1)^2 .
+</span></p>
+<p>La desigualdad de cada triángulo, promediada, es la que deja un solo baricentro.</p>
+<p>Abajo hay un triángulo en tres espacios: la esfera unitaria, vista desde el polo, con curvatura <span class="math inline">1</span>; el plano, con <span class="math inline">0</span>; y el plano hiperbólico, en el disco de Poincaré, con <span class="math inline">-1</span>. Los vértices se arrastran, y <span class="math inline">t</span> corre <span class="math inline">x_t</span> por el lado opuesto a <span class="math inline">z</span>. Debajo, a la izquierda, está el triángulo de comparación. A la derecha, <span class="math inline">d(z,x_t)^2</span> para cada <span class="math inline">t</span>, la curva llena, contra el lado derecho de la (2.3), la punteada.</p>
+<p>En el hiperbólico la curva queda por debajo. El plano hiperbólico es CAT(<span class="math inline">-1</span>), y por eso también CAT(0) (Bridson–Haefliger, Teo. II.1.12, p.&nbsp;165). En el plano las dos coinciden. En la esfera queda por arriba, en todos los triángulos que no son degenerados: la desigualdad falla. Que la esfera no es CAT(0) se ve también de lejos. Dos puntos opuestos se unen por infinitas geodésicas, y en un espacio CAT(0) la geodésica es única (Bridson–Haefliger, Prop. II.1.4 (1), p.&nbsp;160). Es lo mismo que pasaba en el círculo de la primera simulación. Con triángulos chicos la diferencia se achica: de cerca, los tres espacios se parecen al plano.</p>
+<div class="sim-triangulos"></div>
+<script src="recursos/triangulos.js"></script>
 
 
 </section>

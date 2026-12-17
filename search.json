@@ -4,28 +4,35 @@
     "href": "trayecto.html",
     "title": "Trayecto",
     "section": "",
-    "text": "Hasta que empiece el doctorado, en abril de 2027, estudio por mi cuenta. Lo organicé como una materia con cuatro ejes: medida, probabilidad, geometría métrica y lecturas de papers. Cada eje avanza por unidades, y cada unidad tiene un libro o un paper de base y ejercicios.\nLo divido en tres etapas. Hasta fines de febrero lo hago en paralelo con el final de Cálculo Avanzado, y el foco está en la geometría métrica. En marzo sigo con más horas. Desde abril curso Análisis Real, y el eje de medida pasa a acompañar la cursada.\nLas fechas son aproximadas. Las ajusto en cada encuentro con Pablo y Sergio.\nterminadaen cursopor empezar"
+    "text": "La primer etapa es de estudio y preparación, y la organicé en cuatro ejes: medida, probabilidad, geometría métrica y lectura de papers. Cada eje avanza por unidades, y cada unidad tiene un libro o un paper de base y ejercicios.\nPor ahora, planificamos en detalle la preparación a lo largo del verano, con el foco en la geometría métrica. A partir de marzo comienzo a cursar Análisis Real, quizá junto con la optativa de Teoría Geométrica de la Medida. El resto queda como horizonte, y se organiza una vez cubierta la primer etapa.\nLas fechas son aproximadas.\nterminadaen cursopor empezar"
   },
   {
-    "objectID": "trayecto.html#qué-entra-en-cada-etapa",
-    "href": "trayecto.html#qué-entra-en-cada-etapa",
+    "objectID": "trayecto.html#contenidos",
+    "href": "trayecto.html#contenidos",
     "title": "Trayecto",
-    "section": "Qué entra en cada etapa",
-    "text": "Qué entra en cada etapa\nEtapa 1Diciembre de 2026 a febrero de 2027MedidaEspacios medibles, medidas y funciones mediblesLa integral y los teoremas de convergenciaConstrucción de medidas; la medida de LebesgueProbabilidadEventos, probabilidad condicional, independencia y variables aleatoriasVariables aleatorias discretasGeometría métricaEspacios métricos, a la manera de la geometría métricaEspacios de longitudLecturasEspacios geodésicos y funciones convexasEspacios NPC globalesEtapa 2Marzo de 2027MedidaEspacios LpMedidas producto y FubiniMedidas con signo y Radon–NikodymCambio de variables en ℝdProbabilidadVariables aleatorias continuasFunciones generatrices y característicasConvergencia de variables aleatoriasGeometría métricaConstrucciones: pegados, cocientes, productosCurvatura no positiva: espacios CAT(0)LecturasBaricentrosMedias convexasMedias intrínsecas y extrínsecas en variedadesEtapa 3Desde abril de 2027ProbabilidadFundamentos de la probabilidad con medidaIndependenciaConvergencia: leyes de grandes números y TCLEsperanza condicionalGeometría métricaCentros de masa en curvatura no positivaLecturasMartingalas en espacios NPCTeoremas límite para conjuntos de medias de FréchetEl TCL para medias en variedades"
+    "section": "Contenidos",
+    "text": "Contenidos\nPreparaciónDiciembre, enero y febreroMedidaEspacios medibles, medidas y funciones mediblesLa integral y los teoremas de convergenciaConstrucción de medidas; la medida de LebesgueProbabilidadEventos, probabilidad condicional, independencia y variables aleatoriasVariables aleatorias discretasGeometría métricaEspacios métricos, a la manera de la geometría métricaEspacios de longitudLecturasEspacios geodésicos y funciones convexasEspacios NPC globalesHorizonteDesde marzo de 2027CursadasAnálisis Real (DM) · confirmadaTeoría Geométrica de la Medida (optativa del DM) · a confirmarMedidaEspacios LpMedidas producto y FubiniMedidas con signo y Radon–NikodymCambio de variables en ℝdProbabilidadVariables aleatorias continuasFunciones generatrices y característicasConvergencia de variables aleatoriasFundamentos de la probabilidad con medidaIndependenciaConvergencia: leyes de grandes números y TCLEsperanza condicionalGeometría métricaConstrucciones: pegados, cocientes, productosCurvatura no positiva: espacios CAT(0)Centros de masa en curvatura no positivaLecturasBaricentrosMedias convexasMedias intrínsecas y extrínsecas en variedadesTeoremas límite para conjuntos de medias de FréchetEl TCL para medias en variedades"
   },
   {
     "objectID": "p/index.html",
     "href": "p/index.html",
     "title": "Probabilidad",
     "section": "",
-    "text": "Mi curso de probabilidad fue para estadística experimental, y la ley de los grandes números, el teorema central del límite y los modos de convergencia me quedaron por encima. Primero repaso el curso básico como lo piensa un probabilista. Después, la versión con teoría de la medida, a medida que avanza el eje M.\nLibro de base: Grimmett y Stirzaker, Probability and Random Processes (4.ª ed.), caps. 1 a 5 y 7. Después: Le Gall, parte II (caps. 8 a 11), con Durrett, Probability: Theory and Examples, caps. 1 a 4, para cotejar."
+    "text": "Mi curso de probabilidad fue para estadística experimental, y la ley de los grandes números, el teorema central del límite y los modos de convergencia me quedaron por encima. Primero repaso el curso básico como lo piensa un probabilista. Después, la versión con teoría de la medida, a medida que avanza el eje M.\nTexto principal: Grimmett y Stirzaker, Probability and Random Processes (4.ª ed.), caps. 1 a 5 y 7.\nProbabilidad con teoría de la medida: Le Gall, parte II (caps. 8 a 11).\nPara cotejar: Durrett, Probability: Theory and Examples, caps. 1 a 4."
   },
   {
-    "objectID": "p/index.html#unidades",
-    "href": "p/index.html#unidades",
+    "objectID": "p/index.html#preparación-diciembre-enero-y-febrero",
+    "href": "p/index.html#preparación-diciembre-enero-y-febrero",
     "title": "Probabilidad",
-    "section": "Unidades",
-    "text": "Unidades\n\nP-01Eventos, probabilidad condicional, independencia y variables aleatoriasGrimmett–Stirzaker, caps. 1 y 2por empezar · etapa 1\nP-02Variables aleatorias discretasGrimmett–Stirzaker, cap. 3por empezar · etapa 1\nP-03Variables aleatorias continuasGrimmett–Stirzaker, cap. 4por empezar · etapa 2\nP-04Funciones generatrices y característicasGrimmett–Stirzaker, cap. 5por armar · etapa 2\nP-05Convergencia de variables aleatoriasGrimmett–Stirzaker, cap. 7por armar · etapa 2\nP-06Fundamentos de la probabilidad con medidaLe Gall, cap. 8por armar · etapa 3\nP-07IndependenciaLe Gall, cap. 9por armar · etapa 3\nP-08Convergencia: leyes de grandes números y TCLLe Gall, cap. 10por armar · etapa 3\nP-09Esperanza condicionalLe Gall, cap. 11por armar · etapa 3"
+    "section": "Preparación · diciembre, enero y febrero",
+    "text": "Preparación · diciembre, enero y febrero\n\nP-01Eventos, probabilidad condicional, independencia y variables aleatoriasGrimmett–Stirzaker, caps. 1 y 2por empezar\nP-02Variables aleatorias discretasGrimmett–Stirzaker, cap. 3por empezar"
+  },
+  {
+    "objectID": "p/index.html#lo-que-sigue-desde-marzo-de-2027",
+    "href": "p/index.html#lo-que-sigue-desde-marzo-de-2027",
+    "title": "Probabilidad",
+    "section": "Lo que sigue · desde marzo de 2027",
+    "text": "Lo que sigue · desde marzo de 2027\nSin orden fijo: lo ordeno en marzo, con Análisis Real en curso.\n\nP-03 Variables aleatorias continuas · Grimmett–Stirzaker, cap. 4\nP-04 Funciones generatrices y características · Grimmett–Stirzaker, cap. 5\nP-05 Convergencia de variables aleatorias · Grimmett–Stirzaker, cap. 7\nP-06 Fundamentos de la probabilidad con medida · Le Gall, cap. 8\nP-07 Independencia · Le Gall, cap. 9\nP-08 Convergencia: leyes de grandes números y TCL · Le Gall, cap. 10\nP-09 Esperanza condicional · Le Gall, cap. 11"
   },
   {
     "objectID": "p/index.html#guía-de-ejercicios",
@@ -39,14 +46,21 @@
     "href": "l/index.html",
     "title": "Lecturas",
     "section": "",
-    "text": "Los papers que acordamos con Pablo y Sergio el 16/12/2026. Cada uno tiene su guía de lectura. En lugar de ejercicios de libro, el tablero junta los pasos que el paper deja sin probar.\nEl orden:"
+    "text": "Comenzamos por leer los siguientes papers. Cada uno tiene su guía de lectura. En lugar de ejercicios de libro, el tablero junta los pasos que el paper deja sin probar.\nEl orden:"
   },
   {
-    "objectID": "l/index.html#unidades",
-    "href": "l/index.html#unidades",
+    "objectID": "l/index.html#preparación-diciembre-enero-y-febrero",
+    "href": "l/index.html#preparación-diciembre-enero-y-febrero",
     "title": "Lecturas",
-    "section": "Unidades",
-    "text": "Unidades\n\nL-01Espacios geodésicos y funciones convexasSturm (2003), §1por empezar · etapa 1\nL-02Espacios NPC globalesSturm (2003), §2por empezar · etapa 1\nL-03BaricentrosSturm (2003), §4por armar · etapa 2\nL-04Medias convexasSturm (2003), §7por armar · etapa 2\nL-05Medias intrínsecas y extrínsecas en variedadesBhattacharya–Patrangenaru I, §1–2por armar · etapa 2\nL-06Martingalas en espacios NPCSturm (2002), §1–2por armar · etapa 3\nL-07Teoremas límite para conjuntos de medias de FréchetEvans–Jaffe, intro, §2 y §4por armar · etapa 3\nL-08El TCL para medias en variedadesBhattacharya–Patrangenaru II, §2.1por armar · etapa 3"
+    "section": "Preparación · diciembre, enero y febrero",
+    "text": "Preparación · diciembre, enero y febrero\n\nL-01Espacios geodésicos y funciones convexasSturm (2003), §1por empezar\nL-02Espacios NPC globalesSturm (2003), §2por empezar"
+  },
+  {
+    "objectID": "l/index.html#lo-que-sigue-desde-marzo-de-2027",
+    "href": "l/index.html#lo-que-sigue-desde-marzo-de-2027",
+    "title": "Lecturas",
+    "section": "Lo que sigue · desde marzo de 2027",
+    "text": "Lo que sigue · desde marzo de 2027\nSin orden fijo: lo ordeno en marzo, con Análisis Real en curso.\n\nL-03 Baricentros · Sturm (2003), §4\nL-04 Medias convexas · Sturm (2003), §7\nL-05 Medias intrínsecas y extrínsecas en variedades · Bhattacharya–Patrangenaru I, §1–2\nL-06 Teoremas límite para conjuntos de medias de Fréchet · Evans–Jaffe, intro, §2 y §4\nL-07 El TCL para medias en variedades · Bhattacharya–Patrangenaru II, §2.1"
   },
   {
     "objectID": "l/index.html#guía-de-ejercicios",
@@ -60,14 +74,21 @@
     "href": "g/index.html",
     "title": "Geometría métrica",
     "section": "",
-    "text": "Espacios de longitud, geodésicas y curvatura no positiva, que es donde viven las medias de Fréchet y donde se sabe más de ellas. En un espacio CAT(0) el baricentro es único; en curvatura positiva, como en el círculo de la portada, deja de serlo.\nLibro de base: Burago, Burago e Ivanov, A Course in Metric Geometry, caps. 1 a 3. Después: curvatura no positiva en Bridson–Haefliger (II.1 y II.2) o en el cap. 9 del mismo Burago–Burago–Ivanov, y los centros de masa de Jost, Nonpositive Curvature, §3.2."
+    "text": "Espacios de longitud, geodésicas y curvatura no positiva, que es donde viven las medias de Fréchet y donde se sabe más de ellas. En un espacio CAT(0) el baricentro es único; en curvatura positiva, como en el círculo de la portada, deja de serlo.\nTexto principal: Burago, Burago e Ivanov, A Course in Metric Geometry, caps. 1 a 3.\nCurvatura no positiva: Bridson–Haefliger (II.1 y II.2), o el cap. 9 de Burago–Burago–Ivanov.\nCentros de masa: Jost, Nonpositive Curvature, §3.2."
   },
   {
-    "objectID": "g/index.html#unidades",
-    "href": "g/index.html#unidades",
+    "objectID": "g/index.html#preparación-diciembre-enero-y-febrero",
+    "href": "g/index.html#preparación-diciembre-enero-y-febrero",
     "title": "Geometría métrica",
-    "section": "Unidades",
-    "text": "Unidades\n\nG-01Espacios métricos, a la manera de la geometría métricaBurago–Burago–Ivanov, cap. 1por empezar · etapa 1\nG-02Espacios de longitudBurago–Burago–Ivanov, cap. 2por empezar · etapa 1\nG-03Construcciones: pegados, cocientes, productosBurago–Burago–Ivanov, cap. 3por armar · etapa 2\nG-04Curvatura no positiva: espacios CAT(0)Bridson–Haefliger II.1–II.2 o Burago–Burago–Ivanov, cap. 9por armar · etapa 2\nG-05Centros de masa en curvatura no positivaJost, §3.2por armar · etapa 3"
+    "section": "Preparación · diciembre, enero y febrero",
+    "text": "Preparación · diciembre, enero y febrero\n\nG-01Espacios métricos, a la manera de la geometría métricaBurago–Burago–Ivanov, cap. 1por empezar\nG-02Espacios de longitudBurago–Burago–Ivanov, cap. 2por empezar"
+  },
+  {
+    "objectID": "g/index.html#lo-que-sigue-desde-marzo-de-2027",
+    "href": "g/index.html#lo-que-sigue-desde-marzo-de-2027",
+    "title": "Geometría métrica",
+    "section": "Lo que sigue · desde marzo de 2027",
+    "text": "Lo que sigue · desde marzo de 2027\nSin orden fijo: lo ordeno en marzo, con Análisis Real en curso.\n\nG-03 Construcciones: pegados, cocientes, productos · Burago–Burago–Ivanov, cap. 3\nG-04 Curvatura no positiva: espacios CAT(0) · Bridson–Haefliger II.1–II.2 o Burago–Burago–Ivanov, cap. 9\nG-05 Centros de masa en curvatura no positiva · Jost, §3.2"
   },
   {
     "objectID": "g/index.html#guía-de-ejercicios",
@@ -88,28 +109,28 @@
     "href": "biblioteca/index.html#medida",
     "title": "Biblioteca",
     "section": "Medida",
-    "text": "Medida\n\nLe Gall, Measure Theory, Probability, and Stochastic Processes. Springer, GTM 295, 2022. Libro de base, caps. 1 a 6.\nFolland, Real Analysis: Modern Techniques and Their Applications, 2.ª ed. Wiley, 1999. Ejercicios y segunda lectura.\nStein y Shakarchi, Real Analysis: Measure Theory, Integration, and Hilbert Spaces. Princeton, 2005. La medida de Lebesgue en \\mathbb R^d, de consulta.\nAxler, Measure, Integration & Real Analysis. Springer, GTM 282, 2022. Solo como banco de ejercicios."
+    "text": "Medida\n\nLe Gall, Measure Theory, Probability, and Stochastic Processes. Springer, GTM 295, 2022. Texto principal, caps. 1 a 7.\nFolland, Real Analysis: Modern Techniques and Their Applications, 2.ª ed. Wiley, 1999. Ejercicios y segunda lectura.\nStein y Shakarchi, Real Analysis: Measure Theory, Integration, and Hilbert Spaces. Princeton, 2005. La medida de Lebesgue en \\mathbb R^d, de consulta.\nAxler, Measure, Integration & Real Analysis. Springer, GTM 282, 2022. Solo como banco de ejercicios.\nEvans y Gariepy, Measure Theory and Fine Properties of Functions, ed. revisada. CRC Press,\n\nPara Teoría Geométrica de la Medida, si la curso."
   },
   {
     "objectID": "biblioteca/index.html#probabilidad",
     "href": "biblioteca/index.html#probabilidad",
     "title": "Biblioteca",
     "section": "Probabilidad",
-    "text": "Probabilidad\n\nGrimmett y Stirzaker, Probability and Random Processes, 4.ª ed. Oxford, 2020. Libro de base del primer curso.\nLe Gall, el mismo de Medida, parte II (caps. 8 a 11): probabilidad con teoría de la medida.\nDurrett, Probability: Theory and Examples, 5.ª ed. Cambridge, 2019. Para cotejar.\nFeller, An Introduction to Probability Theory and Its Applications, vols. I y II. Wiley. De consulta."
+    "text": "Probabilidad\n\nGrimmett y Stirzaker, Probability and Random Processes, 4.ª ed. Oxford, 2020. Texto principal del primer curso.\nLe Gall, el mismo de Medida, parte II (caps. 8 a 11): probabilidad con teoría de la medida.\nDurrett, Probability: Theory and Examples, 5.ª ed. Cambridge, 2019. Para cotejar.\nFeller, An Introduction to Probability Theory and Its Applications, vols. I y II. Wiley. De consulta."
   },
   {
     "objectID": "biblioteca/index.html#geometría-métrica",
     "href": "biblioteca/index.html#geometría-métrica",
     "title": "Biblioteca",
     "section": "Geometría métrica",
-    "text": "Geometría métrica\n\nBurago, Burago e Ivanov, A Course in Metric Geometry. AMS, GSM 33, 2001. Libro de base.\nBridson y Haefliger, Metric Spaces of Non-Positive Curvature. Springer, Grundlehren 319,\n\nCurvatura no positiva.\n\nJost, Nonpositive Curvature: Geometric and Analytic Aspects. Birkhäuser, 1997. Centros de masa."
+    "text": "Geometría métrica\n\nBurago, Burago e Ivanov, A Course in Metric Geometry. AMS, GSM 33, 2001. Texto principal.\nBridson y Haefliger, Metric Spaces of Non-Positive Curvature. Springer, Grundlehren 319,\n\nCurvatura no positiva.\n\nJost, Nonpositive Curvature: Geometric and Analytic Aspects. Birkhäuser, 1997. Centros de masa."
   },
   {
     "objectID": "biblioteca/index.html#papers",
     "href": "biblioteca/index.html#papers",
     "title": "Biblioteca",
     "section": "Papers",
-    "text": "Papers\n\nSturm (2003), Probability measures on metric spaces of nonpositive curvature. Contemp. Math. 338.\nSturm (2002), Nonlinear martingale theory for processes with values in metric spaces of nonpositive curvature. Ann. Probab. 30.\nBhattacharya y Patrangenaru (2003 y 2005), Large sample theory of intrinsic and extrinsic sample means on manifolds I y II. Ann. Statist. 31 y 33.\nEvans y Jaffe (2024), Limit theorems for Fréchet mean sets. Bernoulli 30."
+    "text": "Papers\n\nSturm (2003), Probability measures on metric spaces of nonpositive curvature. Contemp. Math. 338.\nSturm (2002), Nonlinear martingale theory for processes with values in metric spaces of nonpositive curvature. Ann. Probab. 30. De consulta.\nBhattacharya y Patrangenaru (2003 y 2005), Large sample theory of intrinsic and extrinsic sample means on manifolds I y II. Ann. Statist. 31 y 33.\nEvans y Jaffe (2024), Limit theorems for Fréchet mean sets. Bernoulli 30."
   },
   {
     "objectID": "biblioteca/index.html#herramientas",
@@ -130,7 +151,7 @@
     "href": "index.html#organización-de-la-página",
     "title": "Cuando el baricentro no es único",
     "section": "Organización de la página",
-    "text": "Organización de la página\nLos primeros meses son de formación. Lo organizo como una materia, en los cuatro ejes de arriba, cada uno con su libro de base. Cada unidad tiene una guía de lectura y un tablero de ejercicios, y cada eje, una guía con todos los enunciados.\nEl orden de las unidades y en qué etapa va cada una está en el trayecto."
+    "text": "Organización de la página\nLos primeros meses son de formación. Lo organizo como una materia, en los cuatro ejes de arriba, cada uno con su texto principal. Cada unidad tiene una guía de lectura y un tablero de ejercicios, y cada eje, una guía con todos los enunciados.\nEl orden de las unidades y en qué etapa va cada una está en el trayecto."
   },
   {
     "objectID": "index.html#datos",
@@ -151,14 +172,21 @@
     "href": "m/index.html",
     "title": "Medida",
     "section": "",
-    "text": "La parte abstracta de Análisis Real: σ-álgebras, medidas, la integral de Lebesgue y sus teoremas de convergencia, L^p, Fubini y Radon–Nikodym. Quiero llegar a la cursada de abril con estas nociones ya vistas. Todo lo demás se apoya acá: la probabilidad que necesito es la de teoría de la medida, y el baricentro se define con una integral contra P.\nLibro de base: Le Gall, Measure Theory, Probability, and Stochastic Processes (Springer, 2022), caps. 1 a 7. Ejercicios y segunda lectura: Folland, Real Analysis (2.ª ed.), caps. 1 a 3 y 6. Para la medida de Lebesgue en \\mathbb R^d vista de forma concreta, Stein–Shakarchi.\nCuando empiece la cursada, este eje pasa a acompañarla."
+    "text": "La parte abstracta de Análisis Real: σ-álgebras, medidas, la integral de Lebesgue y sus teoremas de convergencia, L^p, Fubini y Radon–Nikodym. Quiero llegar a la cursada de marzo con estas nociones ya vistas. Todo lo demás se apoya acá: la probabilidad que necesito es la de teoría de la medida, y el baricentro se define con una integral contra P.\nTexto principal: Le Gall, Measure Theory, Probability, and Stochastic Processes (Springer, 2022), caps. 1 a 7.\nEjercicios y segunda lectura: Folland, Real Analysis (2.ª ed.), caps. 1 a 3 y 6.\nLa medida de Lebesgue en \\mathbb R^d, de forma concreta: Stein–Shakarchi.\nDesde marzo, este eje pasa a acompañar la cursada de Análisis Real. Si curso también Teoría Geométrica de la Medida, la base de ahí es Evans y Gariepy, Measure Theory and Fine Properties of Functions."
   },
   {
-    "objectID": "m/index.html#unidades",
-    "href": "m/index.html#unidades",
+    "objectID": "m/index.html#preparación-diciembre-enero-y-febrero",
+    "href": "m/index.html#preparación-diciembre-enero-y-febrero",
     "title": "Medida",
-    "section": "Unidades",
-    "text": "Unidades\n\nM-01Espacios medibles, medidas y funciones mediblesLe Gall, cap. 1por empezar · etapa 1\nM-02La integral y los teoremas de convergenciaLe Gall, cap. 2por empezar · etapa 1\nM-03Construcción de medidas; la medida de LebesgueLe Gall, cap. 3por empezar · etapa 1\nM-04Espacios LpLe Gall, cap. 4por empezar · etapa 2\nM-05Medidas producto y FubiniLe Gall, cap. 5por armar · etapa 2\nM-06Medidas con signo y Radon–NikodymLe Gall, cap. 6por armar · etapa 2\nM-07Cambio de variables en ℝdLe Gall, cap. 7por armar · etapa 2"
+    "section": "Preparación · diciembre, enero y febrero",
+    "text": "Preparación · diciembre, enero y febrero\n\nM-01Espacios medibles, medidas y funciones mediblesLe Gall, cap. 1por empezar\nM-02La integral y los teoremas de convergenciaLe Gall, cap. 2por empezar\nM-03Construcción de medidas; la medida de LebesgueLe Gall, cap. 3por empezar"
+  },
+  {
+    "objectID": "m/index.html#lo-que-sigue-desde-marzo-de-2027",
+    "href": "m/index.html#lo-que-sigue-desde-marzo-de-2027",
+    "title": "Medida",
+    "section": "Lo que sigue · desde marzo de 2027",
+    "text": "Lo que sigue · desde marzo de 2027\nSin orden fijo: lo ordeno en marzo, con Análisis Real en curso.\n\nM-04 Espacios Lp · Le Gall, cap. 4\nM-05 Medidas producto y Fubini · Le Gall, cap. 5\nM-06 Medidas con signo y Radon–Nikodym · Le Gall, cap. 6\nM-07 Cambio de variables en ℝd · Le Gall, cap. 7"
   },
   {
     "objectID": "m/index.html#guía-de-ejercicios",
@@ -180,5 +208,26 @@
     "title": "Simulaciones",
     "section": "",
     "text": "Sobre el círculo, con la distancia medida por el arco, tomo una distribución P que pone la mitad de la masa en un arco alrededor del ángulo 0 y la otra mitad en un arco alrededor de \\pi-\\delta. Con \\delta=0, P es simétrica respecto de los dos ejes y la función F(x)=\\int d(x,y)^2\\,dP(y) tiene dos mínimos, cerca de \\pm\\pi/2.\nLa media de una muestra Y_1,\\dots,Y_n minimiza F_n(x)=\\frac1n\\sum_{i=1}^n d(x,Y_i)^2. Con \\delta=0 salta entre los dos baricentros y no se queda en ninguno: termina cerca del conjunto de baricentros, pero como punto no converge. Repetir 400 veces sortea muchas muestras del mismo tamaño y cuenta de qué lado cae la media; por la simetría, tiene que salir mitad y mitad. Con \\delta&gt;0 el baricentro es uno solo y la media se queda cerca de él."
+  },
+  {
+    "objectID": "simulaciones.html#la-media-inductiva",
+    "href": "simulaciones.html#la-media-inductiva",
+    "title": "Simulaciones",
+    "section": "La media inductiva",
+    "text": "La media inductiva\nHay otra forma de promediar, que no pide minimizar nada. Se arranca en S_1=Y_1, y S_n es el punto del segmento geodésico de S_{n-1} a Y_n que está a fracción 1/n del camino (Sturm 2003, Def. 4.6, p. 16). En \\mathbb R^d da el promedio de siempre:\n\nS_n=S_{n-1}+\\frac{1}{n}\\,(Y_n-S_{n-1})=\\frac{1}{n}\\sum_{i=1}^n Y_i .\n\nEn un espacio de curvatura no positiva (NPC), donde entre dos puntos hay una sola geodésica, Sturm prueba que S_n converge al baricentro: en probabilidad, y casi seguramente si las Y_i están acotadas. Es su ley de grandes números (Teo. 4.7, p. 16). El círculo no es NPC, porque dos puntos opuestos se unen por dos arcos, así que ese teorema no dice nada acá. Si Y_n cae justo en el punto opuesto a S_{n-1}, elijo uno de los dos arcos al azar.\nAbajo corren las dos medias sobre la misma muestra, con la misma P que arriba. Con \\delta=0, la de Fréchet salta de un baricentro al otro. La inductiva elige uno en los primeros puntos y no cambia más de lado: cada paso la corre a lo sumo \\pi/n. Cuál elige es al azar, mitad y mitad.\nCon \\delta&gt;0 el baricentro es uno solo, cerca de (\\pi-\\delta)/2, pero F sigue teniendo un mínimo local del otro lado, cerca de -(\\pi+\\delta)/2. En el círculo, la inductiva avanza por descenso de gradiente: cada movimiento baja por \\tfrac12\\,d(\\cdot,Y_n)^2, con tamaño de paso 1/n. En promedio baja por F, pero no sabe cuál de los dos pozos es el más hondo. Con \\delta=0.2 se queda en el equivocado en una de cada cuatro muestras, más o menos. La de Fréchet, con n grande, va al baricentro.\nAdemás, S_n depende del orden de la muestra (Sturm 2003, Obs. 4.8 (i), p. 16); la media de Fréchet, no. Reordenar vuelve a correr las dos sobre la misma muestra en otro orden. Con \\delta=0 la inductiva termina del otro lado la mitad de las veces. Repetir 400 veces sortea muestras del mismo tamaño y cuenta de qué lado termina cada una. El eje de n va en escala logarítmica, para que se vean los primeros pasos."
+  },
+  {
+    "objectID": "simulaciones.html#un-árbol-donde-el-baricentro-es-único",
+    "href": "simulaciones.html#un-árbol-donde-el-baricentro-es-único",
+    "title": "Simulaciones",
+    "section": "Un árbol, donde el baricentro es único",
+    "text": "Un árbol, donde el baricentro es único\nTomo tres segmentos de largo 1 pegados por un extremo, como una Y. Es el trípode T: llamo o al centro y A, B, C a las ramas. La distancia se mide caminando por el árbol. Si s y t son las distancias a o, dos puntos de la misma rama están a |s-t|, y dos de ramas distintas, a s+t (Sturm 2003, Ej. 3.2, p. 9).\nT no es euclídeo, pero entre dos puntos hay un solo camino más corto, y con eso alcanza. Los árboles son NPC (Sturm 2003, Prop. 3.4, p. 10). Más todavía: los \\mathbb R-árboles son CAT(\\kappa) para todo \\kappa, porque sus triángulos geodésicos son degenerados (Bridson–Haefliger, Ej. II.1.15 (5), p. 167). En un espacio NPC, F(x)=\\int d(x,y)^2\\,dP(y) es uniformemente convexa a lo largo de cada geodésica z_t:\n\nF(z_t)\\le(1-t)\\,F(z_0)+t\\,F(z_1)-t(1-t)\\,d(z_0,z_1)^2 .\n\nEntonces tiene un solo mínimo, y el baricentro es único para cualquier P (Sturm 2003, Prop. 4.3, p. 14). En el círculo esto falla por el lazo: dos puntos opuestos se unen por dos arcos.\nEn el trípode el baricentro se calcula. Sobre la rama i, a distancia t de o, y con |y|=d(o,y),\n\n\\begin{aligned}\nF(t)&=\\int_{\\text{rama } i}(t-|y|)^2\\,dP(y)+\\int_{\\text{fuera de } i}(t+|y|)^2\\,dP(y)\\\\\n&=t^2-2t\\,b_i+\\int |y|^2\\,dP(y),\n\\end{aligned}\n\ndonde r_i es el primer momento de la rama i y b_i compara el de i con el de las otras dos:\n\nr_i=\\int_{\\text{rama } i}|y|\\,dP(y),\\qquad b_i=r_i-\\sum_{j\\ne i}r_j .\n\nSobre cada rama, F es una parábola, con pendiente -2b_i en o y mínimo en t=b_i. A lo sumo un b_i es positivo. Si b_i&gt;0, el baricentro está sobre la rama i, a distancia b_i de o; si no, es o (Sturm 2003, Prop. 5.7, p. 22).\nLa regla, entonces, no es sobre la masa: el baricentro sale por la rama que tiene más de la mitad del primer momento \\int|y|\\,dP. Si dentro de cada rama la masa se reparte de la misma forma, el momento de cada una es proporcional a su masa y las dos reglas coinciden. Si no, una rama puede tener casi toda la masa, pegada al centro, y no mover el baricentro. Sturm da un ejemplo que cae justo en el borde:\n\nP=\\tfrac12\\,\\delta_{(1,1)}+\\tfrac14\\,\\delta_{(2,1)}+\\tfrac14\\,\\delta_{(3,1)},\n\ncon (i,1) la punta de la rama i: la mitad de la masa en una punta y un cuarto en cada una de las otras dos. La primera rama tiene exactamente la mitad del momento, y el baricentro es o (Sturm 2003, p. 27).\nAbajo, la masa de cada rama se elige con los deslizadores, y se normaliza para que sume 1. Dentro de B y de C la masa es uniforme hasta la punta. Dentro de A es uniforme entre o y el alcance de A. Con alcance 1, la regla es la de la masa. Achicándolo, A puede tener más de la mitad de la masa y el baricentro igual quedarse en o. Arranca en \\tfrac12, \\tfrac14, \\tfrac14, en el borde, como en el ejemplo de Sturm.\nLas tres curvas son F sobre cada rama, de o a la punta. Las dos barras comparan la masa y el momento de cada rama con la mitad. La media de la muestra se calcula con la misma fórmula, con los momentos de la muestra en lugar de los de P. Esos momentos convergen por la ley de grandes números de siempre, así que la media de la muestra va al baricentro."
+  },
+  {
+    "objectID": "simulaciones.html#triángulos-de-comparación",
+    "href": "simulaciones.html#triángulos-de-comparación",
+    "title": "Simulaciones",
+    "section": "Triángulos de comparación",
+    "text": "Triángulos de comparación\nUn triángulo geodésico son tres puntos z, x_0, x_1 de un espacio métrico y tres geodésicas que los unen, los lados. Su triángulo de comparación es un triángulo del plano con los mismos tres largos. Existe siempre, porque las tres distancias cumplen la desigualdad triangular. Cada punto de un lado tiene su punto de comparación, a las mismas distancias de los extremos (Bridson–Haefliger, II.1, p. 158).\nEl espacio es CAT(0) si ningún triángulo es más gordo que su comparación: dos puntos del triángulo nunca están más lejos que sus puntos de comparación (Bridson–Haefliger, Def. II.1.1, p. 158). Alcanza con medir desde un vértice. Si x_t es el punto del lado de x_0 a x_1 que está a fracción t de x_0, la condición es d(z,x_t)\\le d(\\bar z,\\bar x_t) en todos los triángulos (Bridson–Haefliger, Prop. II.1.7 (2), p. 161).\nDel lado del plano, la distancia sale de la ley del coseno:\n\nd(\\bar z,\\bar x_t)^2=(1-t)\\,d(z,x_0)^2+t\\,d(z,x_1)^2-t(1-t)\\,d(x_0,x_1)^2 .\n\nEntonces la condición CAT(0) desde z dice\n\nd(z,x_t)^2\\le(1-t)\\,d(z,x_0)^2+t\\,d(z,x_1)^2-t(1-t)\\,d(x_0,x_1)^2 ,\n\nque es la desigualdad (2.3) de Sturm (Sturm 2003, Prop. 2.3, p. 5). Con t=\\tfrac12 es la (2.1), con la que Sturm define los espacios NPC (Def. 2.1, p. 4). Los dos libros hablan de lo mismo: un espacio NPC es un CAT(0) completo, lo que los dos llaman espacio de Hadamard (Sturm 2003, p. 4; Bridson–Haefliger, p. 159).\nDe acá sale la convexidad de la sección anterior. Si en la (2.3) cambio z por un punto y sorteado con P y promedio, a la izquierda queda F(x_t), y a la derecha,\n\n(1-t)\\,F(x_0)+t\\,F(x_1)-t(1-t)\\,d(x_0,x_1)^2 .\n\nLa desigualdad de cada triángulo, promediada, es la que deja un solo baricentro.\nAbajo hay un triángulo en tres espacios: la esfera unitaria, vista desde el polo, con curvatura 1; el plano, con 0; y el plano hiperbólico, en el disco de Poincaré, con -1. Los vértices se arrastran, y t corre x_t por el lado opuesto a z. Debajo, a la izquierda, está el triángulo de comparación. A la derecha, d(z,x_t)^2 para cada t, la curva llena, contra el lado derecho de la (2.3), la punteada.\nEn el hiperbólico la curva queda por debajo. El plano hiperbólico es CAT(-1), y por eso también CAT(0) (Bridson–Haefliger, Teo. II.1.12, p. 165). En el plano las dos coinciden. En la esfera queda por arriba, en todos los triángulos que no son degenerados: la desigualdad falla. Que la esfera no es CAT(0) se ve también de lejos. Dos puntos opuestos se unen por infinitas geodésicas, y en un espacio CAT(0) la geodésica es única (Bridson–Haefliger, Prop. II.1.4 (1), p. 160). Es lo mismo que pasaba en el círculo de la primera simulación. Con triángulos chicos la diferencia se achica: de cerca, los tres espacios se parecen al plano."
   }
 ]
