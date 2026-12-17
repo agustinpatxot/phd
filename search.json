@@ -2,16 +2,16 @@
   {
     "objectID": "trayecto.html",
     "href": "trayecto.html",
-    "title": "Trayecto",
+    "title": "Recorrido",
     "section": "",
     "text": "La primer etapa es de estudio y preparación, y la organicé en cuatro ejes: medida, probabilidad, geometría métrica y lectura de papers. Cada eje avanza por unidades, y cada unidad tiene un libro o un paper de base y ejercicios.\nPor ahora, planificamos en detalle la preparación a lo largo del verano, con el foco en la geometría métrica. A partir de marzo comienzo a cursar Análisis Real, quizá junto con la optativa de Teoría Geométrica de la Medida. El resto queda como horizonte, y se organiza una vez cubierta la primer etapa.\nLas fechas son aproximadas.\nterminadaen cursopor empezar"
   },
   {
     "objectID": "trayecto.html#contenidos",
     "href": "trayecto.html#contenidos",
-    "title": "Trayecto",
+    "title": "Recorrido",
     "section": "Contenidos",
-    "text": "Contenidos\nPreparaciónDiciembre, enero y febreroMedidaEspacios medibles, medidas y funciones mediblesLa integral y los teoremas de convergenciaConstrucción de medidas; la medida de LebesgueProbabilidadEventos, probabilidad condicional, independencia y variables aleatoriasVariables aleatorias discretasGeometría métricaEspacios métricos, a la manera de la geometría métricaEspacios de longitudLecturasEspacios geodésicos y funciones convexasEspacios NPC globalesHorizonteDesde marzo de 2027CursadasAnálisis Real (DM) · confirmadaTeoría Geométrica de la Medida (optativa del DM) · a confirmarMedidaEspacios LpMedidas producto y FubiniMedidas con signo y Radon–NikodymCambio de variables en ℝdProbabilidadVariables aleatorias continuasFunciones generatrices y característicasConvergencia de variables aleatoriasFundamentos de la probabilidad con medidaIndependenciaConvergencia: leyes de grandes números y TCLEsperanza condicionalGeometría métricaConstrucciones: pegados, cocientes, productosCurvatura no positiva: espacios CAT(0)Centros de masa en curvatura no positivaLecturasBaricentrosMedias convexasMedias intrínsecas y extrínsecas en variedadesTeoremas límite para conjuntos de medias de FréchetEl TCL para medias en variedades"
+    "text": "Contenidos\nPreparaciónDiciembre, enero y febreroMedidaEspacios medibles, medidas y funciones mediblesLa integral y los teoremas de convergenciaConstrucción de medidas; la medida de LebesgueProbabilidadEventos, probabilidad condicional, independencia y variables aleatoriasVariables aleatorias discretasGeometría métricaEspacios métricos, a la manera de la geometría métricaEspacios de longitudLecturasEspacios geodésicos y funciones convexasEspacios NPC globalesHorizonteA partir de marzo de 2027CursadasAnálisis Real (DM) · confirmadaTeoría Geométrica de la Medida (optativa del DM) · a confirmarMedidaEspacios LpMedidas producto y FubiniMedidas con signo y Radon–NikodymCambio de variables en ℝdProbabilidadVariables aleatorias continuasFunciones generatrices y característicasConvergencia de variables aleatoriasFundamentos de la probabilidad con medidaIndependenciaConvergencia: leyes de grandes números y TCLEsperanza condicionalGeometría métricaConstrucciones: pegados, cocientes, productosCurvatura no positiva: espacios CAT(0)Centros de masa en curvatura no positivaLecturasBaricentrosMedias convexasMedias intrínsecas y extrínsecas en variedadesTeoremas límite para conjuntos de medias de FréchetEl TCL para medias en variedades"
   },
   {
     "objectID": "p/index.html",
@@ -28,11 +28,11 @@
     "text": "Preparación · diciembre, enero y febrero\n\nP-01Eventos, probabilidad condicional, independencia y variables aleatoriasGrimmett–Stirzaker, caps. 1 y 2por empezar\nP-02Variables aleatorias discretasGrimmett–Stirzaker, cap. 3por empezar"
   },
   {
-    "objectID": "p/index.html#lo-que-sigue-desde-marzo-de-2027",
-    "href": "p/index.html#lo-que-sigue-desde-marzo-de-2027",
+    "objectID": "p/index.html#horizonte-a-partir-de-marzo-de-2027",
+    "href": "p/index.html#horizonte-a-partir-de-marzo-de-2027",
     "title": "Probabilidad",
-    "section": "Lo que sigue · desde marzo de 2027",
-    "text": "Lo que sigue · desde marzo de 2027\nSin orden fijo: lo ordeno en marzo, con Análisis Real en curso.\n\nP-03 Variables aleatorias continuas · Grimmett–Stirzaker, cap. 4\nP-04 Funciones generatrices y características · Grimmett–Stirzaker, cap. 5\nP-05 Convergencia de variables aleatorias · Grimmett–Stirzaker, cap. 7\nP-06 Fundamentos de la probabilidad con medida · Le Gall, cap. 8\nP-07 Independencia · Le Gall, cap. 9\nP-08 Convergencia: leyes de grandes números y TCL · Le Gall, cap. 10\nP-09 Esperanza condicional · Le Gall, cap. 11"
+    "section": "Horizonte · a partir de marzo de 2027",
+    "text": "Horizonte · a partir de marzo de 2027\nSin orden fijo: lo ordeno en marzo, con Análisis Real en curso.\n\nP-03 Variables aleatorias continuas · Grimmett–Stirzaker, cap. 4\nP-04 Funciones generatrices y características · Grimmett–Stirzaker, cap. 5\nP-05 Convergencia de variables aleatorias · Grimmett–Stirzaker, cap. 7\nP-06 Fundamentos de la probabilidad con medida · Le Gall, cap. 8\nP-07 Independencia · Le Gall, cap. 9\nP-08 Convergencia: leyes de grandes números y TCL · Le Gall, cap. 10\nP-09 Esperanza condicional · Le Gall, cap. 11"
   },
   {
     "objectID": "p/index.html#guía-de-ejercicios",
@@ -56,11 +56,11 @@
     "text": "Preparación · diciembre, enero y febrero\n\nL-01Espacios geodésicos y funciones convexasSturm (2003), §1por empezar\nL-02Espacios NPC globalesSturm (2003), §2por empezar"
   },
   {
-    "objectID": "l/index.html#lo-que-sigue-desde-marzo-de-2027",
-    "href": "l/index.html#lo-que-sigue-desde-marzo-de-2027",
+    "objectID": "l/index.html#horizonte-a-partir-de-marzo-de-2027",
+    "href": "l/index.html#horizonte-a-partir-de-marzo-de-2027",
     "title": "Lecturas",
-    "section": "Lo que sigue · desde marzo de 2027",
-    "text": "Lo que sigue · desde marzo de 2027\nSin orden fijo: lo ordeno en marzo, con Análisis Real en curso.\n\nL-03 Baricentros · Sturm (2003), §4\nL-04 Medias convexas · Sturm (2003), §7\nL-05 Medias intrínsecas y extrínsecas en variedades · Bhattacharya–Patrangenaru I, §1–2\nL-06 Teoremas límite para conjuntos de medias de Fréchet · Evans–Jaffe, intro, §2 y §4\nL-07 El TCL para medias en variedades · Bhattacharya–Patrangenaru II, §2.1"
+    "section": "Horizonte · a partir de marzo de 2027",
+    "text": "Horizonte · a partir de marzo de 2027\nSin orden fijo: lo ordeno en marzo, con Análisis Real en curso.\n\nL-03 Baricentros · Sturm (2003), §4\nL-04 Medias convexas · Sturm (2003), §7\nL-05 Medias intrínsecas y extrínsecas en variedades · Bhattacharya–Patrangenaru I, §1–2\nL-06 Teoremas límite para conjuntos de medias de Fréchet · Evans–Jaffe, intro, §2 y §4\nL-07 El TCL para medias en variedades · Bhattacharya–Patrangenaru II, §2.1"
   },
   {
     "objectID": "l/index.html#guía-de-ejercicios",
@@ -84,11 +84,11 @@
     "text": "Preparación · diciembre, enero y febrero\n\nG-01Espacios métricos, a la manera de la geometría métricaBurago–Burago–Ivanov, cap. 1por empezar\nG-02Espacios de longitudBurago–Burago–Ivanov, cap. 2por empezar"
   },
   {
-    "objectID": "g/index.html#lo-que-sigue-desde-marzo-de-2027",
-    "href": "g/index.html#lo-que-sigue-desde-marzo-de-2027",
+    "objectID": "g/index.html#horizonte-a-partir-de-marzo-de-2027",
+    "href": "g/index.html#horizonte-a-partir-de-marzo-de-2027",
     "title": "Geometría métrica",
-    "section": "Lo que sigue · desde marzo de 2027",
-    "text": "Lo que sigue · desde marzo de 2027\nSin orden fijo: lo ordeno en marzo, con Análisis Real en curso.\n\nG-03 Construcciones: pegados, cocientes, productos · Burago–Burago–Ivanov, cap. 3\nG-04 Curvatura no positiva: espacios CAT(0) · Bridson–Haefliger II.1–II.2 o Burago–Burago–Ivanov, cap. 9\nG-05 Centros de masa en curvatura no positiva · Jost, §3.2"
+    "section": "Horizonte · a partir de marzo de 2027",
+    "text": "Horizonte · a partir de marzo de 2027\nSin orden fijo: lo ordeno en marzo, con Análisis Real en curso.\n\nG-03 Construcciones: pegados, cocientes, productos · Burago–Burago–Ivanov, cap. 3\nG-04 Curvatura no positiva: espacios CAT(0) · Bridson–Haefliger II.1–II.2 o Burago–Burago–Ivanov, cap. 9\nG-05 Centros de masa en curvatura no positiva · Jost, §3.2"
   },
   {
     "objectID": "g/index.html#guía-de-ejercicios",
@@ -142,28 +142,28 @@
   {
     "objectID": "index.html#resumen",
     "href": "index.html#resumen",
-    "title": "Cuando el baricentro no es único",
+    "title": "Medias de Fréchet en espacios métricos",
     "section": "Resumen",
-    "text": "Resumen\nDado un espacio métrico (X,d) y una medida de probabilidad P sobre X, el baricentro de P (Fréchet 1948; Bhattacharya y Patrangenaru 2003, Def. 2.1, p. 4) es el punto que minimiza\nF(x)=\\int_X d(x,y)^2\\,dP(y).\nEn \\mathbb R^n, el baricentro es único y es la esperanza (Sturm 2003, Prop. 5.4). En un espacio métrico arbitrario, en cambio, la unicidad no está garantizada. Este es el caso, por ejemplo, del círculo (Bhattacharya y Patrangenaru 2003, Obs. 2.6, p. 11), la esfera (Bhattacharya y Patrangenaru 2003, Ej. 2.2, pp. 7–8) o en espacios de Wasserstein.\nCuando el baricentro es único, Ziezold (1977), Bhattacharya–Patrangenaru (2003, Teo. 2.3, p. 8) y Sturm (2003, Prop. 6.6) probaron que el baricentro empírico converge a él. En ausencia de unicidad, se sabe que el empírico termina cerca del conjunto de baricentros (Bhattacharya y Patrangenaru 2003, Teo. 2.3(a), p. 8; Evans y Jaffe 2024, Cor. 4.5), pero no cómo se reparte entre ellos. Ésta es la pregunta que queremos responder."
+    "text": "Resumen\nDado un espacio métrico (X,d) y una medida de probabilidad P sobre X, se considera la función\nF(x)=\\int_X d(x,y)^2\\,dP(y).\nUn baricentro de P, también llamado media de Fréchet (Fréchet 1948), es un punto que minimiza F. Puede haber más de uno, así que en general lo que se define es el conjunto de baricentros: el de todos los minimizadores (Bhattacharya y Patrangenaru 2003, Def. 2.1, p. 4).\nEn \\mathbb R^n, el baricentro es único y es la esperanza (Sturm 2003, Prop. 5.4). En un espacio métrico arbitrario, en cambio, la unicidad no está garantizada. Este es el caso, por ejemplo, del círculo (Bhattacharya y Patrangenaru 2003, Obs. 2.6, p. 11), la esfera (Bhattacharya y Patrangenaru 2003, Ej. 2.2, pp. 7–8) o en espacios de Wasserstein.\nCuando el baricentro es único, Ziezold (1977), Bhattacharya–Patrangenaru (2003, Teo. 2.3, p. 8) y Sturm (2003, Prop. 6.6) probaron que el baricentro empírico converge a él. En ausencia de unicidad, se sabe que el empírico termina cerca del conjunto de baricentros (Bhattacharya y Patrangenaru 2003, Teo. 2.3(a), p. 8; Evans y Jaffe 2024, Cor. 4.5), pero no cómo se reparte entre ellos. Ésta es la pregunta que queremos responder."
   },
   {
     "objectID": "index.html#organización-de-la-página",
     "href": "index.html#organización-de-la-página",
-    "title": "Cuando el baricentro no es único",
+    "title": "Medias de Fréchet en espacios métricos",
     "section": "Organización de la página",
-    "text": "Organización de la página\nLos primeros meses son de formación. Lo organizo como una materia, en los cuatro ejes de arriba, cada uno con su texto principal. Cada unidad tiene una guía de lectura y un tablero de ejercicios, y cada eje, una guía con todos los enunciados.\nEl orden de las unidades y en qué etapa va cada una está en el trayecto."
+    "text": "Organización de la página\nLas cuatro tarjetas de arriba son los ejes de estudio: medida, probabilidad, geometría métrica y lecturas. En la página de cada eje está qué cubre, con qué libro lo estudio y sus unidades, con el avance de cada una.\nEl recorrido ordena todo en el tiempo: qué veo en la preparación del verano y qué queda para después de marzo.\nEn Simulaciones hay ejemplos para mover a mano: el círculo y la esfera, donde el baricentro no es único, la media inductiva, un árbol y triángulos de comparación.\nLa Biblioteca junta los libros y papers de cada eje."
   },
   {
     "objectID": "index.html#datos",
     "href": "index.html#datos",
-    "title": "Cuando el baricentro no es único",
+    "title": "Medias de Fréchet en espacios métricos",
     "section": "Datos",
-    "text": "Datos\n\n\n\n\n\n\n\nDirector\nPablo Groisman (UBA)\n\n\nCodirector\nSergio I. López (UNAM)\n\n\nLugar\nIMAS (UBA–CONICET)\n\n\nInicio\nabril de 2027\n\n\nPlan de beca\nBaricentros empíricos y medias inductivas en espacios métricos medidos en ausencia de unicidad (CONICET)\n\n\n\nCon Pablo y Sergio nos juntamos cada tanto a ver cómo va. Lo que preparo para cada encuentro y lo que se decide queda en Encuentros."
+    "text": "Datos\n\n\n\n\n\n\n\nDirector\nPablo Groisman (UBA)\n\n\nCodirector\nSergio I. López (UNAM)\n\n\nLugar\nIMAS (UBA–CONICET)\n\n\nInicio\nabril de 2027\n\n\nPlan de beca\nBaricentros empíricos y medias inductivas en espacios métricos medidos en ausencia de unicidad (CONICET)"
   },
   {
     "objectID": "index.html#referencias",
     "href": "index.html#referencias",
-    "title": "Cuando el baricentro no es único",
+    "title": "Medias de Fréchet en espacios métricos",
     "section": "Referencias",
     "text": "Referencias\n\n\nBhattacharya, Rabi, y Vic Patrangenaru. 2003. «Large sample theory of intrinsic and extrinsic sample means on manifolds I». The Annals of Statistics 31 (1): 1-29.\n\n\nEvans, Steven N., y Adam Quinn Jaffe. 2024. «Limit theorems for Fréchet mean sets». Bernoulli 30 (1): 419-47.\n\n\nFréchet, Maurice. 1948. «Les éléments aléatoires de nature quelconque dans un espace distancié». Annales de l’Institut Henri Poincaré 10: 215-310.\n\n\nSturm, Karl-Theodor. 2003. «Probability measures on metric spaces of nonpositive curvature». Contemporary Mathematics 338: 357-90.\n\n\nZiezold, Herbert. 1977. «On expected figures and a strong law of large numbers for random elements in quasi-metric spaces». Transactions of the Seventh Prague Conference on Information Theory, Statistical Decision Functions, Random Processes, 591-602."
   },
@@ -182,11 +182,11 @@
     "text": "Preparación · diciembre, enero y febrero\n\nM-01Espacios medibles, medidas y funciones mediblesLe Gall, cap. 1por empezar\nM-02La integral y los teoremas de convergenciaLe Gall, cap. 2por empezar\nM-03Construcción de medidas; la medida de LebesgueLe Gall, cap. 3por empezar"
   },
   {
-    "objectID": "m/index.html#lo-que-sigue-desde-marzo-de-2027",
-    "href": "m/index.html#lo-que-sigue-desde-marzo-de-2027",
+    "objectID": "m/index.html#horizonte-a-partir-de-marzo-de-2027",
+    "href": "m/index.html#horizonte-a-partir-de-marzo-de-2027",
     "title": "Medida",
-    "section": "Lo que sigue · desde marzo de 2027",
-    "text": "Lo que sigue · desde marzo de 2027\nSin orden fijo: lo ordeno en marzo, con Análisis Real en curso.\n\nM-04 Espacios Lp · Le Gall, cap. 4\nM-05 Medidas producto y Fubini · Le Gall, cap. 5\nM-06 Medidas con signo y Radon–Nikodym · Le Gall, cap. 6\nM-07 Cambio de variables en ℝd · Le Gall, cap. 7"
+    "section": "Horizonte · a partir de marzo de 2027",
+    "text": "Horizonte · a partir de marzo de 2027\nSin orden fijo: lo ordeno en marzo, con Análisis Real en curso.\n\nM-04 Espacios Lp · Le Gall, cap. 4\nM-05 Medidas producto y Fubini · Le Gall, cap. 5\nM-06 Medidas con signo y Radon–Nikodym · Le Gall, cap. 6\nM-07 Cambio de variables en ℝd · Le Gall, cap. 7"
   },
   {
     "objectID": "m/index.html#guía-de-ejercicios",
@@ -210,11 +210,18 @@
     "text": "Sobre el círculo, con la distancia medida por el arco, tomo una distribución P que pone la mitad de la masa en un arco alrededor del ángulo 0 y la otra mitad en un arco alrededor de \\pi-\\delta. Con \\delta=0, P es simétrica respecto de los dos ejes y la función F(x)=\\int d(x,y)^2\\,dP(y) tiene dos mínimos, cerca de \\pm\\pi/2.\nLa media de una muestra Y_1,\\dots,Y_n minimiza F_n(x)=\\frac1n\\sum_{i=1}^n d(x,Y_i)^2. Con \\delta=0 salta entre los dos baricentros y no se queda en ninguno: termina cerca del conjunto de baricentros, pero como punto no converge. Repetir 400 veces sortea muchas muestras del mismo tamaño y cuenta de qué lado cae la media; por la simetría, tiene que salir mitad y mitad. Con \\delta&gt;0 el baricentro es uno solo y la media se queda cerca de él."
   },
   {
+    "objectID": "simulaciones.html#la-esfera-un-círculo-entero-de-baricentros",
+    "href": "simulaciones.html#la-esfera-un-círculo-entero-de-baricentros",
+    "title": "Simulaciones",
+    "section": "La esfera: un círculo entero de baricentros",
+    "text": "La esfera: un círculo entero de baricentros\nEn la esfera unitaria S^2, la distancia entre dos puntos es el ángulo entre ellos, d(x,y)=\\arccos\\langle x,y\\rangle, el largo del arco de círculo máximo más corto que los une (Burago–Burago–Ivanov, Ej. 1.2.25, p. 7). La colatitud de un punto es su distancia al polo norte.\nTomo una P que no cambia al girar la esfera alrededor del eje de los polos. Pongo una fracción p de la masa en una franja alrededor del paralelo de colatitud \\alpha, y el resto en la franja simétrica, alrededor de \\pi-\\alpha. Si una isometría deja quieta a P, deja quieta a F, y entonces manda baricentros en baricentros. Acá eso vale para todas las rotaciones alrededor del eje, así que el conjunto de baricentros es una unión de paralelos y de polos (Bhattacharya–Patrangenaru 2003, Prop. 2.2 y Ej. 2.2, pp. 7–8). Un baricentro fuera del eje arrastra a todo su paralelo.\nCon p=\\tfrac12 y las franjas cerca de los polos, cada meridiano repite el ejemplo del círculo: la masa arriba y abajo, y F mínima en el medio. Los baricentros son todo el ecuador. Si las franjas bajan hacia el ecuador, pasado \\alpha\\approx0.94 los baricentros pasan a ser los dos polos. Con p&gt;\\tfrac12 se rompe la simetría entre norte y sur, y no alcanza: mientras el mínimo de F caiga fuera del eje, hay un paralelo entero de baricentros. El baricentro es único recién cuando cae en el polo norte, con \\alpha grande.\nLa media de la muestra minimiza F_n. La busco en una grilla sobre la esfera y la ajusto con unos pasos de descenso. Su colatitud va hacia la de los baricentros: con probabilidad uno, el conjunto de medias de la muestra termina dentro de cualquier entorno del conjunto de baricentros (Bhattacharya–Patrangenaru 2003, Teo. 2.3 (a), p. 8). Su longitud, en cambio, no tiene adónde ir. Girar la muestra gira su media, y girar la muestra no cambia su ley, porque P no cambia al girarla. Entonces, para cada n, la longitud de la media es uniforme: no se acerca a ningún punto fijo del ecuador. Repetir 400 veces sortea muestras del mismo tamaño y marca la media de cada una.\nLa esfera se gira arrastrándola. El gráfico de arriba es F sobre un meridiano, que por la simetría es el mismo en todos, y F_n sobre el meridiano de la media."
+  },
+  {
     "objectID": "simulaciones.html#la-media-inductiva",
     "href": "simulaciones.html#la-media-inductiva",
     "title": "Simulaciones",
     "section": "La media inductiva",
-    "text": "La media inductiva\nHay otra forma de promediar, que no pide minimizar nada. Se arranca en S_1=Y_1, y S_n es el punto del segmento geodésico de S_{n-1} a Y_n que está a fracción 1/n del camino (Sturm 2003, Def. 4.6, p. 16). En \\mathbb R^d da el promedio de siempre:\n\nS_n=S_{n-1}+\\frac{1}{n}\\,(Y_n-S_{n-1})=\\frac{1}{n}\\sum_{i=1}^n Y_i .\n\nEn un espacio de curvatura no positiva (NPC), donde entre dos puntos hay una sola geodésica, Sturm prueba que S_n converge al baricentro: en probabilidad, y casi seguramente si las Y_i están acotadas. Es su ley de grandes números (Teo. 4.7, p. 16). El círculo no es NPC, porque dos puntos opuestos se unen por dos arcos, así que ese teorema no dice nada acá. Si Y_n cae justo en el punto opuesto a S_{n-1}, elijo uno de los dos arcos al azar.\nAbajo corren las dos medias sobre la misma muestra, con la misma P que arriba. Con \\delta=0, la de Fréchet salta de un baricentro al otro. La inductiva elige uno en los primeros puntos y no cambia más de lado: cada paso la corre a lo sumo \\pi/n. Cuál elige es al azar, mitad y mitad.\nCon \\delta&gt;0 el baricentro es uno solo, cerca de (\\pi-\\delta)/2, pero F sigue teniendo un mínimo local del otro lado, cerca de -(\\pi+\\delta)/2. En el círculo, la inductiva avanza por descenso de gradiente: cada movimiento baja por \\tfrac12\\,d(\\cdot,Y_n)^2, con tamaño de paso 1/n. En promedio baja por F, pero no sabe cuál de los dos pozos es el más hondo. Con \\delta=0.2 se queda en el equivocado en una de cada cuatro muestras, más o menos. La de Fréchet, con n grande, va al baricentro.\nAdemás, S_n depende del orden de la muestra (Sturm 2003, Obs. 4.8 (i), p. 16); la media de Fréchet, no. Reordenar vuelve a correr las dos sobre la misma muestra en otro orden. Con \\delta=0 la inductiva termina del otro lado la mitad de las veces. Repetir 400 veces sortea muestras del mismo tamaño y cuenta de qué lado termina cada una. El eje de n va en escala logarítmica, para que se vean los primeros pasos."
+    "text": "La media inductiva\nHay otra forma de promediar, que no pide minimizar nada. Se arranca en S_1=Y_1, y S_n es el punto del segmento geodésico de S_{n-1} a Y_n que está a fracción 1/n del camino (Sturm 2003, Def. 4.6, p. 16). En \\mathbb R^d da el promedio de siempre:\n\nS_n=S_{n-1}+\\frac{1}{n}\\,(Y_n-S_{n-1})=\\frac{1}{n}\\sum_{i=1}^n Y_i .\n\nEn un espacio de curvatura no positiva (NPC), donde entre dos puntos hay una sola geodésica, Sturm prueba que S_n converge al baricentro: en probabilidad, y casi seguramente si las Y_i están acotadas. Es su ley de grandes números (Teo. 4.7, p. 16). El círculo no es NPC, porque dos puntos opuestos se unen por dos arcos, así que ese teorema no dice nada acá. Si Y_n cae justo en el punto opuesto a S_{n-1}, elijo uno de los dos arcos al azar.\nAbajo corren las dos medias sobre la misma muestra, con la misma P del círculo. Con \\delta=0, la de Fréchet salta de un baricentro al otro. La inductiva elige uno en los primeros puntos y no cambia más de lado: cada paso la corre a lo sumo \\pi/n. Cuál elige es al azar, mitad y mitad.\nCon \\delta&gt;0 el baricentro es uno solo, cerca de (\\pi-\\delta)/2, pero F sigue teniendo un mínimo local del otro lado, cerca de -(\\pi+\\delta)/2. En el círculo, la inductiva avanza por descenso de gradiente: cada movimiento baja por \\tfrac12\\,d(\\cdot,Y_n)^2, con tamaño de paso 1/n. En promedio baja por F, pero no sabe cuál de los dos pozos es el más hondo. Con \\delta=0.2 se queda en el equivocado en una de cada cuatro muestras, más o menos. La de Fréchet, con n grande, va al baricentro.\nAdemás, S_n depende del orden de la muestra (Sturm 2003, Obs. 4.8 (i), p. 16); la media de Fréchet, no. Reordenar vuelve a correr las dos sobre la misma muestra en otro orden. Con \\delta=0 la inductiva termina del otro lado la mitad de las veces. Repetir 400 veces sortea muestras del mismo tamaño y cuenta de qué lado termina cada una. El eje de n va en escala logarítmica, para que se vean los primeros pasos."
   },
   {
     "objectID": "simulaciones.html#un-árbol-donde-el-baricentro-es-único",

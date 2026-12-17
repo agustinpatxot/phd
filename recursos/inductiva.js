@@ -238,8 +238,10 @@
         el("circle", { cx: xi, cy: yi, r: 9, fill: "none", stroke: ocre, "stroke-width": 2.6 }, svgC);
         el("circle", { cx: xf, cy: yf, r: 5.5, fill: acento, stroke: papel, "stroke-width": 1.6 }, svgC);
       }
-      txt({ x: C, y: C + 22, "text-anchor": "middle" }, String(n), svgC, `font-family:var(--display);font-size:30px;fill:${tinta}`);
-      txt({ x: C, y: C + 36, "text-anchor": "middle" }, n === 1 ? "PUNTO" : "PUNTOS", svgC, rotulo);
+      // contador en la esquina, fuera del círculo y de la muestra (como en frechet.js)
+      const cont = txt({ x: 4, y: 20 }, "", svgC, rotulo);
+      el("tspan", { style: `font-family:var(--display);font-size:20px;letter-spacing:0;fill:${tinta}` }, cont).textContent = String(n);
+      el("tspan", { dx: 5 }, cont).textContent = n === 1 ? "PUNTO" : "PUNTOS";
 
       // ── recorridos ──
       svgG.replaceChildren();

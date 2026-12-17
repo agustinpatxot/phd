@@ -193,8 +193,10 @@
         const [xm, ym] = media.rama < 0 ? [CX, CY] : Pt(media.rama, media.t);
         el("circle", { cx: xm, cy: ym, r: 5.5, fill: acento, stroke: papel, "stroke-width": 1.6 }, svgT);
       }
-      txt({ x: 14, y: 30 }, String(n), svgT, `font-family:var(--display);font-size:30px;fill:${tinta}`);
-      txt({ x: 14, y: 44 }, n === 1 ? "PUNTO" : "PUNTOS", svgT, rotulo);
+      // contador en la esquina, igual en todas las simulaciones
+      const cont = txt({ x: 4, y: 20 }, "", svgT, rotulo);
+      el("tspan", { style: `font-family:var(--display);font-size:20px;letter-spacing:0;fill:${tinta}` }, cont).textContent = String(n);
+      el("tspan", { dx: 5 }, cont).textContent = n === 1 ? "PUNTO" : "PUNTOS";
 
       // ── F sobre cada rama ──
       svgG.replaceChildren();

@@ -44,7 +44,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-f78e77189fd14508039200815f341496.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-ce71a10c795d622a22e0dc798791a598.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-ca68ed54d75e12be1183a5100d49dec2.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -142,7 +142,7 @@ window.Quarto = {
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
     <a class="nav-link" href="./trayecto.html"> 
-<span class="menu-text">Trayecto</span></a>
+<span class="menu-text">Recorrido</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./m/index.html"> 
@@ -204,6 +204,16 @@ window.Quarto = {
 <div class="sim-frechet" data-modo="completo"></div>
 <script src="recursos/frechet.js"></script>
 </section>
+<section id="la-esfera-un-círculo-entero-de-baricentros" class="level2">
+<h2 data-anchor-id="la-esfera-un-círculo-entero-de-baricentros">La esfera: un círculo entero de baricentros</h2>
+<p>En la esfera unitaria <span class="math inline">S^2</span>, la distancia entre dos puntos es el ángulo entre ellos, <span class="math inline">d(x,y)=\arccos\langle x,y\rangle</span>, el largo del arco de círculo máximo más corto que los une (Burago–Burago–Ivanov, Ej. 1.2.25, p.&nbsp;7). La colatitud de un punto es su distancia al polo norte.</p>
+<p>Tomo una <span class="math inline">P</span> que no cambia al girar la esfera alrededor del eje de los polos. Pongo una fracción <span class="math inline">p</span> de la masa en una franja alrededor del paralelo de colatitud <span class="math inline">\alpha</span>, y el resto en la franja simétrica, alrededor de <span class="math inline">\pi-\alpha</span>. Si una isometría deja quieta a <span class="math inline">P</span>, deja quieta a <span class="math inline">F</span>, y entonces manda baricentros en baricentros. Acá eso vale para todas las rotaciones alrededor del eje, así que el conjunto de baricentros es una unión de paralelos y de polos (Bhattacharya–Patrangenaru 2003, Prop. 2.2 y Ej. 2.2, pp.&nbsp;7–8). Un baricentro fuera del eje arrastra a todo su paralelo.</p>
+<p>Con <span class="math inline">p=\tfrac12</span> y las franjas cerca de los polos, cada meridiano repite el ejemplo del círculo: la masa arriba y abajo, y <span class="math inline">F</span> mínima en el medio. Los baricentros son todo el ecuador. Si las franjas bajan hacia el ecuador, pasado <span class="math inline">\alpha\approx0.94</span> los baricentros pasan a ser los dos polos. Con <span class="math inline">p&gt;\tfrac12</span> se rompe la simetría entre norte y sur, y no alcanza: mientras el mínimo de <span class="math inline">F</span> caiga fuera del eje, hay un paralelo entero de baricentros. El baricentro es único recién cuando cae en el polo norte, con <span class="math inline">\alpha</span> grande.</p>
+<p>La media de la muestra minimiza <span class="math inline">F_n</span>. La busco en una grilla sobre la esfera y la ajusto con unos pasos de descenso. Su colatitud va hacia la de los baricentros: con probabilidad uno, el conjunto de medias de la muestra termina dentro de cualquier entorno del conjunto de baricentros (Bhattacharya–Patrangenaru 2003, Teo. 2.3 (a), p.&nbsp;8). Su longitud, en cambio, no tiene adónde ir. Girar la muestra gira su media, y girar la muestra no cambia su ley, porque <span class="math inline">P</span> no cambia al girarla. Entonces, para cada <span class="math inline">n</span>, la longitud de la media es uniforme: no se acerca a ningún punto fijo del ecuador. <em>Repetir 400 veces</em> sortea muestras del mismo tamaño y marca la media de cada una.</p>
+<p>La esfera se gira arrastrándola. El gráfico de arriba es <span class="math inline">F</span> sobre un meridiano, que por la simetría es el mismo en todos, y <span class="math inline">F_n</span> sobre el meridiano de la media.</p>
+<div class="sim-esfera"></div>
+<script src="recursos/esfera.js"></script>
+</section>
 <section id="la-media-inductiva" class="level2">
 <h2 data-anchor-id="la-media-inductiva">La media inductiva</h2>
 <p>Hay otra forma de promediar, que no pide minimizar nada. Se arranca en <span class="math inline">S_1=Y_1</span>, y <span class="math inline">S_n</span> es el punto del segmento geodésico de <span class="math inline">S_{n-1}</span> a <span class="math inline">Y_n</span> que está a fracción <span class="math inline">1/n</span> del camino (Sturm 2003, Def. 4.6, p.&nbsp;16). En <span class="math inline">\mathbb R^d</span> da el promedio de siempre:</p>
@@ -211,7 +221,7 @@ window.Quarto = {
 S_n=S_{n-1}+\frac{1}{n}\,(Y_n-S_{n-1})=\frac{1}{n}\sum_{i=1}^n Y_i .
 </span></p>
 <p>En un espacio de curvatura no positiva (NPC), donde entre dos puntos hay una sola geodésica, Sturm prueba que <span class="math inline">S_n</span> converge al baricentro: en probabilidad, y casi seguramente si las <span class="math inline">Y_i</span> están acotadas. Es su ley de grandes números (Teo. 4.7, p.&nbsp;16). El círculo no es NPC, porque dos puntos opuestos se unen por dos arcos, así que ese teorema no dice nada acá. Si <span class="math inline">Y_n</span> cae justo en el punto opuesto a <span class="math inline">S_{n-1}</span>, elijo uno de los dos arcos al azar.</p>
-<p>Abajo corren las dos medias sobre la misma muestra, con la misma <span class="math inline">P</span> que arriba. Con <span class="math inline">\delta=0</span>, la de Fréchet salta de un baricentro al otro. La inductiva elige uno en los primeros puntos y no cambia más de lado: cada paso la corre a lo sumo <span class="math inline">\pi/n</span>. Cuál elige es al azar, mitad y mitad.</p>
+<p>Abajo corren las dos medias sobre la misma muestra, con la misma <span class="math inline">P</span> del círculo. Con <span class="math inline">\delta=0</span>, la de Fréchet salta de un baricentro al otro. La inductiva elige uno en los primeros puntos y no cambia más de lado: cada paso la corre a lo sumo <span class="math inline">\pi/n</span>. Cuál elige es al azar, mitad y mitad.</p>
 <p>Con <span class="math inline">\delta&gt;0</span> el baricentro es uno solo, cerca de <span class="math inline">(\pi-\delta)/2</span>, pero <span class="math inline">F</span> sigue teniendo un mínimo local del otro lado, cerca de <span class="math inline">-(\pi+\delta)/2</span>. En el círculo, la inductiva avanza por descenso de gradiente: cada movimiento baja por <span class="math inline">\tfrac12\,d(\cdot,Y_n)^2</span>, con tamaño de paso <span class="math inline">1/n</span>. En promedio baja por <span class="math inline">F</span>, pero no sabe cuál de los dos pozos es el más hondo. Con <span class="math inline">\delta=0.2</span> se queda en el equivocado en una de cada cuatro muestras, más o menos. La de Fréchet, con <span class="math inline">n</span> grande, va al baricentro.</p>
 <p>Además, <span class="math inline">S_n</span> depende del orden de la muestra (Sturm 2003, Obs. 4.8 (i), p.&nbsp;16); la media de Fréchet, no. <em>Reordenar</em> vuelve a correr las dos sobre la misma muestra en otro orden. Con <span class="math inline">\delta=0</span> la inductiva termina del otro lado la mitad de las veces. <em>Repetir 400 veces</em> sortea muestras del mismo tamaño y cuenta de qué lado termina cada una. El eje de <span class="math inline">n</span> va en escala logarítmica, para que se vean los primeros pasos.</p>
 <div class="sim-inductiva"></div>

@@ -219,9 +219,9 @@
         el("circle", { cx: x, cy: y, r: 6, fill: acento, stroke: papel, "stroke-width": 2 }, svgC);
       }
       // contador en la esquina, fuera del círculo y de la muestra
-      const cont = txt({ x: 4, y: 14 }, "", svgC, rotulo);
-      el("tspan", { style: `font-family:var(--display);font-size:13px;letter-spacing:0;fill:${tinta}` }, cont).textContent = String(n);
-      el("tspan", { dx: 4 }, cont).textContent = n === 1 ? "PUNTO" : "PUNTOS";
+      const cont = txt({ x: 4, y: 20 }, "", svgC, rotulo);
+      el("tspan", { style: `font-family:var(--display);font-size:20px;letter-spacing:0;fill:${tinta}` }, cont).textContent = String(n);
+      el("tspan", { dx: 5 }, cont).textContent = n === 1 ? "PUNTO" : "PUNTOS";
 
       // ── gráficos de la derecha ──
       svgG.replaceChildren();

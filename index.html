@@ -63,7 +63,7 @@ div.csl-indent {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-f78e77189fd14508039200815f341496.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-e88141256cff3981fa4cbc09ee6b52cf.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-5c7d7eb01852eba8c79ee23bad5cbc04.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -161,7 +161,7 @@ window.Quarto = {
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
     <a class="nav-link" href="./trayecto.html"> 
-<span class="menu-text">Trayecto</span></a>
+<span class="menu-text">Recorrido</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./m/index.html"> 
@@ -206,20 +206,20 @@ window.Quarto = {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Cuando el baricentro no es único</h1>
+<h1 class="title">Medias de Fréchet en espacios métricos</h1>
 </div>
 </header>
 
 
 
-<div class="portada-cabeza ancho"><div><p class="eyebrow">Medias de Fréchet · doctorado en matemática · FCEN–UBA</p><h1>Cuando el baricentro <em>no</em> es único</h1><p class="bajada"></p></div><dl class="datos"><dt>Para arrancar</dt><dd>G-01 · G-02 · L-01 · L-02</dd><dt>Próximo encuentro</dt><dd>primer control · a definir</dd><dt>Ejercicios hechos</dt><dd>0 de 251</dd></dl></div>
+<div class="portada-cabeza ancho"><div><p class="eyebrow">Doctorado en matemática · FCEN–UBA</p><h1>Medias de Fréchet en espacios métricos</h1><p class="bajada">Qué hace la media empírica cuando el baricentro no es único</p></div><dl class="datos"><dt>Para arrancar</dt><dd>G-01 · G-02 · L-01 · L-02</dd><dt>Próximo encuentro</dt><dd>primer control · a definir</dd><dt>Ejercicios hechos</dt><dd>0 de 251</dd></dl></div>
 <nav class="secciones ancho" aria-label="Secciones"><div class="ejes">
 <a class="eje" href="m/index.html"><span class="rotulo">M</span><span class="nombre">Medida</span><span class="unidad">M-01 · Espacios medibles, medidas y funciones medibles</span><div class="avance" role="img" aria-label="0 de 107"><span style="width:0%"></span></div><span class="cuenta">0 de 107 ejercicios</span></a>
 <a class="eje" href="p/index.html"><span class="rotulo">P</span><span class="nombre">Probabilidad</span><span class="unidad">P-01 · Eventos, probabilidad condicional, independencia y variables aleatorias</span><div class="avance" role="img" aria-label="0 de 79"><span style="width:0%"></span></div><span class="cuenta">0 de 79 ejercicios</span></a>
 <a class="eje" href="g/index.html"><span class="rotulo">G</span><span class="nombre">Geometría métrica</span><span class="unidad">G-01 · Espacios métricos, a la manera de la geometría métrica</span><div class="avance" role="img" aria-label="0 de 47"><span style="width:0%"></span></div><span class="cuenta">0 de 47 ejercicios</span></a>
 <a class="eje" href="l/index.html"><span class="rotulo">L</span><span class="nombre">Lecturas</span><span class="unidad">L-01 · Espacios geodésicos y funciones convexas (Sturm 2003, §1)</span><div class="avance" role="img" aria-label="0 de 18"><span style="width:0%"></span></div><span class="cuenta">0 de 18 ejercicios</span></a>
 </div>
-<div class="accesos"><a href="trayecto.html">Trayecto</a><a href="simulaciones.html">Simulaciones</a><a href="biblioteca/index.html">Biblioteca</a></div></nav>
+<div class="accesos"><a href="trayecto.html">Recorrido</a><a href="simulaciones.html">Simulaciones</a><a href="biblioteca/index.html">Biblioteca</a></div></nav>
 <div class="portada-figura ancho">
 <div class="sim-frechet" data-modo="portada"></div>
 <script src="recursos/frechet.js"></script>
@@ -229,15 +229,18 @@ window.Quarto = {
 <div class="texto">
 <section id="resumen" class="level2">
 <h2 data-anchor-id="resumen">Resumen</h2>
-<p>Dado un espacio métrico <span class="math inline">(X,d)</span> y una medida de probabilidad <span class="math inline">P</span> sobre <span class="math inline">X</span>, el baricentro de <span class="math inline">P</span> <span class="citation" data-cites="frechet1948 bhattacharya2003">(<a href="#ref-frechet1948" role="doc-biblioref">Fréchet 1948</a>; <a href="#ref-bhattacharya2003" role="doc-biblioref">Bhattacharya y Patrangenaru 2003</a>, Def. 2.1, p.&nbsp;4)</span> es el punto que minimiza</p>
+<p>Dado un espacio métrico <span class="math inline">(X,d)</span> y una medida de probabilidad <span class="math inline">P</span> sobre <span class="math inline">X</span>, se considera la función</p>
 <p><span class="math display">F(x)=\int_X d(x,y)^2\,dP(y).</span></p>
+<p>Un baricentro de <span class="math inline">P</span>, también llamado media de Fréchet <span class="citation" data-cites="frechet1948">(<a href="#ref-frechet1948" role="doc-biblioref">Fréchet 1948</a>)</span>, es un punto que minimiza <span class="math inline">F</span>. Puede haber más de uno, así que en general lo que se define es el conjunto de baricentros: el de todos los minimizadores <span class="citation" data-cites="bhattacharya2003">(<a href="#ref-bhattacharya2003" role="doc-biblioref">Bhattacharya y Patrangenaru 2003</a>, Def. 2.1, p.&nbsp;4)</span>.</p>
 <p>En <span class="math inline">\mathbb R^n</span>, el baricentro es único y es la esperanza <span class="citation" data-cites="sturm2003">(<a href="#ref-sturm2003" role="doc-biblioref">Sturm 2003</a>, Prop. 5.4)</span>. En un espacio métrico arbitrario, en cambio, la unicidad no está garantizada. Este es el caso, por ejemplo, del círculo <span class="citation" data-cites="bhattacharya2003">(<a href="#ref-bhattacharya2003" role="doc-biblioref">Bhattacharya y Patrangenaru 2003</a>, Obs. 2.6, p.&nbsp;11)</span>, la esfera <span class="citation" data-cites="bhattacharya2003">(<a href="#ref-bhattacharya2003" role="doc-biblioref">Bhattacharya y Patrangenaru 2003</a>, Ej. 2.2, pp.&nbsp;7–8)</span> o en espacios de Wasserstein.</p>
 <p>Cuando el baricentro es único, Ziezold <span class="citation" data-cites="ziezold1977">(<a href="#ref-ziezold1977" role="doc-biblioref">1977</a>)</span>, Bhattacharya–Patrangenaru <span class="citation" data-cites="bhattacharya2003">(<a href="#ref-bhattacharya2003" role="doc-biblioref">2003</a>, Teo. 2.3, p.&nbsp;8)</span> y Sturm <span class="citation" data-cites="sturm2003">(<a href="#ref-sturm2003" role="doc-biblioref">2003</a>, Prop. 6.6)</span> probaron que el baricentro empírico converge a él. En ausencia de unicidad, se sabe que el empírico termina cerca del conjunto de baricentros <span class="citation" data-cites="bhattacharya2003 evans2024">(<a href="#ref-bhattacharya2003" role="doc-biblioref">Bhattacharya y Patrangenaru 2003</a>, Teo. 2.3(a), p.&nbsp;8; <a href="#ref-evans2024" role="doc-biblioref">Evans y Jaffe 2024</a>, Cor. 4.5)</span>, pero no cómo se reparte entre ellos. Ésta es la pregunta que queremos responder.</p>
 </section>
 <section id="organización-de-la-página" class="level2">
 <h2 data-anchor-id="organización-de-la-página">Organización de la página</h2>
-<p>Los primeros meses son de formación. Lo organizo como una materia, en los cuatro ejes de arriba, cada uno con su texto principal. Cada unidad tiene una guía de lectura y un tablero de ejercicios, y cada eje, una guía con todos los enunciados.</p>
-<p>El orden de las unidades y en qué etapa va cada una está en el <a href="./trayecto.html">trayecto</a>.</p>
+<p>Las cuatro tarjetas de arriba son los ejes de estudio: medida, probabilidad, geometría métrica y lecturas. En la página de cada eje está qué cubre, con qué libro lo estudio y sus unidades, con el avance de cada una.</p>
+<p>El <a href="./trayecto.html">recorrido</a> ordena todo en el tiempo: qué veo en la preparación del verano y qué queda para después de marzo.</p>
+<p>En <a href="./simulaciones.html">Simulaciones</a> hay ejemplos para mover a mano: el círculo y la esfera, donde el baricentro no es único, la media inductiva, un árbol y triángulos de comparación.</p>
+<p>La <a href="./biblioteca/index.html">Biblioteca</a> junta los libros y papers de cada eje.</p>
 </section>
 <section id="datos" class="level2">
 <h2 data-anchor-id="datos">Datos</h2>
@@ -269,7 +272,6 @@ window.Quarto = {
 </tr>
 </tbody>
 </table>
-<p>Con Pablo y Sergio nos juntamos cada tanto a ver cómo va. Lo que preparo para cada encuentro y lo que se decide queda en Encuentros.</p>
 </section>
 <section id="referencias" class="level2">
 <h2 data-anchor-id="referencias">Referencias</h2>
