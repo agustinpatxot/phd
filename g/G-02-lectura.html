@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.19">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>G-02 · Espacios de longitud – Medias de Fréchet</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-f78e77189fd14508039200815f341496.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-d998d25e5a03bea54fd11244c8a7b592.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "language": {
+    "search-no-results-text": "No se han encontrado resultados",
+    "search-matching-documents-text": "documentos encontrados",
+    "search-copy-link-title": "Copiar el enlace en la búsqueda",
+    "search-hide-matches-text": "Ocultar resultados adicionales",
+    "search-more-match-text": "resultado adicional en este documento",
+    "search-more-matches-text": "resultados adicionales en este documento",
+    "search-clear-button-title": "Borrar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Buscar"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Instrument+Serif:ital@0;1&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;display=swap" rel="stylesheet">
+<meta name="robots" content="noindex, nofollow">
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script><script src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
+  <script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+  </script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.css">
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="floating nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">Medias de Fréchet</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Buscar"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Navegación de palanca" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../trayecto.html"> 
+<span class="menu-text">Trayecto</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../m/index.html"> 
+<span class="menu-text">Medida</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../p/index.html"> 
+<span class="menu-text">Probabilidad</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../g/index.html"> 
+<span class="menu-text">Geometría</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../l/index.html"> 
+<span class="menu-text">Lecturas</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../encuentros/index.html"> 
+<span class="menu-text">Encuentros</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../simulaciones.html"> 
+<span class="menu-text">Simulaciones</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../biblioteca/index.html"> 
+<span class="menu-text">Biblioteca</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">En esta página</h2>
+   
+  <ul>
+  <li><a href="#qué-leer-en-orden" id="toc-qué-leer-en-orden" class="nav-link active" data-scroll-target="#qué-leer-en-orden">Qué leer, en orden</a></li>
+  <li><a href="#qué-mirar-en-cada-sección" id="toc-qué-mirar-en-cada-sección" class="nav-link" data-scroll-target="#qué-mirar-en-cada-sección">Qué mirar en cada sección</a></li>
+  <li><a href="#para-probar-antes-de-leer-la-prueba" id="toc-para-probar-antes-de-leer-la-prueba" class="nav-link" data-scroll-target="#para-probar-antes-de-leer-la-prueba">Para probar antes de leer la prueba</a></li>
+  <li><a href="#puente-a-cálculo-avanzado" id="toc-puente-a-cálculo-avanzado" class="nav-link" data-scroll-target="#puente-a-cálculo-avanzado">Puente a Cálculo Avanzado</a></li>
+  </ul>
+</nav>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<p class="eyebrow">Eje G · Geometría métrica</p>
+<h1 class="title">G-02 · Espacios de longitud</h1>
+</div>
+</header>
+
+
+
+<p>Ejercicios: <a href="../g/G-02-ejercicios.html">tablero de G-02</a></p>
+<p><strong>Texto base:</strong> Burago, Burago &amp; Ivanov (BBI), <em>A Course in Metric Geometry</em>, cap. 2, pp.&nbsp;25–58 (PDF 36–69; offset +11, constante). Se suma la §1.7.3, pp.&nbsp;20–22 (PDF 31–33), que quedó postergada en <a href="../g/G-01-lectura.html">G-01</a>. La ruta y el índice están en el mapa.</p>
+<p><strong>Consulta:</strong> Bridson–Haefliger (BH), I.1, «Length of a Curve», pp.&nbsp;12–14 (PDF 35–37), e I.3, «Length Spaces» y «The Hopf–Rinow Theorem», pp.&nbsp;32–38 (PDF 55–61); offset +23. Sirve para ver otra prueba del mismo resultado, no como segunda lectura entera.</p>
+<p><strong>Lectura de afuera:</strong> Folland, <em>Real Analysis</em>, §11.2, desde la definición de medida exterior métrica hasta la Prop. 11.17, pp.&nbsp;349–350 (PDF 362–363; offset +13). Es una página y media. Ver «La §1.7.3 y Carathéodory», abajo.</p>
+<p><strong>Tiempo estimado:</strong> tres semanas a ~3 h por semana, con los ejercicios. Si <a href="../l/L-01-lectura.html">L-01</a> ya está hecha, la §2.4.3 y la §2.4.4 se leen en una sentada.</p>
+<p><strong>Qué es este capítulo.</strong> En el cap. 1 la distancia era lo primero. Acá se da vuelta: lo primero es la longitud de las curvas, y la distancia sale de ella como el ínfimo de las longitudes de las curvas que unen dos puntos (BBI, pp.&nbsp;25–26). Lo nuevo está en cinco lugares:</p>
+<ul>
+<li>la estructura de longitud abstracta y la métrica que define (§2.1);</li>
+<li>la longitud que induce una métrica cualquiera, y su semicontinuidad (§2.3);</li>
+<li>cómo se reconoce una métrica de longitud: puntos medios y completitud (§2.4);</li>
+<li>cuándo existe un camino más corto: el teorema de Arzelà–Ascoli para curvas y el de Hopf–Rinow–Cohn-Vossen (§2.5);</li>
+<li>la longitud de una curva simple es la medida de Hausdorff 1-dimensional de su imagen (§2.6).</li>
+</ul>
+<p>Para el proyecto, lo central es la §2.5: los espacios donde viven los baricentros (Sturm, eje L) son geodésicos, y la §2.5 dice qué hipótesis lo garantizan.</p>
+<p><strong>Notación y vocabulario.</strong> La tabla de <em>geodesic</em> / <em>shortest path</em> entre Sturm, BBI y BH está en <a href="../l/L-01-lectura.html">L-01</a>, «Qué necesitás de afuera». Lo que agrega este capítulo:</p>
+<ul>
+<li><strong>Path</strong> (p.&nbsp;26) es una aplicación continua de un intervalo en <span class="math inline">X</span>. <strong>Curve</strong> (Def. 2.5.1, p.&nbsp;44) es, en rigor, una clase de paths que difieren en una reparametrización monótona; en la práctica BBI usa las dos palabras como sinónimos.</li>
+<li><strong>Intrinsic metric</strong> = <strong>length metric</strong> (Def. 2.1.6, p.&nbsp;29). <strong>Strictly intrinsic</strong> (Def. 2.1.10, p.&nbsp;30) = hay un camino más corto entre cada par de puntos: es el <em>geodesic space</em> de BH y de Sturm.</li>
+<li><strong>Rectifiable</strong> (Def. 2.3.1, p.&nbsp;34): de longitud finita. <span class="math inline">L_d</span> es la longitud inducida por <span class="math inline">d</span>, y <span class="math inline">\hat d</span> la métrica intrínseca inducida (p.&nbsp;36). BH llama <em>length metric associated to <span class="math inline">d</span></em> a <span class="math inline">\hat d</span> (Def. I.3.3, p.&nbsp;33).</li>
+<li><strong>Natural parameterization</strong> (Def. 2.5.7, p.&nbsp;45) = por longitud de arco = de velocidad 1; <strong>de velocidad constante <span class="math inline">v</span></strong>, en la p.&nbsp;46. BH dice <em>parameterized proportional to arc length</em> (Def. I.1.21, p.&nbsp;14).</li>
+<li><strong>Simple</strong> (Def. 2.5.4, p.&nbsp;45): la preimagen de cada punto es un intervalo. Permite que la curva se quede quieta un rato, no que vuelva.</li>
+<li><strong>Locally compact</strong> (Def. 2.5.21, p.&nbsp;49): cada punto tiene un entorno <em>pre-compact</em>, es decir, de clausura compacta. <strong>Boundedly compact</strong> es lo de G-01 (Def. 1.6.7); BH dice <em>proper</em>.</li>
+<li><span class="math inline">[x,y]</span> denota <em>un</em> camino más corto de <span class="math inline">x</span> a <span class="math inline">y</span> (convención de la p.&nbsp;49), aunque haya varios.</li>
+<li><strong><span class="math inline">\varepsilon</span>-midpoint</strong> (Lema 2.4.10, p.&nbsp;41): <span class="math inline">|2d(x,z)-d(x,y)|\le\varepsilon</span> y <span class="math inline">|2d(y,z)-d(x,y)|\le\varepsilon</span>. BH lo escribe con un máximo (p.&nbsp;32, después de la Def. I.3.1).</li>
+</ul>
+<hr>
+<section id="qué-leer-en-orden" class="level2">
+<h2 data-anchor-id="qué-leer-en-orden">Qué leer, en orden</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>§ BBI</th>
+<th>Págs. (PDF)</th>
+<th>Qué es</th>
+<th>Cómo se lee</th>
+<th>Ya visto</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.1 Length Structures</td>
+<td>25–30 (36–41)</td>
+<td>estructura de longitud, métrica <span class="math inline">d_L</span>, componentes de accesibilidad, Defs. 2.1.6 y 2.1.10</td>
+<td><strong>con cuidado</strong></td>
+<td>Defs. 2.1.6 y 2.1.10, en L-01</td>
+</tr>
+<tr class="even">
+<td>2.2 First Examples</td>
+<td>30–33 (41–44)</td>
+<td>Manhattan, la isla, la estructura inducida, la conforme, la de Finsler, la telaraña</td>
+<td><strong>se hojea</strong></td>
+<td>—</td>
+</tr>
+<tr class="odd">
+<td>2.3 Length Structures Induced by Metrics</td>
+<td>33–38 (44–49)</td>
+<td>Def. 2.3.1, Prop. 2.3.4, <span class="math inline">\hat d</span>, Prop. 2.3.12</td>
+<td><strong>rápido</strong> la §2.3.1 y la Prop. 2.3.4; <strong>con cuidado</strong> la §2.3.3</td>
+<td>§2.3.1 y Prop. 2.3.4, en L-01</td>
+</tr>
+<tr class="even">
+<td>2.4.1–2.4.2</td>
+<td>38–41 (49–52)</td>
+<td>la definición operativa (Prop. 2.4.1), recuperar la estructura (Teo. 2.4.3)</td>
+<td><strong>con cuidado</strong>; el Ejemplo 2.4.4 y los Ejercicios 2.4.5–2.4.6 se hojean</td>
+<td>—</td>
+</tr>
+<tr class="odd">
+<td>2.4.3–2.4.4</td>
+<td>41–43 (52–54)</td>
+<td>puntos medios, Lemas 2.4.8 y 2.4.10, Cor. 2.4.12, Teo. 2.4.16, Cor. 2.4.17</td>
+<td><strong>rápido</strong>: es S 1.2 y S 1.3 de L-01</td>
+<td>L-01, punto 3</td>
+</tr>
+<tr class="even">
+<td>2.5.1 Curves and Natural Parameterizations</td>
+<td>44–47 (55–58)</td>
+<td>curva, curva simple, parametrización natural, Prop. 2.5.9</td>
+<td><strong>rápido</strong></td>
+<td>Def. 2.5.7 y Prop. 2.5.9, en L-01</td>
+</tr>
+<tr class="odd">
+<td>2.5.2 Existence of Shortest Paths</td>
+<td>47–51 (58–62)</td>
+<td>Arzelà–Ascoli para curvas, caminos más cortos, Props. 2.5.17, 2.5.19 y 2.5.22, Teo. 2.5.23</td>
+<td><strong>con cuidado</strong>; el Teo. 2.5.14, rápido</td>
+<td>Arzelà–Ascoli, CA cap. 9</td>
+</tr>
+<tr class="even">
+<td>2.5.3 Geodesics and the Hopf–Rinow Theorem</td>
+<td>51–53 (62–64)</td>
+<td>geodésica local, Teo. 2.5.28</td>
+<td><strong>con cuidado</strong></td>
+<td>—</td>
+</tr>
+<tr class="odd">
+<td>1.7.3 Hausdorff Measure in <span class="math inline">\mathbb R^n</span></td>
+<td>20–22 (31–33)</td>
+<td>Teo. 1.7.12, Vitali (Teo. 1.7.14), Cor. 1.7.15</td>
+<td><strong>con cuidado</strong>; pide <a href="../m/M-03-lectura.html">M-03</a></td>
+<td>postergada en G-01</td>
+</tr>
+<tr class="even">
+<td>Folland, Prop. 11.16</td>
+<td>349–350 (362–363)</td>
+<td>medida exterior métrica; los borelianos son medibles</td>
+<td><strong>con cuidado</strong></td>
+<td>Carathéodory, en M-03</td>
+</tr>
+<tr class="odd">
+<td>2.6 Length and Hausdorff Measure</td>
+<td>53–55 (64–66)</td>
+<td>Lema 2.6.1, Teo. 2.6.2</td>
+<td><strong>con cuidado</strong></td>
+<td>—</td>
+</tr>
+<tr class="even">
+<td>2.7 Length and Lipschitz Speed</td>
+<td>55–58 (66–69)</td>
+<td>velocidad métrica, Teos. 2.7.4 y 2.7.6</td>
+<td><strong>se hojea</strong>: ver abajo</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p><strong>La §1.7.3 y Carathéodory.</strong> La §1.7.3 se lee justo antes de la §2.6, que es donde el libro la usa. Para entonces <a href="../m/M-03-lectura.html">M-03</a> tiene que estar hecha: el Teo. 1.7.12 y el Cor. 1.7.15 comparan <span class="math inline">\mu_n</span> con la medida de Lebesgue. En G-01 el Teo. 1.7.9 (<span class="math inline">\mu_d</span> es una medida sobre los borelianos, p.&nbsp;20) quedó como dato. Acá se cierra con la Prop. 11.16 de Folland (p.&nbsp;349), y no se toma como dato por dos razones:</p>
+<ul>
+<li>la §2.6 lo necesita: la prueba del Teo. 2.6.2 suma <span class="math inline">\mu_1</span> sobre los pedazos de una curva, y eso es aditividad de una medida, no subaditividad de una función de conjuntos;</li>
+<li>con M-03 hecha, la prueba es una página. Usa el Teo. 3.3 de Le Gall (p.&nbsp;42) y nada más.</li>
+</ul>
+<p>La Prop. 11.17 de Folland (p.&nbsp;350) es la verificación de que la medida de Hausdorff es una medida exterior métrica: son los ítems (1)–(3) de la Prop. 1.7.8 de BBI. Folland no pone la constante de normalización <span class="math inline">C(d)</span> de BBI, y escribe <span class="math inline">H_p</span> donde BBI escribe <span class="math inline">\mu_d</span>.</p>
+<p><strong>La §2.7, hojeada.</strong> Se lee la Def. 2.7.1 (velocidad métrica) y los enunciados de los Teos. 2.7.4 y 2.7.6. Las pruebas son optativas:</p>
+<ul>
+<li>la del Teo. 2.7.4 (pp.&nbsp;56–57) se puede leer: es una aplicación del teorema de Vitali (1.7.14) en dimensión 1, recién leído;</li>
+<li>la del Teo. 2.7.6 (p.&nbsp;57) usa un hecho de diferenciación que el libro cita sin prueba: toda función Lipschitz de <span class="math inline">[a,b]</span> en <span class="math inline">\mathbb R</span> es derivable en casi todo punto y es la integral de su derivada. Está en Folland, Teo. 3.35 (p.&nbsp;106, PDF 119), para funciones absolutamente continuas, y el trayecto de M todavía no lo cubre. Se toma como dato.</li>
+</ul>
+<p><strong>Lo que no entra por ser tema de CA:</strong> el Teo. 2.5.14 se lee rápido porque es un caso de Arzelà–Ascoli (CA, Teo. 9.29); las compacidades y completitudes de las §2.4.4 y 2.5.2 se usan como en CA, caps. 4 y 6.</p>
+<p><strong>Para probar antes de leer la prueba</strong>, si querés (va por la escalera como cualquier ejercicio): la Prop. 2.3.12 (1) (p.&nbsp;37); la Prop. 2.5.22 (p.&nbsp;50); el Lema 2.6.1 (p.&nbsp;53); la Prop. 11.16 de Folland (p.&nbsp;349). Si vas a probar alguno, leé su párrafo de «Qué mirar» después: describe la prueba del libro.</p>
+</section>
+<section id="qué-mirar-en-cada-sección" class="level2">
+<h2 data-anchor-id="qué-mirar-en-cada-sección">Qué mirar en cada sección</h2>
+<p><strong>2.1.</strong> La definición de estructura de longitud (pp.&nbsp;26–27) tiene tres condiciones sobre la clase de curvas admisibles y cuatro sobre la longitud. Las tres primeras de la longitud son las que uno espera (aditividad, continuidad, invariancia). La cuarta es la que ata la longitud a la topología de <span class="math inline">X</span>: no hay curvas arbitrariamente cortas que salgan de un entorno. Mirá también que el libro supone <span class="math inline">X</span> de Hausdorff (p.&nbsp;28), y que <span class="math inline">d_L</span> puede valer <span class="math inline">\infty</span>, como en G-01: las componentes de finitud de <span class="math inline">d_L</span> son las de accesibilidad por curvas de longitud finita (Ejercicio 2.1.3). La topología de <span class="math inline">d_L</span> puede ser más fina que la de <span class="math inline">X</span> (Ejercicio 2.1.5); que sean distintas aparece en la §2.3.3. Después de la Def. 2.1.6, el ejemplo del círculo: la restricción de una métrica de longitud a un subconjunto no tiene por qué ser de longitud. Es el Ejemplo 1.2.9 de G-01 visto desde acá.</p>
+<p><strong>2.2.</strong> Se hojea. Son ejemplos para tener a mano y probar las definiciones. Tres vuelven después: la estructura inducida por una aplicación (Ejemplo 2.2.3), que es el origen de la geometría de superficies; la conforme (2.2.4), que es el primer ejemplo riemanniano (cap. 5 de BBI), y la telaraña (2.2.7), que es un grafo métrico y vuelve con los pegados de G-03 (BBI §3.1–3.2).</p>
+<p><strong>2.3.</strong> La Def. 2.3.1 es la de Sturm, con detalle. En la <strong>Prop. 2.3.4</strong> lo que más se usa después es (iv), la semicontinuidad inferior de la longitud respecto de la convergencia puntual. La Obs. 2.3.5 (la escalera de la Fig. 2.4) muestra que no se puede pedir más: la longitud no es continua. La <strong>§2.3.3</strong> es lo nuevo: de una métrica <span class="math inline">d</span> sale <span class="math inline">\hat d</span>, y los Ejercicios 2.3.6–2.3.11 muestran que la topología de <span class="math inline">\hat d</span> puede no parecerse en nada a la de <span class="math inline">d</span>. La <strong>Prop. 2.3.12</strong> dice que hacerlo dos veces no cambia nada: <span class="math inline">\hat d</span> y <span class="math inline">d</span> dan la misma longitud a las curvas rectificables. La Obs. 2.3.13 explica por qué la hipótesis de rectificabilidad está ahí.</p>
+<p><strong>2.4.1–2.4.2.</strong> El párrafo que sigue a la <strong>Prop. 2.4.1</strong> (pp.&nbsp;38–39) da la definición que se usa en la práctica: <span class="math inline">d</span> es de longitud si y solo si para todo par de puntos y todo <span class="math inline">\varepsilon&gt;0</span> hay una curva que los une con <span class="math inline">L_d&lt;d(x,y)+\varepsilon</span>. Es la Def. I.3.1 de BH y la de Sturm. El <strong>Teo. 2.4.3</strong> contesta otra pregunta: de una métrica de longitud, ¿se recupera la estructura de longitud que la definió? Sí, si la estructura es semicontinua inferiormente. En la prueba, mirá dónde entra el Ejercicio 2.1.5 (la topología de <span class="math inline">d_L</span> es más fina). El Ejemplo 2.4.4 muestra una estructura de Finsler que no es semicontinua: la diagonal se aproxima por escaleras más cortas que ella. <strong>Errata</strong> (p.&nbsp;40): el libro dice que el segmento de <span class="math inline">(0,0)</span> a <span class="math inline">(1,1)</span> mide <span class="math inline">\sqrt2</span>. Con <span class="math inline">f(x,(1,1))=1</span>, como fija el ejemplo, y la parametrización <span class="math inline">\gamma(t)=(t,t)</span>, mide <span class="math inline">1</span>. El argumento no cambia: cada escalera mide <span class="math inline">1/5</span>, menos que el segmento.</p>
+<p><strong>2.4.3–2.4.4.</strong> Es lo que se leyó para L-01. El Lema 2.4.8 es S 1.2 (a), y la prueba del Teo. 2.4.16 (1) es S 1.2 (b)–(c). Lo que no estaba en L-01: el <strong>Cor. 2.4.12</strong>, que dice que en un espacio de longitud la distancia se mide con «líneas punteadas» de saltos chicos (comparalo con la Def. 2.3.1), y la parte 2 del Teo. 2.4.16, que el libro deja como ejercicio (p.&nbsp;43). En la prueba de la parte 1, la extensión desde los diádicos es la Prop. 1.5.9 de G-01: es el único lugar donde entra la completitud.</p>
+<p><strong>2.5.1.</strong> La Def. 2.5.1 define curva como clase de equivalencia de paths, y la Obs. 2.5.2 explica por qué hace falta la relación <em>generada</em>: una reparametrización no decreciente no tiene inversa. Lo que importa para el resto es la Prop. 2.5.9 (ya leída en L-01), y el comentario de la p.&nbsp;47 que sigue al Ejercicio 2.5.12: en dimensión 1, todas las métricas de longitud son localmente iguales.</p>
+<p><strong>2.5.2.</strong> El esquema de la sección es el método directo del cálculo de variaciones: una sucesión minimizante, compacidad para extraer una subsucesión convergente, y semicontinuidad inferior para que el límite sea minimizante. Es el mismo esquema de la Prop. 1.7 de Sturm (<a href="../l/L-01-lectura.html">L-01</a>), donde la compacidad la reemplazaban la convexidad uniforme y la completitud.</p>
+<ul>
+<li><strong>Teo. 2.5.14.</strong> Es Arzelà–Ascoli. Mirá de dónde sale la equicontinuidad: de la cota uniforme de las longitudes, vía la parametrización de velocidad constante (la desigualdad (2.2)).</li>
+<li><strong>Prop. 2.5.17 y Ejercicio 2.5.18.</strong> El límite de caminos más cortos es un camino más corto en un espacio de longitud, no en un métrico cualquiera.</li>
+<li><strong>Prop. 2.5.19</strong> es el método directo en un compacto; el <strong>Cor. 2.5.20</strong> lo pasa a los boundedly compact.</li>
+<li><strong>Prop. 2.5.22</strong> es el centro de la sección. El contraejemplo de la p.&nbsp;50 (la métrica discreta) muestra que la hipótesis de longitud hace falta. En la prueba, mirá los dos lugares donde se usa que <span class="math inline">X</span> es de longitud: la distancia de <span class="math inline">y</span> a la bola <span class="math inline">B'</span>, y que el <span class="math inline">\delta</span>-entorno de una bola cerrada es una bola.</li>
+<li><strong>Teo. 2.5.23</strong> junta las dos. La Prop. I.3.7 de BH (p.&nbsp;35) es el mismo resultado con otra prueba (la de Gromov, Lafontaine y Pansu); vale compararlas.</li>
+</ul>
+<p><strong>2.5.3.</strong> La <strong>Def. 2.5.27</strong> es la geodésica de BBI: minimiza <em>localmente</em>. El ejemplo del cubo (p.&nbsp;51) muestra que ni la unicidad local de los caminos más cortos ni el paso al límite de geodésicas son automáticos. El <strong>Teo. 2.5.28</strong> generaliza el de Hopf–Rinow de la geometría riemanniana (Lee, Teo. 6.19, p.&nbsp;169; ver L-01, punto 6). La condición (iii) es más débil que la de Lee: pide que una geodésica definida en <span class="math inline">[0,a)</span> se extienda a <span class="math inline">a</span>, no que se extienda a toda la recta. Las implicaciones fáciles quedan como ejercicio; la prueba de (iv) ⇒ (ii) repite el esquema de la Prop. 2.5.22 sin poder usar completitud. Hay un «(exercise!)» en la p.&nbsp;53: es parte de la lectura.</p>
+<p><strong>1.7.3.</strong> La cadena es: el Teo. 1.7.9 dice que <span class="math inline">\mu_n</span> es una medida de Borel; el Teo. 1.7.12, que es finita y positiva en el cubo; con eso se elige <span class="math inline">C(n)</span> para que <span class="math inline">\mu_n(I^n)=1</span>, y la unicidad del Teo. 1.7.5 (en M-03, Teo. 3.8 de Le Gall, p.&nbsp;50) da <span class="math inline">\mu_n=m_n</span>. Notá que la invariancia por traslaciones de <span class="math inline">\mu_n</span> sale de la definición. En el <strong>teorema de Vitali</strong> (1.7.14), mirá la elección (1.1): por qué el supremo y no el máximo, y de dónde sale el factor 5. El <strong>Cor. 1.7.15</strong> usa la desigualdad isodiamétrica de Bieberbach, que el libro cita sin prueba: se toma como dato.</p>
+<p><strong>Folland, Prop. 11.16.</strong> Una medida exterior es <em>métrica</em> si es aditiva sobre pares de conjuntos a distancia positiva (p.&nbsp;349). La proposición dice que entonces todo boreliano es medible en el sentido de Carathéodory (Le Gall, Def. 3.2, p.&nbsp;42). Alcanza con los cerrados, porque generan la σ-álgebra de Borel. Mirá qué papel cumplen los anillos <span class="math inline">C_n</span> y por qué se los separa en pares e impares.</p>
+<p><strong>2.6.</strong> El <strong>Lema 2.6.1</strong> es una cota por debajo de <span class="math inline">\mu_1</span> con solo conexión: el paso 2 es el argumento de CA de que el conjunto de puntos alcanzables es abierto y cerrado. El <strong>Teo. 2.6.2</strong> dice que la longitud de una curva simple solo depende de su imagen. En la prueba, mirá dónde entra la simplicidad y dónde la aditividad de <span class="math inline">\mu_1</span>. La Obs. 2.6.3 dice qué queda si la curva no es simple, y el Ejercicio 2.6.4 lo vuelve igualdad contando multiplicidades.</p>
+<p><strong>2.7.</strong> Se hojea (ver arriba). La idea que queda: la longitud de una curva Lipschitz es la integral de su velocidad métrica, como en <span class="math inline">\mathbb R^n</span>, sin ninguna estructura diferenciable en <span class="math inline">X</span>.</p>
+</section>
+<section id="para-probar-antes-de-leer-la-prueba" class="level2">
+<h2 data-anchor-id="para-probar-antes-de-leer-la-prueba">Para probar antes de leer la prueba</h2>
+<p>Resultados del texto que conviene intentar antes de leer su prueba. Son ejercicio: si traban, van por la escalera.</p>
+<ul>
+<li>Prop. 2.3.12 (1) (p.&nbsp;37).</li>
+<li>Prop. 2.5.22 (p.&nbsp;50).</li>
+<li>Lema 2.6.1 (p.&nbsp;53).</li>
+<li>Folland, Prop. 11.16, el criterio de Carathéodory métrico (p.&nbsp;349).</li>
+</ul>
+</section>
+<section id="puente-a-cálculo-avanzado" class="level2">
+<h2 data-anchor-id="puente-a-cálculo-avanzado">Puente a Cálculo Avanzado</h2>
+<p>Los PDF de CA están en <code>../Calculo_avanzado/PDF/Teoricas/</code>.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Acá</th>
+<th>En CA</th>
+<th>Relación</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Arzelà–Ascoli para curvas (Teo. 2.5.14)</td>
+<td>Teo. 9.29, cap. 9</td>
+<td>caso particular; la equicontinuidad sale de la cota de longitudes</td>
+</tr>
+<tr class="even">
+<td>semicontinuidad inferior de la longitud (Prop. 2.3.4 (iv))</td>
+<td>Guía 3, Ej. 17</td>
+<td>misma definición, sobre un espacio de curvas con convergencia puntual</td>
+</tr>
+<tr class="odd">
+<td>componentes de accesibilidad (Ejercicio 2.1.3)</td>
+<td>componentes conexas y arcoconexas, Defs. 7.24 y 7.48, cap. 7</td>
+<td>otra relación de equivalencia del mismo tipo; el Ejercicio 2.1.3 (3) las compara</td>
+</tr>
+<tr class="even">
+<td>localmente arcoconexo (Ejercicio 2.1.9)</td>
+<td>localmente arco-conexo, Def. 7.52; Teo. 7.55 y Cor. 7.56, cap. 7</td>
+<td>el Ejercicio 2.1.9 dice que todo espacio de longitud cumple la hipótesis de 7.55</td>
+</tr>
+<tr class="odd">
+<td>la cadena de abiertos del Lema 2.6.1, paso 2</td>
+<td>conexión, cap. 7</td>
+<td>el mismo argumento de «abierto y cerrado»</td>
+</tr>
+<tr class="even">
+<td>extensión desde los diádicos (Teo. 2.4.16)</td>
+<td>extensión de uniformemente continuas desde un denso, cap. 8</td>
+<td>vía la Prop. 1.5.9 de BBI (G-01)</td>
+</tr>
+<tr class="odd">
+<td>Prop. 2.5.22 (las bolas cerradas son compactas)</td>
+<td>compacto ⇔ completo y totalmente acotado, Teo. 6.24, cap. 6</td>
+<td>la prueba arma <span class="math inline">\varepsilon</span>-redes</td>
+</tr>
+<tr class="even">
+<td>longitud como integral (Ejercicio 2.3.3)</td>
+<td>incremento finito, Teo. 10.30, cap. 10</td>
+<td>CA acota la cuerda por la longitud; acá se calcula la longitud de la curva</td>
+</tr>
+</tbody>
+</table>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/agustinpatxot\.github\.io\/phd");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Agustín Patxot · doctorado en matemática, FCEN–UBA</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>Generado desde el vault con Quarto</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+<script src="../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

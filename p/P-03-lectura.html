@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.19">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>P-03 · Variables aleatorias continuas – Medias de Fréchet</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-f78e77189fd14508039200815f341496.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-d998d25e5a03bea54fd11244c8a7b592.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "language": {
+    "search-no-results-text": "No se han encontrado resultados",
+    "search-matching-documents-text": "documentos encontrados",
+    "search-copy-link-title": "Copiar el enlace en la búsqueda",
+    "search-hide-matches-text": "Ocultar resultados adicionales",
+    "search-more-match-text": "resultado adicional en este documento",
+    "search-more-matches-text": "resultados adicionales en este documento",
+    "search-clear-button-title": "Borrar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Buscar"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Instrument+Serif:ital@0;1&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;display=swap" rel="stylesheet">
+<meta name="robots" content="noindex, nofollow">
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script><script src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
+  <script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+  </script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.css">
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="floating nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">Medias de Fréchet</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Buscar"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Navegación de palanca" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../trayecto.html"> 
+<span class="menu-text">Trayecto</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../m/index.html"> 
+<span class="menu-text">Medida</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../p/index.html"> 
+<span class="menu-text">Probabilidad</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../g/index.html"> 
+<span class="menu-text">Geometría</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../l/index.html"> 
+<span class="menu-text">Lecturas</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../encuentros/index.html"> 
+<span class="menu-text">Encuentros</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../simulaciones.html"> 
+<span class="menu-text">Simulaciones</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../biblioteca/index.html"> 
+<span class="menu-text">Biblioteca</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">En esta página</h2>
+   
+  <ul>
+  <li><a href="#qué-leer-en-orden" id="toc-qué-leer-en-orden" class="nav-link active" data-scroll-target="#qué-leer-en-orden">Qué leer, en orden</a></li>
+  <li><a href="#qué-mirar-en-cada-sección" id="toc-qué-mirar-en-cada-sección" class="nav-link" data-scroll-target="#qué-mirar-en-cada-sección">Qué mirar en cada sección</a></li>
+  <li><a href="#para-probar-antes-de-leer-la-prueba" id="toc-para-probar-antes-de-leer-la-prueba" class="nav-link" data-scroll-target="#para-probar-antes-de-leer-la-prueba">Para probar antes de leer la prueba</a></li>
+  <li><a href="#puente-a-cálculo-avanzado" id="toc-puente-a-cálculo-avanzado" class="nav-link" data-scroll-target="#puente-a-cálculo-avanzado">Puente a Cálculo Avanzado</a></li>
+  </ul>
+</nav>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<p class="eyebrow">Eje P · Probabilidad</p>
+<h1 class="title">P-03 · Variables aleatorias continuas</h1>
+</div>
+</header>
+
+
+
+<p>Ejercicios: <a href="../p/P-03-ejercicios.html">tablero de P-03</a></p>
+<p><strong>Texto base:</strong> Grimmett &amp; Stirzaker, <em>Probability and Random Processes</em> (4.ª ed., 2020), cap. 4, pp.&nbsp;99–167 (PDF 112–180; offset +13). La teoría está en §4.1–4.9 y §4.12 (pp.&nbsp;99–135 y 144–150); §4.10, §4.11 y §4.13 se leen en parte o se hojean, y §4.14 son los problemas. <strong>Cotejo puntual:</strong> Le Gall para las densidades, Fubini, el cambio de variables y los vectores gaussianos (las páginas van en la tabla); Durrett, Ejemplos 4.1.6 y 4.1.8 (pp.&nbsp;181–182, PDF 194–195), para la densidad condicional y la paradoja de Borel. Las rutas y los offsets están en el mapa.</p>
+<p><strong>Tiempo estimado:</strong> cuatro semanas a ~3 h por semana, con los ejercicios. Es el capítulo más largo del primer curso, pero un tercio se hojea.</p>
+<p><strong>Qué es esta unidad:</strong> las variables con densidad. Densidad, independencia, esperanza, distribución conjunta y marginal, densidad y esperanza condicional, funciones de variables con el jacobiano, sumas por convolución y la normal multivariada; al final, el acoplamiento (<em>coupling</em>) y la aproximación de Poisson de Stein–Chen. Casi todas las cuentas ya las hiciste en física: integrar una gaussiana, cambiar a polares, sacar una marginal. Lo nuevo es el estándar. «Continua» es una afirmación sobre la ley, que hay que poder escribir como <span class="math inline">\mathbb P_X=f\cdot
+\lambda</span>. Una densidad está determinada salvo un conjunto de medida nula, así que <span class="math inline">f(x)</span> en un punto no significa nada. Y condicionar en <span class="math inline">\{X=x\}</span>, que tiene probabilidad cero, no es la probabilidad condicional de P-01: es una definición nueva, que el capítulo pide manejar con cuidado (Ejemplo 4.7.9).</p>
+<p><strong>Vocabulario:</strong> <em>density function</em> es la densidad. G&amp;S dicen <em>continuous random variable</em> por «variable con densidad»; Le Gall y Durrett dicen <em>absolutely continuous</em> para lo mismo y reservan «continua» para la función de distribución. No son lo mismo: la distribución de Cantor tiene <span class="math inline">F</span> continua y no tiene densidad (Durrett, Ejemplo 1.2.7, p.&nbsp;11, PDF 24). <em>Jointly continuous</em> es que el par tiene densidad conjunta. <em>Coupling</em> es construir dos variables con leyes dadas sobre un mismo espacio.</p>
+<p><strong>Relación con el eje M:</strong> que <span class="math inline">X</span> tenga densidad <span class="math inline">f</span> quiere decir que su ley es la medida con densidad <span class="math inline">f</span> respecto de Lebesgue: <span class="math inline">\mathbb P(X\in B)=\int_B f\,d\lambda</span> para todo boreliano <span class="math inline">B</span> (Le Gall, p.&nbsp;140, PDF 147). La medida con densidad es el Cor. 2.6 de Le Gall (p.&nbsp;23), en <a href="../m/M-02-lectura.html">M-02</a>; la medida de Lebesgue y la relación con Riemann (Prop. 3.11, p.&nbsp;54) están en <a href="../m/M-03-lectura.html">M-03</a>. Lo que en el capítulo se escribe «change the order of integration» es Fubini–Tonelli (Le Gall, Teo. 5.3, p.&nbsp;90, PDF 100), que llega en M-05, y el jacobiano en <span class="math inline">\mathbb R^n</span> es Le Gall, Teo. 7.2 (p.&nbsp;123, PDF 132), del cap. 7, que llega en M-07. Acá se usan los dos como dato y se dice dónde se prueban.</p>
+<hr>
+<section id="qué-leer-en-orden" class="level2">
+<h2 data-anchor-id="qué-leer-en-orden">Qué leer, en orden</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>§ G&amp;S</th>
+<th>Págs. (PDF)</th>
+<th>Qué es</th>
+<th>En Le Gall / M-02 / M-03</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>4.1 Probability density functions</td>
+<td>99–101 (112–114)</td>
+<td>densidad (Def. 4.1.2), sus propiedades (Lema 4.1.5), la nota técnica sobre borelianos (p.&nbsp;101)</td>
+<td>ley con densidad, p.&nbsp;140 (PDF 147); Cor. 2.6, p.&nbsp;23 (M-02)</td>
+</tr>
+<tr class="even">
+<td>4.2 Independence</td>
+<td>101–103 (114–116)</td>
+<td>independencia de dos variables cualesquiera (Def. 4.2.1), funciones de independientes (Teo. 4.2.3)</td>
+<td>Prop. 9.8, p.&nbsp;175 (PDF 181) (P-07)</td>
+</tr>
+<tr class="odd">
+<td>4.3 Expectation</td>
+<td>103–106 (116–119)</td>
+<td>esperanza (Def. 4.3.1), cambio de variable (Teo. 4.3.3), esperanza por las colas (Lema 4.3.4), momentos</td>
+<td>Prop. 8.5, p.&nbsp;142 (PDF 149); Prop. 2.9 (M-02)</td>
+</tr>
+<tr class="even">
+<td>4.4 Examples of continuous variables</td>
+<td>106–110 (119–123)</td>
+<td>uniforme, exponencial, normal, gamma, Cauchy, beta, Weibull</td>
+<td>8.1.5 Classical Laws, p.&nbsp;146 (PDF 153); función gamma, 7.2, p.&nbsp;127 (PDF 136)</td>
+</tr>
+<tr class="odd">
+<td>4.5 Dependence</td>
+<td>110–117 (123–130)</td>
+<td>densidad conjunta (Def. 4.5.2), marginales, independencia por factorización, aguja de Buffon (Ej. 4.5.8), normal bivariada (Ej. 4.5.9), Cauchy–Schwarz (Teo. 4.5.12)</td>
+<td>marginales, Prop. 8.6, p.&nbsp;143 (PDF 150); factorización, Cor. 9.6, p.&nbsp;172 (PDF 178)</td>
+</tr>
+<tr class="even">
+<td>4.6 Conditional distributions and conditional expectation</td>
+<td>117–121 (130–134)</td>
+<td>distribución y densidad condicional (Defs. 4.6.1 y 4.6.2), <span class="math inline">\mathbb E(\mathbb E(Y\mid X))=\mathbb EY</span> (Teo. 4.6.5), la propiedad que la caracteriza (Teo. 4.6.10)</td>
+<td>11.4.2 Random Variables with a Density, Prop. 11.11, pp.&nbsp;242–244 (PDF 248–250) (P-09)</td>
+</tr>
+<tr class="odd">
+<td>4.7 Functions of random variables</td>
+<td>121–128 (134–141)</td>
+<td>densidad de <span class="math inline">g(X)</span>, jacobiano (Teo. 4.7.3, Cor. 4.7.4), la advertencia del Ejemplo 4.7.9, normal bivariada como imagen lineal (Ej. 4.7.12), la fórmula (16)</td>
+<td>Teo. 7.2, p.&nbsp;123 (PDF 132); polares, p.&nbsp;126 (PDF 135)</td>
+</tr>
+<tr class="even">
+<td>4.8 Sums of random variables</td>
+<td>129–131 (142–144)</td>
+<td>densidad de una suma (Teo. 4.8.1), convolución, suma de normales (Ej. 4.8.3)</td>
+<td>Prop. 9.12, p.&nbsp;183 (PDF 189); convolución, 5.4.2 (M-05)</td>
+</tr>
+<tr class="odd">
+<td>4.9 Multivariate normal distribution</td>
+<td>131–135 (144–148)</td>
+<td>normal multivariada con densidad (Def. 4.9.4), medias y covarianzas (Teo. 4.9.5), transformaciones lineales (Teo. 4.9.6), la definición por combinaciones lineales (Def. 4.9.7)</td>
+<td>vector gaussiano, Def. 10.16 y Prop. 10.17, pp.&nbsp;221–222 (PDF 227–228); Prop. 11.12, p.&nbsp;245 (PDF 251)</td>
+</tr>
+<tr class="even">
+<td>4.10 Distributions arising from the normal distribution</td>
+<td>135–138 (148–151)</td>
+<td>el Teo. 4.10.1 con su prueba; <span class="math inline">t</span> y <span class="math inline">F</span> se hojean</td>
+<td>—</td>
+</tr>
+<tr class="odd">
+<td>4.11 Sampling from a distribution</td>
+<td>138–144 (151–157)</td>
+<td>el Teo. 4.11.1 (función cuantil); el resto se hojea</td>
+<td>—</td>
+</tr>
+<tr class="even">
+<td>4.12 Coupling and Poisson approximation</td>
+<td>144–150 (157–163)</td>
+<td>orden estocástico y acoplamiento (Teo. 4.12.3), variación total, Le Cam (Teo. 4.12.9), Stein–Chen (Teo. 4.12.12)</td>
+<td>—</td>
+</tr>
+<tr class="odd">
+<td>4.13 Geometrical probability</td>
+<td>150–157 (163–170)</td>
+<td>se hojea, salvo la paradoja de Bertrand (Ej. 4.13.1)</td>
+<td>8.1.4 Bertrand’s Paradox, p.&nbsp;144 (PDF 151)</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="qué-mirar-en-cada-sección" class="level2">
+<h2 data-anchor-id="qué-mirar-en-cada-sección">Qué mirar en cada sección</h2>
+<p><strong>4.1.</strong> La Def. 4.1.2 pide que <span class="math inline">F(x)=\int_{-\infty}^x f(u)\,du</span> para alguna <span class="math inline">f</span> integrable, y una nota al pie dice «never mind what type of integral this is». Es la de Lebesgue. - La definición está escrita sobre semirrectas; Le Gall la escribe sobre todos los borelianos. La nota técnica de p.&nbsp;101 dice que son lo mismo y deja la verificación «a los lectores asiduos». Lo que la sostiene es que dos probabilidades en <span class="math inline">\mathbb R</span> que coinciden en las semirrectas <span class="math inline">(-\infty,x]</span> coinciden en todo boreliano: es el lema de clases monótonas (Le Gall, Teo. 1.18, p.&nbsp;13) de M-01, y la unicidad del Teo. 3.12 (p.&nbsp;56) de M-03. - El párrafo de p.&nbsp;99 dice que <span class="math inline">f</span> no es única porque se la puede cambiar «en un punto». Se la puede cambiar en cualquier conjunto de medida de Lebesgue nula, y eso incluye conjuntos no numerables, como el de Cantor. Le Gall hace la misma observación en p.&nbsp;140. - El Lema 4.1.5 tiene prueba «Exercise». La frase que sigue dice que (a) <strong>caracteriza</strong> las densidades: dada <span class="math inline">f\geq 0</span> con integral 1, hay una variable con densidad <span class="math inline">f</span>. Es la misma recíproca que en el Lema 3.1.2 de P-02, y la construcción está en la nota técnica (la identidad sobre <span class="math inline">(\mathbb R,\mathcal B,f\cdot\lambda)</span>). - La «paradoja» de p.&nbsp;100 (<span class="math inline">\mathbb P(X=x)=0</span> para todo <span class="math inline">x</span>, y sin embargo <span class="math inline">X</span> toma algún valor) se resuelve con la σ-aditividad: vale para uniones numerables y no dice nada de una unión de no numerables puntos.</p>
+<p><strong>4.2.</strong> La Def. 4.2.1 es la definición general de independencia de dos variables, sin importar su tipo: <span class="math inline">\{X\le x\}</span> y <span class="math inline">\{Y\le y\}</span> independientes para todos <span class="math inline">x,y</span>. - El texto pide verificar que, para discretas, coincide con la de 3.2. Le Gall define independencia por σ-álgebras (Def. 9.3), y la Prop. 9.8 (p.&nbsp;175) prueba que para variables reales alcanza con las semirrectas. Es otra vez clases monótonas. - El Teorema 4.2.3 trae un aviso: «move immediately to the next section unless you want to prove this». La prueba queda como ejercicio, y el texto da la clave en el párrafo de la prueba. En P-02 la versión discreta estaba en el tablero (GS 3.11.1); acá es un paso al leer. - La frase «in the rest of this book, we assume that any expression of the form <span class="math inline">g(X)</span> … is itself a random variable» es la medibilidad Borel de <span class="math inline">g</span> (M-01), asumida de una vez para todo el libro.</p>
+<p><strong>4.3.</strong> La Def. 4.3.1 pide <span class="math inline">\int|x|f(x)\,dx&lt;\infty</span>, por la misma razón que la Def. 3.3.1 pedía convergencia absoluta. - El Teorema 4.3.3 tiene una hipótesis de más: pide que <span class="math inline">X</span> <strong>y</strong> <span class="math inline">g(X)</span> sean continuas. Le Gall, Prop. 8.5 (p.&nbsp;142), prueba lo mismo para cualquier <span class="math inline">g</span> medible con <span class="math inline">\int|g|f&lt;\infty</span>, sin pedir nada de <span class="math inline">g(X)</span>. Es la integral contra la medida imagen (Prop. 2.9 de M-02). - La prueba es para <span class="math inline">g\geq 0</span>, vía el Lema 4.3.4, y deja el caso general al lector. El Lema 4.3.4 se prueba con «now change the order of integration»: eso es Tonelli para funciones no negativas (Le Gall, Teo. 5.3, M-05). Fijate qué hipótesis tiene que cumplir el integrando para poder hacerlo sin preguntar por convergencia. - La notación unificada <span class="math inline">\mathbb EX=\int x\,dF_X(x)</span> (p.&nbsp;103) es la integral de Stieltjes de M-03 (Le Gall 3.5, p.&nbsp;56). El texto la formaliza en 5.6 (P-04).</p>
+<p><strong>4.4.</strong> Un catálogo. Lo que el texto deja para hacer: - que la normal integra 1 y tiene media 0 y varianza 1 (Problema 4.14.1, p.&nbsp;157). Es la integral gaussiana de física, con polares (Le Gall, p.&nbsp;126, o cualquier curso de análisis); - que <span class="math inline">B(a,b)=\Gamma(a)\Gamma(b)/\Gamma(a+b)</span> (p.&nbsp;108). Necesita un cambio de variables en el plano, así que conviene dejarlo para después de 4.7.</p>
+<p>Dos cosas para marcar. La exponencial aparece como límite de geométricas cuando el paso de tiempo tiende a cero (p.&nbsp;107), con un <span class="math inline">\simeq</span> que es otro ejemplo de convergencia en distribución (P-05). Y la Cauchy (4.4.7) no tiene media: <span class="math inline">\int_{-a}^a xf(x)\,dx=0</span> para todo <span class="math inline">a</span> por simetría, pero <span class="math inline">\int|x|f=\infty</span>, así que la Def. 4.3.1 no le da esperanza.</p>
+<p><strong>4.5.</strong> La densidad conjunta (Def. 4.5.2) se define con rectángulos infinitos, como la Def. 4.1.2 con semirrectas. «Sufficiently nice» en (4) quiere decir «boreliano de <span class="math inline">\mathbb R^2</span>». - Las marginales (5) salen de integrar en una variable, y eso es Fubini–Tonelli. Le Gall, Prop. 8.6 (p.&nbsp;143), lo prueba, y la Remark que sigue avisa que la marginal puede valer <span class="math inline">+\infty</span> en un conjunto de medida nula. - «If <span class="math inline">X</span> and <span class="math inline">Y</span> are jointly continuous, then each is continuous» (p.&nbsp;111). La recíproca es falsa: si <span class="math inline">X</span> tiene densidad, el par <span class="math inline">(X,X)</span> vive en la diagonal, que tiene área cero, y no tiene densidad conjunta. - (7) dice que independencia equivale a factorizar <span class="math inline">F</span>, y para densidades a factorizar <span class="math inline">f</span> «whenever <span class="math inline">F</span> is differentiable». La versión limpia es Le Gall, Cor. 9.6 (p.&nbsp;172): factorizar la densidad en casi todo punto. El Problema 4.14.6 está en el tablero. - La aguja de Buffon (Ej. 4.5.8) es un ejemplo de modelado. Las hipótesis (a)–(c) <strong>son</strong> lo que quiere decir «tirar la aguja al azar»; con otras se obtiene otro número. Volvé a esto en la paradoja de Bertrand de 4.13. - La normal bivariada (Ej. 4.5.9) trae tres «exercise» y un «you should check this»: que las marginales son <span class="math inline">N(0,1)</span>, que la covarianza es <span class="math inline">\rho</span>, y las tres afirmaciones de la versión general. El truco de completar el cuadrado (p.&nbsp;114) es el que conviene aprender. La conclusión en itálica («independent if and only if they are uncorrelated») habla del par con densidad (10), no de dos variables que solo tienen marginales normales. Qué pasa en ese caso es el Ejercicio 4.9.5, en el tablero. - El Teorema 4.5.12 se prueba «exactly as for Theorem (3.6.9)». El caso de igualdad usa el Problema 3.11.2 de P-02 (varianza nula implica constante casi seguro).</p>
+<p><strong>4.6.</strong> Es la sección central de la unidad. - Las Defs. 4.6.1 y 4.6.2 vienen motivadas por un límite <span class="math inline">dx\to 0</span>, pero son <strong>definiciones</strong>: el límite es heurístico y no se prueba. Solo tienen sentido donde <span class="math inline">f_X(x)&gt;0</span>, y como <span class="math inline">f_X</span> está definida salvo un conjunto nulo, <span class="math inline">f_{Y\mid X}(\cdot\mid x)</span> queda determinada para casi todo <span class="math inline">x</span>, no para cada uno. - El Teorema 4.6.5 se prueba «exactly as for discrete variables», con integrales en lugar de sumas: es Fubini. La frase «indeed the theorem holds for all pairs of random variables, regardless of their types» es una promesa: para cumplirla hace falta la esperanza condicional general de Le Gall 11.2 (P-09). El Ejemplo 4.6.8 la usa con una variable que no es discreta ni continua. - La prueba del Teorema 4.6.10 se omite («an elementary exercise») y es el Ejercicio 4.6.2, en el tablero. La frase siguiente repite la de P-02: (11) puede <strong>tomarse como definición</strong>. Le Gall 11.4.2 (pp.&nbsp;242–244) hace exactamente eso con densidades, y en la Prop. 11.11 nombra la densidad condicional. Leelo <strong>después</strong> de hacer GS 4.6.2, porque contiene esa cuenta. - El Ejercicio 4.6.11 (en el tablero) y el Ejemplo 4.7.9 tratan el mismo fenómeno. Hacé el ejercicio antes de leer 4.7.9, que trae la explicación. Durrett lo trata como paradoja de Borel (Ejemplo 4.1.8, p.&nbsp;182, PDF 195); también va después del 4.6.11.</p>
+<p><strong>4.7.</strong> El primer párrafo da el método general: <span class="math inline">\mathbb P(g(X)\le y)=\mathbb P(X\in
+g^{-1}(-\infty,y])</span>. Todo lo demás son casos. - El Teorema 4.7.3 (cambio de variables en el plano) se cita de análisis sin prueba, con hipótesis vagas («one-one mapping», «partial derivatives are continuous»). La versión precisa es Le Gall, Teo. 7.2 (p.&nbsp;123): un difeomorfismo <span class="math inline">C^1</span> entre abiertos. Difeomorfismo es la Def. 10.35 de CA, y el teorema de la función inversa (Teo. 10.37 de CA) es lo que permite verificarlo en la práctica. - La prueba del Corolario 4.7.4 compara dos integrales «for suitable sets <span class="math inline">B</span>». Para concluir que las densidades coinciden casi en todo punto hace falta la igualdad en una clase de conjuntos que genere los borelianos y sea cerrada por intersecciones finitas: es otra vez M-01. - El Ejemplo 4.7.7 concluye independencia porque la densidad factoriza (Problema 4.14.6). El Ejemplo 4.7.8 es para leer con lápiz: mirá el dominio de la densidad conjunta antes de decir que factoriza. - El Ejemplo 4.7.9 calcula dos «soluciones» distintas para la misma pregunta. Entendé de dónde sale cada una: la explicación está en el último párrafo de p.&nbsp;125. - El Ejemplo 4.7.12 arma la normal bivariada como imagen lineal de dos normales independientes, y saca <span class="math inline">\mathbb E(V\mid U)</span> «sustituyendo» <span class="math inline">U=u</span>. Lo que justifica la sustitución es que <span class="math inline">Y</span> es independiente de <span class="math inline">U</span>. La versión general es Le Gall, Teo. 11.9 (p.&nbsp;240, PDF 246), en P-09. - La fórmula (16) para <span class="math inline">g</span> monótona a trozos queda como ejercicio del texto.</p>
+<p><strong>4.8.</strong> El Teorema 4.8.1 es un cambio de variables lineal seguido de Tonelli. Para independientes da la convolución. - El Ejemplo 4.8.3 hace la suma de dos <span class="math inline">N(0,1)</span> y deja el caso general («you should check this»). - El Ejemplo 4.8.4 es la advertencia práctica: el dominio de integración depende de <span class="math inline">z</span>. - El Ejemplo 4.8.5 usa un argumento que vale la pena aislar: si dos vectores tienen la misma ley, cualquier función medible de ellos tiene la misma ley. Es la medida imagen de M-01. - La convolución de medidas es Le Gall, Prop. 9.12 (p.&nbsp;183), en P-07; la de funciones, Le Gall 5.4.2, en M-05. Durrett, Teo. 2.1.16 (p.&nbsp;43, PDF 56), hace el caso de una densidad y una ley cualquiera.</p>
+<p><strong>4.9.</strong> La normal multivariada, con dos definiciones. - Antes de la Def. 4.9.4 el texto calcula la constante diagonalizando <span class="math inline">A</span> con una matriz ortogonal (jacobiano 1) y deduce <span class="math inline">\mathbb EX_i=0</span> por simetría, afirmando de paso que <span class="math inline">\mathbb E|X_i|&lt;
+  \infty</span>. Esa integrabilidad no la prueba. - El Teorema 4.9.5(b) se prueba en el cap. 5, con funciones características (Ejemplo 5.8.6, en P-04). El Teorema 4.9.6 se prueba solo para <span class="math inline">m=n</span>; el caso <span class="math inline">m&lt;n</span> se omite. - La Def. 4.9.7 (toda combinación lineal es normal) es la de Le Gall (Def. 10.16, p.&nbsp;221) y la que se usa en el resto del doctorado. Incluye el caso singular, donde la matriz de covarianzas no es inversible y la Def. 4.9.4 no aplica. Que para matriz inversible las dos coinciden es el Ejercicio 5.8.6 (P-04). Le Gall, Prop. 10.17 (p.&nbsp;222), construye un vector gaussiano para cualquier matriz simétrica semidefinida positiva. - Le Gall, Prop. 11.12 (p.&nbsp;245), prueba que las componentes de un vector gaussiano no correlacionadas son independientes. Es la versión general de la frase en itálica de 4.5. La Remark de Le Gall en p.&nbsp;222 (PDF 228) va después de GS 4.9.5.</p>
+<p><strong>4.10.</strong> El texto dice que se puede omitir. Vale leer el Teorema 4.10.1 con su prueba: que <span class="math inline">\bar X</span> y <span class="math inline">S^2</span> son independientes sale de rotar el vector normal estándar con una matriz ortogonal (Teo. 4.9.6) y de que funciones de bloques disjuntos de variables independientes son independientes. Las distribuciones <span class="math inline">t</span> y <span class="math inline">F</span> (pp.&nbsp;136–137) se hojean: son cuentas con el Cor. 4.7.4 para estadística, sin conceptos nuevos.</p>
+<p><strong>4.11. Se hojea, salvo el Teorema 4.11.1.</strong> Son métodos de simulación: inversión, rechazo, mezclas. Algoritmos y no fundamento. El Teorema 4.11.1(a) sí importa: dice que <span class="math inline">F^{-1}(U)</span> tiene distribución <span class="math inline">F</span> si <span class="math inline">U</span> es uniforme y <span class="math inline">F</span> continua, y la idea de fabricar una variable con ley dada a partir de una uniforme es la que usa 4.12. Su prueba es el Problema 4.14.4(a), en el tablero. El método de rechazo (Ej. 4.11.5) condiciona en un evento de probabilidad positiva; se lee como ejemplo de 4.6.</p>
+<p><strong>4.12.</strong> Acoplamiento y aproximación de Poisson. Es la sección que P-02 dejó para acá. - La idea: dos variables pueden vivir en espacios distintos, y para compararlas se construyen copias con las mismas leyes sobre un mismo espacio. El acoplamiento trivial es el independiente, con el producto de 1.6 (Le Gall, Teo. 9.4, p.&nbsp;170). - La prueba del Teorema 4.12.3 se hace sobre <span class="math inline">([0,1],\mathcal B,\lambda)</span>, así que necesita la medida de Lebesgue de M-03. La variable <span class="math inline">Z_F(\omega)=\inf\{z:\omega\le F(z)\}</span> funciona para cualquier <span class="math inline">F</span>, continua o no; mirá qué propiedad de <span class="math inline">F</span> hace que valga la equivalencia (4). De paso da otra prueba de la existencia en el Teo. 3.12 de Le Gall para probabilidades: la ley de <span class="math inline">Z_F</span> es una medida imagen de Lebesgue con función de distribución <span class="math inline">F</span>. - La distancia en variación total (7) está definida <strong>sin</strong> el factor <span class="math inline">\frac12</span> (lo dice la nota al pie). La identidad (8) es el Ejercicio 4.12.3, que ya hiciste como Problema 2.7.13(b) en P-01. - El Teorema 4.12.9 (Le Cam) es el modelo de prueba por acoplamiento: se construyen los pares <span class="math inline">(X_r,Y_r)</span> y todo se reduce a acotar <span class="math inline">\mathbb P(S\neq P)</span>. El Ejemplo 4.12.10 da la velocidad de convergencia del límite binomial–Poisson de P-02 (3.5.4). - El Teorema 4.12.12 (Stein–Chen) permite dependencia, a cambio de la hipótesis (11). La prueba elige una <span class="math inline">g_A</span> que resuelve la ecuación (17) y la acota con el Lema 4.12.19. Hay dos pasos que el texto deja: que (18) resuelve (17) («one may check») y que la construcción del Ejemplo 4.12.14 cumple (11) («evident after a little thought»). Hacé GS 3.8.6 antes de leer la prueba: es la identidad de la Poisson que está detrás de (17).</p>
+<p><strong>4.13. Se hojea, salvo la paradoja de Bertrand.</strong> Es probabilidad geométrica: Buffon, el método de Crofton (ecuaciones diferenciales en un parámetro de escala, con <span class="math inline">o(\delta a)</span> heurísticos), áreas de triángulos al azar. Son aplicaciones de cálculo sin conceptos nuevos. La paradoja de Bertrand (Ej. 4.13.1) sí vale: «una cuerda al azar» no define un espacio de probabilidad, y tres modelos razonables dan tres respuestas. Le Gall la trata en 8.1.4 (p.&nbsp;144, PDF 151), y conviene leer las dos.</p>
+</section>
+<section id="para-probar-antes-de-leer-la-prueba" class="level2">
+<h2 data-anchor-id="para-probar-antes-de-leer-la-prueba">Para probar antes de leer la prueba</h2>
+<p>Resultados del texto que conviene intentar antes de leer su prueba. Son ejercicio: si traban, van por la escalera.</p>
+<ul>
+<li>Teo. 4.2.3 (p.&nbsp;102).</li>
+<li>Lema 4.3.4 (p.&nbsp;104).</li>
+<li>Teo. 4.8.1 (p.&nbsp;129).</li>
+<li>Teo. 4.12.3 (p.&nbsp;144).</li>
+</ul>
+</section>
+<section id="puente-a-cálculo-avanzado" class="level2">
+<h2 data-anchor-id="puente-a-cálculo-avanzado">Puente a Cálculo Avanzado</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Acá</th>
+<th>En CA</th>
+<th>Relación</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Def. 4.3.1 (<span class="math inline">\int\lvert x\rvert f&lt;\infty</span>)</td>
+<td>series absolutamente convergentes (teórica D); integrales impropias (Análisis, se dan por sabidas)</td>
+<td>la Cauchy tiene <span class="math inline">\lim_{a\to\infty}\int_{-a}^a xf=0</span> y no tiene media: la integral de Lebesgue pide convergencia absoluta, como la Def. 3.3.1 de P-02</td>
+</tr>
+<tr class="even">
+<td>Lema 4.3.4 y Teo. 4.8.1 («change the order of integration»)</td>
+<td>Teo. D.65 (reordenamiento de series de términos no negativos)</td>
+<td>lo mismo para integrales dobles: Tonelli (Le Gall, Teo. 5.3, M-05). En P-02 era Tonelli para la medida de contar</td>
+</tr>
+<tr class="odd">
+<td>Teo. 4.7.3 y Cor. 4.7.4 (jacobiano)</td>
+<td>difeomorfismo (Def. 10.35) y función inversa (Teo. 10.37), teórica 10; cambio de variables en una variable (Análisis)</td>
+<td>CA da las herramientas para verificar las hipótesis; la fórmula de la integral es Le Gall, Teo. 7.2</td>
+</tr>
+<tr class="even">
+<td>Ejercicio 4.5.1 (Clarke: densidad conjunta continua, marginal discontinua)</td>
+<td>convergencia uniforme e integral (teórica 9)</td>
+<td>continuidad de una integral con parámetro: hace falta una dominación (Le Gall, Teo. 2.12, M-02), y el ejemplo muestra qué pasa sin ella</td>
+</tr>
+<tr class="odd">
+<td>Teo. 4.12.3 (<span class="math inline">Z_F(\omega)=\inf\{z:\omega\le F(z)\}</span>)</td>
+<td>supremo e ínfimo (apéndice B); funciones monótonas</td>
+<td>la inversa generalizada de una función creciente y continua a derecha; el ínfimo se alcanza</td>
+</tr>
+<tr class="even">
+<td>distancia en variación total (4.12.7)</td>
+<td>espacios métricos (teórica 2)</td>
+<td>ya apareció en P-01 (Problema 2.7.13); acá se usa para medir qué tan cerca está una ley de la Poisson</td>
+</tr>
+<tr class="odd">
+<td>Ejercicios 4.3.5(b) y 4.3.9 (la media minimiza <span class="math inline">\mathbb E(X-a)^2</span>; las medianas, <span class="math inline">\mathbb E\lvert X-a\rvert</span>)</td>
+<td>—</td>
+<td>no está en CA. Es la media de Fréchet en <span class="math inline">\mathbb R</span>, el objeto del plan; la mediana muestra que el minimizador puede no ser único. Material para <span>la brújula</span></td>
+</tr>
+</tbody>
+</table>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/agustinpatxot\.github\.io\/phd");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Agustín Patxot · doctorado en matemática, FCEN–UBA</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>Generado desde el vault con Quarto</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+<script src="../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

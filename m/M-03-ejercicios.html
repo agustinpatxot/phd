@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.19">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>M-03 · Ejercicios – Medias de Fréchet</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-f78e77189fd14508039200815f341496.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-d998d25e5a03bea54fd11244c8a7b592.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "language": {
+    "search-no-results-text": "No se han encontrado resultados",
+    "search-matching-documents-text": "documentos encontrados",
+    "search-copy-link-title": "Copiar el enlace en la búsqueda",
+    "search-hide-matches-text": "Ocultar resultados adicionales",
+    "search-more-match-text": "resultado adicional en este documento",
+    "search-more-matches-text": "resultados adicionales en este documento",
+    "search-clear-button-title": "Borrar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Buscar"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Instrument+Serif:ital@0;1&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;display=swap" rel="stylesheet">
+<meta name="robots" content="noindex, nofollow">
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script><script src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
+  <script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+  </script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.css">
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="floating nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">Medias de Fréchet</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Buscar"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Navegación de palanca" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../trayecto.html"> 
+<span class="menu-text">Trayecto</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../m/index.html"> 
+<span class="menu-text">Medida</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../p/index.html"> 
+<span class="menu-text">Probabilidad</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../g/index.html"> 
+<span class="menu-text">Geometría</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../l/index.html"> 
+<span class="menu-text">Lecturas</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../encuentros/index.html"> 
+<span class="menu-text">Encuentros</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../simulaciones.html"> 
+<span class="menu-text">Simulaciones</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../biblioteca/index.html"> 
+<span class="menu-text">Biblioteca</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">En esta página</h2>
+   
+  <ul>
+  <li><a href="#qué-necesitás-saber-por-tanda" id="toc-qué-necesitás-saber-por-tanda" class="nav-link active" data-scroll-target="#qué-necesitás-saber-por-tanda">Qué necesitás saber, por tanda</a></li>
+  <li><a href="#tandas" id="toc-tandas" class="nav-link" data-scroll-target="#tandas">Tandas</a></li>
+  <li><a href="#tablero" id="toc-tablero" class="nav-link" data-scroll-target="#tablero">Tablero</a></li>
+  </ul>
+</nav>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<p class="eyebrow">Eje M · Medida</p>
+<h1 class="title">M-03 · Ejercicios</h1>
+</div>
+</header>
+
+
+
+<p>Lectura: <a href="../m/M-03-lectura.html">guía de lectura de M-03</a></p>
+<p>Los enunciados están en los libros, en inglés:</p>
+<ul>
+<li><strong>LG</strong> = Le Gall §3.7, pp.&nbsp;59–61 (PDF 71–73). Los heredados: LG 1.8 en p.&nbsp;16 (PDF 29), LG 2.6 en p.&nbsp;36 (PDF 49) y LG 2.11 en p.&nbsp;37 (PDF 50).</li>
+<li><strong>F</strong> = Folland. Cap. 1: los ejercicios 17–23 están en p.&nbsp;32 (PDF 45), el 24 en p.&nbsp;33 (PDF 46), los 25–29 en p.&nbsp;39 (PDF 52) y los 30–33 en p.&nbsp;40 (PDF 53). Cap. 2: los 23–25 (a) en p.&nbsp;59 (PDF 72), del 25 (b) al 31 en p.&nbsp;60 (PDF 73) y el 44 en p.&nbsp;64 (PDF 77).</li>
+</ul>
+<p>Se resuelven en ese orden: cada tanda va después de leer su sección. La excepción es LG 1.8, que va antes de leer un párrafo de Folland en la p.&nbsp;39 (ver las dependencias).</p>
+<p>Si un libro trae una pista dentro del enunciado, es parte del enunciado: vale leerla.</p>
+<p>Los pasos que el texto deja como ejercicio no están en el tablero, pero se hacen al leer. En Le Gall: el «argumento elemental» del Teo. 3.4 (iii), que un cubrimiento finito de <span class="math inline">[a,b]</span> por intervalos abiertos tiene longitud total al menos <span class="math inline">b-a</span>, y que <span class="math inline">\lambda^*(\{a\})=0</span> (p.&nbsp;46); en el Teo. 3.5, que los semiespacios <span class="math inline">\{x_j\leq a\}</span> generan <span class="math inline">\mathcal B(\mathbb R^d)</span> y son <span class="math inline">\lambda^*</span>-medibles, y la parte (iii) con la pista de los cubos diádicos (p.&nbsp;47); que la clase <span class="math inline">\mathcal B</span> de la Prop. 3.6 es una σ-álgebra (p.&nbsp;48); el Remark de la p.&nbsp;51 (dilataciones); que <span class="math inline">I(h)</span> no depende de la subdivisión y es monótona (p.&nbsp;53); en el Teo. 3.12, las propiedades de <span class="math inline">F_\mu</span> de la parte (i) (p.&nbsp;56), que <span class="math inline">\mu^*</span> es una medida exterior con las semirrectas medibles y el «argumento elemental» de la p.&nbsp;57; la extensión a medidas de Radon en <span class="math inline">\mathbb R</span> (p.&nbsp;58); y en el Ejemplo de la p.&nbsp;59, que las funciones de <span class="math inline">C_c(\mathbb R)</span> son integrables Riemann y que <span class="math inline">J</span> es lineal y positiva. En Folland: F 1.25 (completar el Teo. 1.19) y F 1.26 (la Prop. 1.20). Si uno traba, va por la escalera como cualquier otro.</p>
+<section id="qué-necesitás-saber-por-tanda" class="level2">
+<h2 data-anchor-id="qué-necesitás-saber-por-tanda">Qué necesitás saber, por tanda</h2>
+<ul>
+<li><strong>Tanda 1 · medidas exteriores</strong> (después de Le Gall 3.1 y Folland §1.4): Defs. 3.1 y 3.2, Teo. 3.3 con las identidades (3.1) y (3.2) de su prueba. Para F 1.18 y F 1.23: álgebra de conjuntos (M-01), premedida (Folland, p.&nbsp;30), Prop. 1.13 y Teo. 1.14 (p.&nbsp;31), σ-finitud (M-01, p.&nbsp;9). F 1.23 cita la Prop. 1.7 de Folland (p.&nbsp;23).</li>
+<li><strong>Tanda 2 · la medida de Lebesgue</strong> (después de Le Gall 3.2 y Folland §1.5 hasta la Prop. 1.22, más el Teo. 1.9): Teos. 3.4 y 3.5, unicidad por el Cor. 1.19 de M-01 (p.&nbsp;14), Prop. 3.6 y el Remark de la p.&nbsp;49, Prop. 3.7, Teo. 3.8 y el Remark de la p.&nbsp;51, Props. 3.9 y 3.10. En Folland: Teo. 1.9 (p.&nbsp;26), Lema 1.17 y Teos. 1.18, 1.19 y 1.21 (pp.&nbsp;35–37), Prop. 1.22 (p.&nbsp;38). Para LG 1.8, que <span class="math inline">\mathbb Q</span> es denso y numerable (CA). Para LG 3.1, funciones medibles (M-01, §1.3). Para LG 3.2, compacidad en espacios métricos (CA, cap. 6). Para LG 2.11, LG 2.3 de M-02, como dice el enunciado. Para F 1.30, que todo abierto de <span class="math inline">\mathbb R</span> es unión numerable disjunta de intervalos abiertos (Folland, Prop. 0.21, p.&nbsp;12). Para F 1.32, series y logaritmo (CA, apéndice D). Para F 1.33, los conjuntos de Cantor generalizados (Folland, p.&nbsp;39).</li>
+<li><strong>Tanda 3 · Riemann y cálculo de integrales</strong> (después de Le Gall 3.3 y Folland §2.3 desde la p.&nbsp;56): Prop. 3.11, la regla de Barrow en un compacto y el paso a <span class="math inline">[0,\infty)</span> (lectura, §3.3), convergencia monótona y dominada (Teos. 2.4 y 2.11 de M-02), series de funciones (Prop. 2.5 (3) de M-02), integrales impropias de potencias <span class="math inline">x^\beta</span> en <span class="math inline">(0,1)</span> y en <span class="math inline">(1,\infty)</span> (Análisis). Para F 2.29, derivación bajo el signo integral (Le Gall, Teo. 2.13; Folland, Teo. 2.27). En F 2.29 y F 2.31 (a) el valor <span class="math inline">\int_{\mathbb R}e^{-tx^2}\,dx=\sqrt{\pi/t}</span> se toma como dato: Folland lo prueba en la Prop. 2.53 (§2.7), con coordenadas polares y Fubini, que son de M-05. Para F 2.31 (c), la función Gamma (pp.&nbsp;58–59). Para F 2.25, el Teo. 3.8 (o el Teo. 1.21 de Folland) y la Prop. 2.7 de M-02. Para F 2.24, el Teo. 1.9 de Folland (o la Prop. 3.6) y las funciones simples (Def. 2.1 de M-02). Para LG 3.5, la definición de integral de Riemann con funciones escalera (p.&nbsp;53), continuidad uniforme (CA, Def. 2.74) y compacidad (CA, cap. 6).</li>
+<li><strong>Tanda 4 · el conjunto no medible</strong> (después de Le Gall 3.4 y Folland §1.1, p.&nbsp;20): la construcción de Le Gall y el conjunto <span class="math inline">N</span> de Folland con los trasladados <span class="math inline">N_r</span>, que F 1.29 usa con esa notación; Teo. 3.8. Para LG 3.6 (2), medida imagen (Def. 1.16 de M-01).</li>
+<li><strong>Tanda 5 · Stieltjes</strong> (después de Le Gall 3.5 y la segunda mitad del Teo. 2.26 de Folland): Teo. 3.12, la integral de Stieltjes (pp.&nbsp;57–58), Prop. 1.15 y Teo. 1.16 de Folland (pp.&nbsp;33–35), continuidad por arriba y por abajo (propiedades (3) y (4), p.&nbsp;6, M-01), límites laterales de funciones monótonas (Análisis). Para LG 3.3, convergencia dominada (M-02). Para F 2.44, Egoroff (LG 1.6 de M-01; Folland, Teo. 2.33, p.&nbsp;62) y el Teo. 2.26 (p.&nbsp;55), como dice el enunciado.</li>
+</ul>
+<p><strong>Heredados de unidades anteriores</strong> (11 en el tablero, 1 en el banco):</p>
+<ul>
+<li>De M-01: LG 1.8.</li>
+<li>De M-02: LG 2.6, LG 2.11, F 2.24, F 2.25, F 2.27–2.31 y F 2.44 están en el tablero. F 2.23 queda en el banco (ver abajo).</li>
+</ul>
+<p><strong>Banco optativo</strong> (no está en el tablero; se hace si sobra tiempo o si el tema tira):</p>
+<ul>
+<li>LG 3.4 (dimensión de Hausdorff): las partes (1)–(3) son lo que G-01 ya trabaja con BBI (Def. 1.7.7, Prop. 1.7.8, Teo. 1.7.16, tanda 5 de G-01). La parte (4) es nueva y usa una medida en los borelianos. Conviene hacerla junto con la unidad de G que retome BBI §1.7.3.</li>
+<li>F 2.23: es el mismo teorema que LG 3.5 (4)–(5), por otro camino que el enunciado deja armado. Sirve como segunda prueba después de LG 3.5.</li>
+<li>F 1.19: medida interior; va después de F 1.18, que cita.</li>
+</ul>
+<p><strong>No entra:</strong></p>
+<ul>
+<li>F 1.20, F 1.21 y F 1.22: comparan <span class="math inline">\mu^*</span> con la medida exterior inducida y usan la noción de medida saturada (Folland, Ejercicio 16 de §1.3), que Le Gall no trae.</li>
+<li>F 1.24: restringir una medida a un conjunto no medible de medida exterior plena. Queda de reserva.</li>
+<li>F 1.25 y F 1.26: son pasos del texto (ver arriba).</li>
+<li>F 1.27: las propiedades topológicas del conjunto de Cantor son de CA.</li>
+<li>Los ejercicios de Folland §2.6: van con M-05, junto con la construcción de Lebesgue en <span class="math inline">\mathbb R^n</span> como producto.</li>
+</ul>
+</section>
+<section id="tandas" class="level2">
+<h2 data-anchor-id="tandas">Tandas</h2>
+<ul>
+<li><span class="dif verde" title="verde"></span> <strong>F 1.17 · LG 1.8 · F 1.32 · F 2.27 · F 2.29 · F 2.30 · F 1.28</strong></li>
+<li><span class="dif amarillo" title="amarillo"></span> <strong>F 1.18 · F 1.23 · LG 3.1 · LG 3.2 · LG 2.11 · F 1.30 · F 1.31 · LG 2.6 · F 2.28 · F 2.25 · F 2.24 · F 2.31 · F 1.29 · LG 3.6 · LG 3.3 · F 2.44</strong></li>
+<li><span class="dif rojo" title="rojo"></span> <strong>F 1.33 · LG 3.5</strong></li>
+</ul>
+<div class="callout callout-style-default callout-note callout-titled" title="Dependencias">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Nota</span>Dependencias
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ul>
+<li><strong>LG 1.8</strong> va antes de leer el párrafo de Folland, p.&nbsp;39, que empieza «The construction of the Cantor set by starting with [0, 1]…».</li>
+<li><strong>F 1.33</strong> va después de <strong>F 1.32</strong> y de <strong>LG 1.8</strong>.</li>
+<li><strong>F 1.31</strong> usa <strong>F 1.30</strong>, como dice el enunciado.</li>
+<li><strong>LG 3.2</strong> va después de leer la Prop. 3.10, que el enunciado pide usar.</li>
+<li><strong>F 2.24</strong> va después de <strong>LG 3.1</strong>: el tema es el mismo (la σ-álgebra completada).</li>
+<li><strong>F 2.30</strong> y <strong>LG 2.6</strong> son del mismo tema; F 2.30 va después.</li>
+<li><strong>F 2.31</strong> usa <strong>F 2.29</strong>, como dice el enunciado.</li>
+<li><strong>LG 3.5</strong> va antes de mirar el enunciado de F 2.23, que trae otro camino armado.</li>
+<li><strong>F 2.44</strong> usa Egoroff (LG 1.6, de M-01).</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<section id="tablero" class="level2">
+<h2 data-anchor-id="tablero">Tablero</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Ej</th>
+<th>Tanda</th>
+<th>Dif</th>
+<th>Int.</th>
+<th>Pista</th>
+<th>Estado</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>F 1.17</td>
+<td>1</td>
+<td><span class="dif verde" title="verde"></span></td>
+<td>0</td>
+<td>—</td>
+<td>sin empezar</td>
+</tr>
+<tr class="even">
+<td>F 1.18</td>
+<td>1</td>
+<td><span class="dif amarillo" title="amarillo"></span></td>
+<td>0</td>
+<td>—</td>
+<td>sin empezar</td>
+</tr>
+<tr class="odd">
+<td>F 1.23</td>
+<td>1</td>
+<td><span class="dif amarillo" title="amarillo"></span></td>
+<td>0</td>
+<td>—</td>
+<td>sin empezar</td>
+</tr>
+<tr class="even">
+<td>LG 1.8</td>
+<td>2</td>
+<td><span class="dif verde" title="verde"></span></td>
+<td>0</td>
+<td>—</td>
+<td>sin empezar</td>
+</tr>
+<tr class="odd">
+<td>F 1.32</td>
+<td>2</td>
+<td><span class="dif verde" title="verde"></span></td>
+<td>0</td>
+<td>—</td>
+<td>sin empezar</td>
+</tr>
+<tr class="even">
+<td>LG 3.1</td>
+<td>2</td>
+<td><span class="dif amarillo" title="amarillo"></span></td>
+<td>0</td>
+<td>—</td>
+<td>sin empezar</td>
+</tr>
+<tr class="odd">
+<td>LG 3.2</td>
+<td>2</td>
+<td><span class="dif amarillo" title="amarillo"></span></td>
+<td>0</td>
+<td>—</td>
+<td>sin empezar</td>
+</tr>
+<tr class="even">
+<td>LG 2.11</td>
+<td>2</td>
+<td><span class="dif amarillo" title="amarillo"></span></td>
+<td>0</td>
+<td>—</td>
+<td>sin empezar</td>
+</tr>
+<tr class="odd">
+<td>F 1.30</td>
+<td>2</td>
+<td><span class="dif amarillo" title="amarillo"></span></td>
+<td>0</td>
+<td>—</td>
+<td>sin empezar</td>
+</tr>
+<tr class="even">
+<td>F 1.31</td>
+<td>2</td>
+<td><span class="dif amarillo" title="amarillo"></span></td>
+<td>0</td>
+<td>—</td>
+<td>sin empezar</td>
+</tr>
+<tr class="odd">
+<td>F 1.33</td>
+<td>2</td>
+<td><span class="dif rojo" title="rojo"></span></td>
+<td>0</td>
+<td>—</td>
+<td>sin empezar</td>
+</tr>
+<tr class="even">
+<td>F 2.27</td>
+<td>3</td>
+<td><span class="dif verde" title="verde"></span></td>
+<td>0</td>
+<td>—</td>
+<td>sin empezar</td>
+</tr>
+<tr class="odd">
+<td>F 2.29</td>
+<td>3</td>
+<td><span class="dif verde" title="verde"></span></td>
+<td>0</td>
+<td>—</td>
+<td>sin empezar</td>
+</tr>
+<tr class="even">
+<td>F 2.30</td>
+<td>3</td>
+<td><span class="dif verde" title="verde"></span></td>
+<td>0</td>
+<td>—</td>
+<td>sin empezar</td>
+</tr>
+<tr class="odd">
+<td>LG 2.6</td>
+<td>3</td>
+<td><span class="dif amarillo" title="amarillo"></span></td>
+<td>0</td>
+<td>—</td>
+<td>sin empezar</td>
+</tr>
+<tr class="even">
+<td>F 2.28</td>
+<td>3</td>
+<td><span class="dif amarillo" title="amarillo"></span></td>
+<td>0</td>
+<td>—</td>
+<td>sin empezar</td>
+</tr>
+<tr class="odd">
+<td>F 2.25</td>
+<td>3</td>
+<td><span class="dif amarillo" title="amarillo"></span></td>
+<td>0</td>
+<td>—</td>
+<td>sin empezar</td>
+</tr>
+<tr class="even">
+<td>F 2.24</td>
+<td>3</td>
+<td><span class="dif amarillo" title="amarillo"></span></td>
+<td>0</td>
+<td>—</td>
+<td>sin empezar</td>
+</tr>
+<tr class="odd">
+<td>F 2.31</td>
+<td>3</td>
+<td><span class="dif amarillo" title="amarillo"></span></td>
+<td>0</td>
+<td>—</td>
+<td>sin empezar</td>
+</tr>
+<tr class="even">
+<td>LG 3.5</td>
+<td>3</td>
+<td><span class="dif rojo" title="rojo"></span></td>
+<td>0</td>
+<td>—</td>
+<td>sin empezar</td>
+</tr>
+<tr class="odd">
+<td>F 1.29</td>
+<td>4</td>
+<td><span class="dif amarillo" title="amarillo"></span></td>
+<td>0</td>
+<td>—</td>
+<td>sin empezar</td>
+</tr>
+<tr class="even">
+<td>LG 3.6</td>
+<td>4</td>
+<td><span class="dif amarillo" title="amarillo"></span></td>
+<td>0</td>
+<td>—</td>
+<td>sin empezar</td>
+</tr>
+<tr class="odd">
+<td>F 1.28</td>
+<td>5</td>
+<td><span class="dif verde" title="verde"></span></td>
+<td>0</td>
+<td>—</td>
+<td>sin empezar</td>
+</tr>
+<tr class="even">
+<td>LG 3.3</td>
+<td>5</td>
+<td><span class="dif amarillo" title="amarillo"></span></td>
+<td>0</td>
+<td>—</td>
+<td>sin empezar</td>
+</tr>
+<tr class="odd">
+<td>F 2.44</td>
+<td>5</td>
+<td><span class="dif amarillo" title="amarillo"></span></td>
+<td>0</td>
+<td>—</td>
+<td>sin empezar</td>
+</tr>
+</tbody>
+</table>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/agustinpatxot\.github\.io\/phd");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Agustín Patxot · doctorado en matemática, FCEN–UBA</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>Generado desde el vault con Quarto</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+<script src="../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>
