@@ -44,7 +44,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-f78e77189fd14508039200815f341496.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-ca68ed54d75e12be1183a5100d49dec2.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-72062e53ce4fc56934fb11a8ee3f4f40.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -197,15 +197,15 @@ window.Quarto = {
 
 
 
-<section id="la-media-de-fréchet-en-el-círculo" class="level2">
-<h2 data-anchor-id="la-media-de-fréchet-en-el-círculo">La media de Fréchet en el círculo</h2>
+<section id="circulo" class="level2">
+<h2 data-anchor-id="circulo">La media de Fréchet en el círculo</h2>
 <p>Sobre el círculo, con la distancia medida por el arco, tomo una distribución <span class="math inline">P</span> que pone la mitad de la masa en un arco alrededor del ángulo <span class="math inline">0</span> y la otra mitad en un arco alrededor de <span class="math inline">\pi-\delta</span>. Con <span class="math inline">\delta=0</span>, <span class="math inline">P</span> es simétrica respecto de los dos ejes y la función <span class="math inline">F(x)=\int d(x,y)^2\,dP(y)</span> tiene dos mínimos, cerca de <span class="math inline">\pm\pi/2</span>.</p>
 <p>La media de una muestra <span class="math inline">Y_1,\dots,Y_n</span> minimiza <span class="math inline">F_n(x)=\frac1n\sum_{i=1}^n d(x,Y_i)^2</span>. Con <span class="math inline">\delta=0</span> salta entre los dos baricentros y no se queda en ninguno: termina cerca del conjunto de baricentros, pero como punto no converge. <em>Repetir 400 veces</em> sortea muchas muestras del mismo tamaño y cuenta de qué lado cae la media; por la simetría, tiene que salir mitad y mitad. Con <span class="math inline">\delta&gt;0</span> el baricentro es uno solo y la media se queda cerca de él.</p>
 <div class="sim-frechet" data-modo="completo"></div>
 <script src="recursos/frechet.js"></script>
 </section>
-<section id="la-esfera-un-círculo-entero-de-baricentros" class="level2">
-<h2 data-anchor-id="la-esfera-un-círculo-entero-de-baricentros">La esfera: un círculo entero de baricentros</h2>
+<section id="esfera" class="level2">
+<h2 data-anchor-id="esfera">La esfera: un círculo entero de baricentros</h2>
 <p>En la esfera unitaria <span class="math inline">S^2</span>, la distancia entre dos puntos es el ángulo entre ellos, <span class="math inline">d(x,y)=\arccos\langle x,y\rangle</span>, el largo del arco de círculo máximo más corto que los une (Burago–Burago–Ivanov, Ej. 1.2.25, p.&nbsp;7). La colatitud de un punto es su distancia al polo norte.</p>
 <p>Tomo una <span class="math inline">P</span> que no cambia al girar la esfera alrededor del eje de los polos. Pongo una fracción <span class="math inline">p</span> de la masa en una franja alrededor del paralelo de colatitud <span class="math inline">\alpha</span>, y el resto en la franja simétrica, alrededor de <span class="math inline">\pi-\alpha</span>. Si una isometría deja quieta a <span class="math inline">P</span>, deja quieta a <span class="math inline">F</span>, y entonces manda baricentros en baricentros. Acá eso vale para todas las rotaciones alrededor del eje, así que el conjunto de baricentros es una unión de paralelos y de polos (Bhattacharya–Patrangenaru 2003, Prop. 2.2 y Ej. 2.2, pp.&nbsp;7–8). Un baricentro fuera del eje arrastra a todo su paralelo.</p>
 <p>Con <span class="math inline">p=\tfrac12</span> y las franjas cerca de los polos, cada meridiano repite el ejemplo del círculo: la masa arriba y abajo, y <span class="math inline">F</span> mínima en el medio. Los baricentros son todo el ecuador. Si las franjas bajan hacia el ecuador, pasado <span class="math inline">\alpha\approx0.94</span> los baricentros pasan a ser los dos polos. Con <span class="math inline">p&gt;\tfrac12</span> se rompe la simetría entre norte y sur, y no alcanza: mientras el mínimo de <span class="math inline">F</span> caiga fuera del eje, hay un paralelo entero de baricentros. El baricentro es único recién cuando cae en el polo norte, con <span class="math inline">\alpha</span> grande.</p>
@@ -214,8 +214,8 @@ window.Quarto = {
 <div class="sim-esfera"></div>
 <script src="recursos/esfera.js"></script>
 </section>
-<section id="la-media-inductiva" class="level2">
-<h2 data-anchor-id="la-media-inductiva">La media inductiva</h2>
+<section id="inductiva" class="level2">
+<h2 data-anchor-id="inductiva">La media inductiva</h2>
 <p>Hay otra forma de promediar, que no pide minimizar nada. Se arranca en <span class="math inline">S_1=Y_1</span>, y <span class="math inline">S_n</span> es el punto del segmento geodésico de <span class="math inline">S_{n-1}</span> a <span class="math inline">Y_n</span> que está a fracción <span class="math inline">1/n</span> del camino (Sturm 2003, Def. 4.6, p.&nbsp;16). En <span class="math inline">\mathbb R^d</span> da el promedio de siempre:</p>
 <p><span class="math display">
 S_n=S_{n-1}+\frac{1}{n}\,(Y_n-S_{n-1})=\frac{1}{n}\sum_{i=1}^n Y_i .
@@ -227,8 +227,8 @@ S_n=S_{n-1}+\frac{1}{n}\,(Y_n-S_{n-1})=\frac{1}{n}\sum_{i=1}^n Y_i .
 <div class="sim-inductiva"></div>
 <script src="recursos/inductiva.js"></script>
 </section>
-<section id="un-árbol-donde-el-baricentro-es-único" class="level2">
-<h2 data-anchor-id="un-árbol-donde-el-baricentro-es-único">Un árbol, donde el baricentro es único</h2>
+<section id="arbol" class="level2">
+<h2 data-anchor-id="arbol">Un árbol, donde el baricentro es único</h2>
 <p>Tomo tres segmentos de largo <span class="math inline">1</span> pegados por un extremo, como una Y. Es el trípode <span class="math inline">T</span>: llamo <span class="math inline">o</span> al centro y <span class="math inline">A</span>, <span class="math inline">B</span>, <span class="math inline">C</span> a las ramas. La distancia se mide caminando por el árbol. Si <span class="math inline">s</span> y <span class="math inline">t</span> son las distancias a <span class="math inline">o</span>, dos puntos de la misma rama están a <span class="math inline">|s-t|</span>, y dos de ramas distintas, a <span class="math inline">s+t</span> (Sturm 2003, Ej. 3.2, p.&nbsp;9).</p>
 <p><span class="math inline">T</span> no es euclídeo, pero entre dos puntos hay un solo camino más corto, y con eso alcanza. Los árboles son NPC (Sturm 2003, Prop. 3.4, p.&nbsp;10). Más todavía: los <span class="math inline">\mathbb R</span>-árboles son CAT(<span class="math inline">\kappa</span>) para todo <span class="math inline">\kappa</span>, porque sus triángulos geodésicos son degenerados (Bridson–Haefliger, Ej. II.1.15 (5), p.&nbsp;167). En un espacio NPC, <span class="math inline">F(x)=\int d(x,y)^2\,dP(y)</span> es uniformemente convexa a lo largo de cada geodésica <span class="math inline">z_t</span>:</p>
 <p><span class="math display">
@@ -257,8 +257,8 @@ P=\tfrac12\,\delta_{(1,1)}+\tfrac14\,\delta_{(2,1)}+\tfrac14\,\delta_{(3,1)},
 <div class="sim-arbol"></div>
 <script src="recursos/arbol.js"></script>
 </section>
-<section id="triángulos-de-comparación" class="level2">
-<h2 data-anchor-id="triángulos-de-comparación">Triángulos de comparación</h2>
+<section id="triangulos" class="level2">
+<h2 data-anchor-id="triangulos">Triángulos de comparación</h2>
 <p>Un triángulo geodésico son tres puntos <span class="math inline">z</span>, <span class="math inline">x_0</span>, <span class="math inline">x_1</span> de un espacio métrico y tres geodésicas que los unen, los lados. Su triángulo de comparación es un triángulo del plano con los mismos tres largos. Existe siempre, porque las tres distancias cumplen la desigualdad triangular. Cada punto de un lado tiene su punto de comparación, a las mismas distancias de los extremos (Bridson–Haefliger, II.1, p.&nbsp;158).</p>
 <p>El espacio es CAT(0) si ningún triángulo es más gordo que su comparación: dos puntos del triángulo nunca están más lejos que sus puntos de comparación (Bridson–Haefliger, Def. II.1.1, p.&nbsp;158). Alcanza con medir desde un vértice. Si <span class="math inline">x_t</span> es el punto del lado de <span class="math inline">x_0</span> a <span class="math inline">x_1</span> que está a fracción <span class="math inline">t</span> de <span class="math inline">x_0</span>, la condición es <span class="math inline">d(z,x_t)\le d(\bar z,\bar x_t)</span> en todos los triángulos (Bridson–Haefliger, Prop. II.1.7 (2), p.&nbsp;161).</p>
 <p>Del lado del plano, la distancia sale de la ley del coseno:</p>

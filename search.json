@@ -4,7 +4,7 @@
     "href": "trayecto.html",
     "title": "Recorrido",
     "section": "",
-    "text": "La primer etapa es de estudio y preparación, y la organicé en cuatro ejes: medida, probabilidad, geometría métrica y lectura de papers. Cada eje avanza por unidades, y cada unidad tiene un libro o un paper de base y ejercicios.\nPor ahora, planificamos en detalle la preparación a lo largo del verano, con el foco en la geometría métrica. A partir de marzo comienzo a cursar Análisis Real, quizá junto con la optativa de Teoría Geométrica de la Medida. El resto queda como horizonte, y se organiza una vez cubierta la primer etapa.\nLas fechas son aproximadas.\nterminadaen cursopor empezar"
+    "text": "La primer etapa es de estudio y preparación, y la organicé en cuatro ejes: medida, probabilidad, geometría métrica y lectura de papers. Cada eje avanza por unidades, y cada unidad tiene un libro o un paper de base y ejercicios.\nUna probabilidad es una medida de masa total uno, y la esperanza es su integral. Por eso la probabilidad que necesito es la de teoría de la medida: las leyes de grandes números se prueban con los teoremas de convergencia de la integral de Lebesgue.\nMedida y geometría se cruzan porque P vive en un espacio métrico (X,d). Es una medida sobre los borelianos de X, y la distancia entra en las integrales contra P. Un baricentro es un punto que minimiza una de ellas:\nF(x)=\\int_X d(x,y)^2\\,dP(y).\nProbabilidad y geometría se cruzan en la muestra. Los datos Y_1,\\dots,Y_n toman valores en X, y en X no se pueden sumar puntos ni dividir por n, así que el promedio hay que definirlo de otra forma. En \\mathbb R^n, el promedio es el punto que minimiza la suma de las distancias al cuadrado a los datos. Esa caracterización sí tiene sentido en cualquier espacio métrico, y es la que define la media de Fréchet de la muestra.\nLa pregunta del doctorado está en el medio de las tres. El baricentro se define con una integral, que sea único o no depende de la geometría del espacio, y saber a dónde va la media de la muestra es un problema de probabilidad.\nPor ahora, planificamos en detalle la preparación a lo largo del verano, con el foco en la geometría métrica. A partir de marzo comienzo a cursar Análisis Real, quizá junto con la optativa de Teoría Geométrica de la Medida. El resto queda como horizonte, y se organiza una vez cubierta la primer etapa.\nLas fechas son aproximadas."
   },
   {
     "objectID": "trayecto.html#contenidos",
@@ -25,7 +25,7 @@
     "href": "p/index.html#preparación-diciembre-enero-y-febrero",
     "title": "Probabilidad",
     "section": "Preparación · diciembre, enero y febrero",
-    "text": "Preparación · diciembre, enero y febrero\n\nP-01Eventos, probabilidad condicional, independencia y variables aleatoriasGrimmett–Stirzaker, caps. 1 y 2por empezar\nP-02Variables aleatorias discretasGrimmett–Stirzaker, cap. 3por empezar"
+    "text": "Preparación · diciembre, enero y febrero\n\nP-01Eventos, probabilidad condicional, independencia y variables aleatoriasGrimmett–Stirzaker, caps. 1 y 2\nP-02Variables aleatorias discretasGrimmett–Stirzaker, cap. 3"
   },
   {
     "objectID": "p/index.html#horizonte-a-partir-de-marzo-de-2027",
@@ -53,7 +53,7 @@
     "href": "l/index.html#preparación-diciembre-enero-y-febrero",
     "title": "Lecturas",
     "section": "Preparación · diciembre, enero y febrero",
-    "text": "Preparación · diciembre, enero y febrero\n\nL-01Espacios geodésicos y funciones convexasSturm (2003), §1por empezar\nL-02Espacios NPC globalesSturm (2003), §2por empezar"
+    "text": "Preparación · diciembre, enero y febrero\n\nL-01Espacios geodésicos y funciones convexasSturm (2003), §1\nL-02Espacios NPC globalesSturm (2003), §2"
   },
   {
     "objectID": "l/index.html#horizonte-a-partir-de-marzo-de-2027",
@@ -81,7 +81,7 @@
     "href": "g/index.html#preparación-diciembre-enero-y-febrero",
     "title": "Geometría métrica",
     "section": "Preparación · diciembre, enero y febrero",
-    "text": "Preparación · diciembre, enero y febrero\n\nG-01Espacios métricos, a la manera de la geometría métricaBurago–Burago–Ivanov, cap. 1por empezar\nG-02Espacios de longitudBurago–Burago–Ivanov, cap. 2por empezar"
+    "text": "Preparación · diciembre, enero y febrero\n\nG-01Espacios métricos, a la manera de la geometría métricaBurago–Burago–Ivanov, cap. 1\nG-02Espacios de longitudBurago–Burago–Ivanov, cap. 2"
   },
   {
     "objectID": "g/index.html#horizonte-a-partir-de-marzo-de-2027",
@@ -151,14 +151,21 @@
     "href": "index.html#organización-de-la-página",
     "title": "Medias de Fréchet en espacios métricos",
     "section": "Organización de la página",
-    "text": "Organización de la página\nLas cuatro tarjetas de arriba son los ejes de estudio: medida, probabilidad, geometría métrica y lecturas. En la página de cada eje está qué cubre, con qué libro lo estudio y sus unidades, con el avance de cada una.\nEl recorrido ordena todo en el tiempo: qué veo en la preparación del verano y qué queda para después de marzo.\nEn Simulaciones hay ejemplos para mover a mano: el círculo y la esfera, donde el baricentro no es único, la media inductiva, un árbol y triángulos de comparación.\nLa Biblioteca junta los libros y papers de cada eje."
+    "text": "Organización de la página\nLas cuatro tarjetas de arriba son los ejes de estudio: medida, probabilidad, geometría métrica y lecturas. En la página de cada eje está qué cubre, con qué libro lo estudio y sus unidades.\nEl recorrido ordena todo en el tiempo: qué veo en la preparación del verano y qué queda para después de marzo.\nLa Biblioteca junta los libros y papers de cada eje."
   },
   {
-    "objectID": "index.html#datos",
-    "href": "index.html#datos",
+    "objectID": "index.html#simulaciones",
+    "href": "index.html#simulaciones",
     "title": "Medias de Fréchet en espacios métricos",
-    "section": "Datos",
-    "text": "Datos\n\n\n\n\n\n\n\nDirector\nPablo Groisman (UBA)\n\n\nCodirector\nSergio I. López (UNAM)\n\n\nLugar\nIMAS (UBA–CONICET)\n\n\nInicio\nabril de 2027\n\n\nPlan de beca\nBaricentros empíricos y medias inductivas en espacios métricos medidos en ausencia de unicidad (CONICET)"
+    "section": "Simulaciones",
+    "text": "Simulaciones\nEjemplos para mover a mano. Cada uno abre su sección en Simulaciones."
+  },
+  {
+    "objectID": "index.html#sobre-mí",
+    "href": "index.html#sobre-mí",
+    "title": "Medias de Fréchet en espacios métricos",
+    "section": "Sobre mí",
+    "text": "Sobre mí\nSoy licenciado en Ciencias Físicas por la UBA. Mi tesis de licenciatura, con David Blanco, fue sobre entrelazamiento y la teoría modular de Tomita–Takesaki [link].\nEn 2027 empiezo el doctorado en matemática, con Pablo Groisman y Sergio I. López. Esta página es donde dejo el proyecto a la vista.\nContacto: agustin.patxot@dm.uba.ar · aepatxot@gmail.com."
   },
   {
     "objectID": "index.html#referencias",
@@ -179,7 +186,7 @@
     "href": "m/index.html#preparación-diciembre-enero-y-febrero",
     "title": "Medida",
     "section": "Preparación · diciembre, enero y febrero",
-    "text": "Preparación · diciembre, enero y febrero\n\nM-01Espacios medibles, medidas y funciones mediblesLe Gall, cap. 1por empezar\nM-02La integral y los teoremas de convergenciaLe Gall, cap. 2por empezar\nM-03Construcción de medidas; la medida de LebesgueLe Gall, cap. 3por empezar"
+    "text": "Preparación · diciembre, enero y febrero\n\nM-01Espacios medibles, medidas y funciones mediblesLe Gall, cap. 1\nM-02La integral y los teoremas de convergenciaLe Gall, cap. 2\nM-03Construcción de medidas; la medida de LebesgueLe Gall, cap. 3"
   },
   {
     "objectID": "m/index.html#horizonte-a-partir-de-marzo-de-2027",
@@ -203,36 +210,36 @@
     "text": "Sobre el círculo, con la distancia medida por el arco, tomo una distribución P que pone la mitad de la masa en un arco alrededor del ángulo 0 y la otra mitad en un arco alrededor de \\pi-\\delta. Con \\delta=0, P es simétrica respecto de los dos ejes y la función F(x)=\\int d(x,y)^2\\,dP(y) tiene dos mínimos, cerca de \\pm\\pi/2.\nLa media de una muestra Y_1,\\dots,Y_n minimiza F_n(x)=\\frac1n\\sum_{i=1}^n d(x,Y_i)^2. Con \\delta=0 salta entre los dos baricentros y no se queda en ninguno: termina cerca del conjunto de baricentros, pero como punto no converge. Repetir 400 veces sortea muchas muestras del mismo tamaño y cuenta de qué lado cae la media; por la simetría, tiene que salir mitad y mitad. Con \\delta&gt;0 el baricentro es uno solo y la media se queda cerca de él."
   },
   {
-    "objectID": "simulaciones.html#la-media-de-fréchet-en-el-círculo",
-    "href": "simulaciones.html#la-media-de-fréchet-en-el-círculo",
+    "objectID": "simulaciones.html#circulo",
+    "href": "simulaciones.html#circulo",
     "title": "Simulaciones",
     "section": "",
     "text": "Sobre el círculo, con la distancia medida por el arco, tomo una distribución P que pone la mitad de la masa en un arco alrededor del ángulo 0 y la otra mitad en un arco alrededor de \\pi-\\delta. Con \\delta=0, P es simétrica respecto de los dos ejes y la función F(x)=\\int d(x,y)^2\\,dP(y) tiene dos mínimos, cerca de \\pm\\pi/2.\nLa media de una muestra Y_1,\\dots,Y_n minimiza F_n(x)=\\frac1n\\sum_{i=1}^n d(x,Y_i)^2. Con \\delta=0 salta entre los dos baricentros y no se queda en ninguno: termina cerca del conjunto de baricentros, pero como punto no converge. Repetir 400 veces sortea muchas muestras del mismo tamaño y cuenta de qué lado cae la media; por la simetría, tiene que salir mitad y mitad. Con \\delta&gt;0 el baricentro es uno solo y la media se queda cerca de él."
   },
   {
-    "objectID": "simulaciones.html#la-esfera-un-círculo-entero-de-baricentros",
-    "href": "simulaciones.html#la-esfera-un-círculo-entero-de-baricentros",
+    "objectID": "simulaciones.html#esfera",
+    "href": "simulaciones.html#esfera",
     "title": "Simulaciones",
     "section": "La esfera: un círculo entero de baricentros",
     "text": "La esfera: un círculo entero de baricentros\nEn la esfera unitaria S^2, la distancia entre dos puntos es el ángulo entre ellos, d(x,y)=\\arccos\\langle x,y\\rangle, el largo del arco de círculo máximo más corto que los une (Burago–Burago–Ivanov, Ej. 1.2.25, p. 7). La colatitud de un punto es su distancia al polo norte.\nTomo una P que no cambia al girar la esfera alrededor del eje de los polos. Pongo una fracción p de la masa en una franja alrededor del paralelo de colatitud \\alpha, y el resto en la franja simétrica, alrededor de \\pi-\\alpha. Si una isometría deja quieta a P, deja quieta a F, y entonces manda baricentros en baricentros. Acá eso vale para todas las rotaciones alrededor del eje, así que el conjunto de baricentros es una unión de paralelos y de polos (Bhattacharya–Patrangenaru 2003, Prop. 2.2 y Ej. 2.2, pp. 7–8). Un baricentro fuera del eje arrastra a todo su paralelo.\nCon p=\\tfrac12 y las franjas cerca de los polos, cada meridiano repite el ejemplo del círculo: la masa arriba y abajo, y F mínima en el medio. Los baricentros son todo el ecuador. Si las franjas bajan hacia el ecuador, pasado \\alpha\\approx0.94 los baricentros pasan a ser los dos polos. Con p&gt;\\tfrac12 se rompe la simetría entre norte y sur, y no alcanza: mientras el mínimo de F caiga fuera del eje, hay un paralelo entero de baricentros. El baricentro es único recién cuando cae en el polo norte, con \\alpha grande.\nLa media de la muestra minimiza F_n. La busco en una grilla sobre la esfera y la ajusto con unos pasos de descenso. Su colatitud va hacia la de los baricentros: con probabilidad uno, el conjunto de medias de la muestra termina dentro de cualquier entorno del conjunto de baricentros (Bhattacharya–Patrangenaru 2003, Teo. 2.3 (a), p. 8). Su longitud, en cambio, no tiene adónde ir. Girar la muestra gira su media, y girar la muestra no cambia su ley, porque P no cambia al girarla. Entonces, para cada n, la longitud de la media es uniforme: no se acerca a ningún punto fijo del ecuador. Repetir 400 veces sortea muestras del mismo tamaño y marca la media de cada una.\nLa esfera se gira arrastrándola. El gráfico de arriba es F sobre un meridiano, que por la simetría es el mismo en todos, y F_n sobre el meridiano de la media."
   },
   {
-    "objectID": "simulaciones.html#la-media-inductiva",
-    "href": "simulaciones.html#la-media-inductiva",
+    "objectID": "simulaciones.html#inductiva",
+    "href": "simulaciones.html#inductiva",
     "title": "Simulaciones",
     "section": "La media inductiva",
     "text": "La media inductiva\nHay otra forma de promediar, que no pide minimizar nada. Se arranca en S_1=Y_1, y S_n es el punto del segmento geodésico de S_{n-1} a Y_n que está a fracción 1/n del camino (Sturm 2003, Def. 4.6, p. 16). En \\mathbb R^d da el promedio de siempre:\n\nS_n=S_{n-1}+\\frac{1}{n}\\,(Y_n-S_{n-1})=\\frac{1}{n}\\sum_{i=1}^n Y_i .\n\nEn un espacio de curvatura no positiva (NPC), donde entre dos puntos hay una sola geodésica, Sturm prueba que S_n converge al baricentro: en probabilidad, y casi seguramente si las Y_i están acotadas. Es su ley de grandes números (Teo. 4.7, p. 16). El círculo no es NPC, porque dos puntos opuestos se unen por dos arcos, así que ese teorema no dice nada acá. Si Y_n cae justo en el punto opuesto a S_{n-1}, elijo uno de los dos arcos al azar.\nAbajo corren las dos medias sobre la misma muestra, con la misma P del círculo. Con \\delta=0, la de Fréchet salta de un baricentro al otro. La inductiva elige uno en los primeros puntos y no cambia más de lado: cada paso la corre a lo sumo \\pi/n. Cuál elige es al azar, mitad y mitad.\nCon \\delta&gt;0 el baricentro es uno solo, cerca de (\\pi-\\delta)/2, pero F sigue teniendo un mínimo local del otro lado, cerca de -(\\pi+\\delta)/2. En el círculo, la inductiva avanza por descenso de gradiente: cada movimiento baja por \\tfrac12\\,d(\\cdot,Y_n)^2, con tamaño de paso 1/n. En promedio baja por F, pero no sabe cuál de los dos pozos es el más hondo. Con \\delta=0.2 se queda en el equivocado en una de cada cuatro muestras, más o menos. La de Fréchet, con n grande, va al baricentro.\nAdemás, S_n depende del orden de la muestra (Sturm 2003, Obs. 4.8 (i), p. 16); la media de Fréchet, no. Reordenar vuelve a correr las dos sobre la misma muestra en otro orden. Con \\delta=0 la inductiva termina del otro lado la mitad de las veces. Repetir 400 veces sortea muestras del mismo tamaño y cuenta de qué lado termina cada una. El eje de n va en escala logarítmica, para que se vean los primeros pasos."
   },
   {
-    "objectID": "simulaciones.html#un-árbol-donde-el-baricentro-es-único",
-    "href": "simulaciones.html#un-árbol-donde-el-baricentro-es-único",
+    "objectID": "simulaciones.html#arbol",
+    "href": "simulaciones.html#arbol",
     "title": "Simulaciones",
     "section": "Un árbol, donde el baricentro es único",
     "text": "Un árbol, donde el baricentro es único\nTomo tres segmentos de largo 1 pegados por un extremo, como una Y. Es el trípode T: llamo o al centro y A, B, C a las ramas. La distancia se mide caminando por el árbol. Si s y t son las distancias a o, dos puntos de la misma rama están a |s-t|, y dos de ramas distintas, a s+t (Sturm 2003, Ej. 3.2, p. 9).\nT no es euclídeo, pero entre dos puntos hay un solo camino más corto, y con eso alcanza. Los árboles son NPC (Sturm 2003, Prop. 3.4, p. 10). Más todavía: los \\mathbb R-árboles son CAT(\\kappa) para todo \\kappa, porque sus triángulos geodésicos son degenerados (Bridson–Haefliger, Ej. II.1.15 (5), p. 167). En un espacio NPC, F(x)=\\int d(x,y)^2\\,dP(y) es uniformemente convexa a lo largo de cada geodésica z_t:\n\nF(z_t)\\le(1-t)\\,F(z_0)+t\\,F(z_1)-t(1-t)\\,d(z_0,z_1)^2 .\n\nEntonces tiene un solo mínimo, y el baricentro es único para cualquier P (Sturm 2003, Prop. 4.3, p. 14). En el círculo esto falla por el lazo: dos puntos opuestos se unen por dos arcos.\nEn el trípode el baricentro se calcula. Sobre la rama i, a distancia t de o, y con |y|=d(o,y),\n\n\\begin{aligned}\nF(t)&=\\int_{\\text{rama } i}(t-|y|)^2\\,dP(y)+\\int_{\\text{fuera de } i}(t+|y|)^2\\,dP(y)\\\\\n&=t^2-2t\\,b_i+\\int |y|^2\\,dP(y),\n\\end{aligned}\n\ndonde r_i es el primer momento de la rama i y b_i compara el de i con el de las otras dos:\n\nr_i=\\int_{\\text{rama } i}|y|\\,dP(y),\\qquad b_i=r_i-\\sum_{j\\ne i}r_j .\n\nSobre cada rama, F es una parábola, con pendiente -2b_i en o y mínimo en t=b_i. A lo sumo un b_i es positivo. Si b_i&gt;0, el baricentro está sobre la rama i, a distancia b_i de o; si no, es o (Sturm 2003, Prop. 5.7, p. 22).\nLa regla, entonces, no es sobre la masa: el baricentro sale por la rama que tiene más de la mitad del primer momento \\int|y|\\,dP. Si dentro de cada rama la masa se reparte de la misma forma, el momento de cada una es proporcional a su masa y las dos reglas coinciden. Si no, una rama puede tener casi toda la masa, pegada al centro, y no mover el baricentro. Sturm da un ejemplo que cae justo en el borde:\n\nP=\\tfrac12\\,\\delta_{(1,1)}+\\tfrac14\\,\\delta_{(2,1)}+\\tfrac14\\,\\delta_{(3,1)},\n\ncon (i,1) la punta de la rama i: la mitad de la masa en una punta y un cuarto en cada una de las otras dos. La primera rama tiene exactamente la mitad del momento, y el baricentro es o (Sturm 2003, p. 27).\nAbajo, la masa de cada rama se elige con los deslizadores, y se normaliza para que sume 1. Dentro de B y de C la masa es uniforme hasta la punta. Dentro de A es uniforme entre o y el alcance de A. Con alcance 1, la regla es la de la masa. Achicándolo, A puede tener más de la mitad de la masa y el baricentro igual quedarse en o. Arranca en \\tfrac12, \\tfrac14, \\tfrac14, en el borde, como en el ejemplo de Sturm.\nLas tres curvas son F sobre cada rama, de o a la punta. Las dos barras comparan la masa y el momento de cada rama con la mitad. La media de la muestra se calcula con la misma fórmula, con los momentos de la muestra en lugar de los de P. Esos momentos convergen por la ley de grandes números de siempre, así que la media de la muestra va al baricentro."
   },
   {
-    "objectID": "simulaciones.html#triángulos-de-comparación",
-    "href": "simulaciones.html#triángulos-de-comparación",
+    "objectID": "simulaciones.html#triangulos",
+    "href": "simulaciones.html#triangulos",
     "title": "Simulaciones",
     "section": "Triángulos de comparación",
     "text": "Triángulos de comparación\nUn triángulo geodésico son tres puntos z, x_0, x_1 de un espacio métrico y tres geodésicas que los unen, los lados. Su triángulo de comparación es un triángulo del plano con los mismos tres largos. Existe siempre, porque las tres distancias cumplen la desigualdad triangular. Cada punto de un lado tiene su punto de comparación, a las mismas distancias de los extremos (Bridson–Haefliger, II.1, p. 158).\nEl espacio es CAT(0) si ningún triángulo es más gordo que su comparación: dos puntos del triángulo nunca están más lejos que sus puntos de comparación (Bridson–Haefliger, Def. II.1.1, p. 158). Alcanza con medir desde un vértice. Si x_t es el punto del lado de x_0 a x_1 que está a fracción t de x_0, la condición es d(z,x_t)\\le d(\\bar z,\\bar x_t) en todos los triángulos (Bridson–Haefliger, Prop. II.1.7 (2), p. 161).\nDel lado del plano, la distancia sale de la ley del coseno:\n\nd(\\bar z,\\bar x_t)^2=(1-t)\\,d(z,x_0)^2+t\\,d(z,x_1)^2-t(1-t)\\,d(x_0,x_1)^2 .\n\nEntonces la condición CAT(0) desde z dice\n\nd(z,x_t)^2\\le(1-t)\\,d(z,x_0)^2+t\\,d(z,x_1)^2-t(1-t)\\,d(x_0,x_1)^2 ,\n\nque es la desigualdad (2.3) de Sturm (Sturm 2003, Prop. 2.3, p. 5). Con t=\\tfrac12 es la (2.1), con la que Sturm define los espacios NPC (Def. 2.1, p. 4). Los dos libros hablan de lo mismo: un espacio NPC es un CAT(0) completo, lo que los dos llaman espacio de Hadamard (Sturm 2003, p. 4; Bridson–Haefliger, p. 159).\nDe acá sale la convexidad de la sección anterior. Si en la (2.3) cambio z por un punto y sorteado con P y promedio, a la izquierda queda F(x_t), y a la derecha,\n\n(1-t)\\,F(x_0)+t\\,F(x_1)-t(1-t)\\,d(x_0,x_1)^2 .\n\nLa desigualdad de cada triángulo, promediada, es la que deja un solo baricentro.\nAbajo hay un triángulo en tres espacios: la esfera unitaria, vista desde el polo, con curvatura 1; el plano, con 0; y el plano hiperbólico, en el disco de Poincaré, con -1. Los vértices se arrastran, y t corre x_t por el lado opuesto a z. Debajo, a la izquierda, está el triángulo de comparación. A la derecha, d(z,x_t)^2 para cada t, la curva llena, contra el lado derecho de la (2.3), la punteada.\nEn el hiperbólico la curva queda por debajo. El plano hiperbólico es \\mathrm{CAT}(-1), y por eso también CAT(0) (Bridson–Haefliger, Teo. II.1.12, p. 165). En el plano las dos coinciden. En la esfera queda por arriba, en todos los triángulos que no son degenerados: la desigualdad falla. Que la esfera no es CAT(0) se ve también de lejos. Dos puntos opuestos se unen por infinitas geodésicas, y en un espacio CAT(0) la geodésica es única (Bridson–Haefliger, Prop. II.1.4 (1), p. 160). Es lo mismo que pasaba en el círculo de la primera simulación. Con triángulos chicos la diferencia se achica: de cerca, los tres espacios se parecen al plano."
