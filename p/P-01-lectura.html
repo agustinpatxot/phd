@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.19">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>P-01 · Eventos, probabilidad condicional, independencia y variables aleatorias – Medias de Fréchet</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-f78e77189fd14508039200815f341496.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-d998d25e5a03bea54fd11244c8a7b592.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "language": {
+    "search-no-results-text": "No se han encontrado resultados",
+    "search-matching-documents-text": "documentos encontrados",
+    "search-copy-link-title": "Copiar el enlace en la búsqueda",
+    "search-hide-matches-text": "Ocultar resultados adicionales",
+    "search-more-match-text": "resultado adicional en este documento",
+    "search-more-matches-text": "resultados adicionales en este documento",
+    "search-clear-button-title": "Borrar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Buscar"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Instrument+Serif:ital@0;1&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;display=swap" rel="stylesheet">
+<meta name="robots" content="noindex, nofollow">
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script><script src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
+  <script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+  </script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.css">
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="floating nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">Medias de Fréchet</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Buscar"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Navegación de palanca" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../trayecto.html"> 
+<span class="menu-text">Trayecto</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../m/index.html"> 
+<span class="menu-text">Medida</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../p/index.html"> 
+<span class="menu-text">Probabilidad</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../g/index.html"> 
+<span class="menu-text">Geometría</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../l/index.html"> 
+<span class="menu-text">Lecturas</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../encuentros/index.html"> 
+<span class="menu-text">Encuentros</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../simulaciones.html"> 
+<span class="menu-text">Simulaciones</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../biblioteca/index.html"> 
+<span class="menu-text">Biblioteca</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">En esta página</h2>
+   
+  <ul>
+  <li><a href="#qué-leer-en-orden" id="toc-qué-leer-en-orden" class="nav-link active" data-scroll-target="#qué-leer-en-orden">Qué leer, en orden</a></li>
+  <li><a href="#qué-mirar-en-cada-sección" id="toc-qué-mirar-en-cada-sección" class="nav-link" data-scroll-target="#qué-mirar-en-cada-sección">Qué mirar en cada sección</a></li>
+  <li><a href="#puente-a-cálculo-avanzado" id="toc-puente-a-cálculo-avanzado" class="nav-link" data-scroll-target="#puente-a-cálculo-avanzado">Puente a Cálculo Avanzado</a></li>
+  </ul>
+</nav>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<p class="eyebrow">Eje P · Probabilidad</p>
+<h1 class="title">P-01 · Eventos, probabilidad condicional, independencia y variables aleatorias</h1>
+</div>
+</header>
+
+
+
+<p>Ejercicios: <a href="../p/P-01-ejercicios.html">tablero de P-01</a></p>
+<p><strong>Texto base:</strong> Grimmett &amp; Stirzaker, <em>Probability and Random Processes</em> (4.ª ed., 2020), caps. 1–2, pp.&nbsp;1–48 (PDF 14–61; offset +13). <strong>Cotejo puntual:</strong> Durrett, <em>Probability: Theory and Examples</em>, §1.1–1.3 (pp.&nbsp;1–15, PDF 14–28), cuando M-01 esté hecha. Las rutas y los offsets están en el mapa.</p>
+<p><strong>Tiempo estimado:</strong> tres semanas a ~3 h por semana, con los ejercicios.</p>
+<p><strong>Qué es esta unidad:</strong> el primer curso repasado como probabilista. Casi todo el contenido ya lo viste; lo nuevo es el estándar. Cada enunciado vive en un espacio de probabilidad <span class="math inline">(\Omega,\mathcal F,\mathbb P)</span> que hay que poder escribir, y cada «independiente» es una igualdad que hay que poder verificar.</p>
+<p><strong>Vocabulario:</strong> Grimmett y Stirzaker dicen <em>σ-field</em> (como Le Gall) donde la cursada dice <em>σ-álgebra</em>, y <em>null event</em> para un evento de probabilidad cero. Escriben <span class="math inline">\mathbb P</span> y <span class="math inline">\Omega</span> como todos.</p>
+<p><strong>Relación con M-01:</strong> el libro limita la teoría de la medida a propósito (prefacio, p.&nbsp;vii). Lo que en Grimmett y Stirzaker se enuncia sin prueba o se menciona de pasada (σ-álgebra generada, completación, espacio producto, que la función de distribución determina la ley) está probado en Le Gall cap. 1. Acá se enlaza con <a href="../m/M-01-lectura.html">M-01</a> en lugar de repetirlo.</p>
+<hr>
+<section id="qué-leer-en-orden" class="level2">
+<h2 data-anchor-id="qué-leer-en-orden">Qué leer, en orden</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>§ G&amp;S</th>
+<th>Págs. (PDF)</th>
+<th>Qué es</th>
+<th>En M-01 / Le Gall</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1.1–1.2 Events as sets</td>
+<td>1–4 (14–17)</td>
+<td>espacio muestral, eventos, σ-álgebra (Def. 1.2.5)</td>
+<td>Le Gall 1.1</td>
+</tr>
+<tr class="even">
+<td>1.3 Probability</td>
+<td>4–8 (17–21)</td>
+<td>medida de probabilidad (Def. 1.3.1), propiedades (Lema 1.3.4), continuidad (Teo. 1.3.5)</td>
+<td>Le Gall 1.2, Lema 1.7</td>
+</tr>
+<tr class="odd">
+<td>1.4 Conditional probability</td>
+<td>8–12 (21–25)</td>
+<td>probabilidad condicional (Def. 1.4.1), probabilidad total (Lema 1.4.4)</td>
+<td>—</td>
+</tr>
+<tr class="even">
+<td>1.5 Independence</td>
+<td>13–14 (26–27)</td>
+<td>independencia de dos eventos y de familias (Def. 1.5.1), independencia de a pares, independencia condicional</td>
+<td>—</td>
+</tr>
+<tr class="odd">
+<td>1.6 Completeness and product spaces</td>
+<td>15–16 (28–29)</td>
+<td>intersección de σ-álgebras (Lema 1.6.1), espacios completos (Def. 1.6.2), espacio producto</td>
+<td>Le Gall 1.1 (σ-álgebra generada y producto)</td>
+</tr>
+<tr class="even">
+<td>1.7 Worked examples</td>
+<td>16–21 (29–34)</td>
+<td>ejemplos: paseo al azar con absorción, Simpson, falsos positivos</td>
+<td>—</td>
+</tr>
+<tr class="odd">
+<td>2.1 Random variables</td>
+<td>28–32 (41–45)</td>
+<td>variable aleatoria (Def. 2.1.3), función de distribución (Def. 2.1.4, Lemas 2.1.6 y 2.1.11)</td>
+<td>Le Gall 1.3</td>
+</tr>
+<tr class="even">
+<td>2.2 The law of averages</td>
+<td>32–34 (45–47)</td>
+<td>la ley débil para eventos independientes (Teo. 2.2.1)</td>
+<td>— (vuelve con las leyes de grandes números)</td>
+</tr>
+<tr class="odd">
+<td>2.3 Discrete and continuous variables</td>
+<td>35–37 (48–50)</td>
+<td>discretas y continuas (Defs. 2.3.1 y 2.3.2), una variable que no es ninguna de las dos (Ej. 2.3.5)</td>
+<td>—</td>
+</tr>
+<tr class="even">
+<td>2.4 Worked examples</td>
+<td>37–40 (50–53)</td>
+<td>dardos: cuentas con funciones de distribución</td>
+<td>—</td>
+</tr>
+<tr class="odd">
+<td>2.5 Random vectors</td>
+<td>40–43 (53–56)</td>
+<td>función de distribución conjunta (Def. 2.5.4, Lema 2.5.5), conjuntamente discretas y continuas (Defs. 2.5.9 y 2.5.10)</td>
+<td>Le Gall 1.1, σ-álgebra producto</td>
+</tr>
+<tr class="even">
+<td>2.6 Monte Carlo simulation</td>
+<td>43–45 (56–58)</td>
+<td>se hojea; sin ejercicios en esta unidad</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="qué-mirar-en-cada-sección" class="level2">
+<h2 data-anchor-id="qué-mirar-en-cada-sección">Qué mirar en cada sección</h2>
+<p><strong>1.2.</strong> El libro empieza con el álgebra de conjuntos (cerrada por uniones finitas) y explica con el Ejemplo 1.2.4 por qué hace falta cerrar por uniones <strong>numerables</strong>: «la primera cara sale en una tirada par» es una unión infinita de eventos. El Ejemplo 1.2.8 dice que, si <span class="math inline">\Omega</span> es infinito, el conjunto de partes puede ser «demasiado grande» para asignarle probabilidades razonables, y no lo justifica («for reasons beyond the scope of this book»). El ejemplo que lo justifica es Le Gall 3.4 (un subconjunto no medible de <span class="math inline">\mathbb R</span>), que llega en M-03.</p>
+<p><strong>1.3.</strong> La Def. 1.3.1 es la de medida de Le Gall con <span class="math inline">\mathbb P(\Omega)=1</span>. Mirá la prueba del Teorema 1.3.5 (continuidad), parte creciente: escribe la unión creciente como unión <strong>disjunta</strong> de las diferencias <span class="math inline">A_{i+1}\setminus A_i</span> y aplica σ-aditividad. Es la misma maniobra del Lema 1.7 de Le Gall. La parte decreciente queda como ejercicio del texto, y va por la escalera como cualquier ejercicio. Le Gall pide medida finita en algún término de la sucesión decreciente; acá la medida total es 1.</p>
+<p><strong>1.4.</strong> La Def. 1.4.1 pide <span class="math inline">\mathbb P(B)&gt;0</span>. El Lema 1.4.4 (probabilidad total, o «partition theorem») es la herramienta de toda la sección. El Ejemplo 1.4.3 (dos hijos: «al menos uno es varón» contra «el mayor es varón») es el primer lugar donde importa <strong>qué evento exactamente</strong> se condiciona; los ejercicios de la tanda 2 vuelven sobre eso.</p>
+<p><strong>1.5.</strong> La Def. 1.5.1 de independencia de una familia pide la factorización para <strong>todo subconjunto finito</strong> <span class="math inline">J\subseteq I</span>, no solo para el total ni solo para los pares. El Ejemplo 1.5.2 muestra una familia independiente de a pares que no es independiente. La independencia condicional (fórmula 1.5.5, p.&nbsp;14) es independencia respecto de la medida <span class="math inline">\mathbb P(\,\cdot\mid C)</span>. El Remark de p.&nbsp;13 vale anotarlo: disjuntos no es independientes.</p>
+<p><strong>1.6.</strong> El libro pide omitirla en una primera lectura; acá se lee porque M-01 ya da la base. - El Lema 1.6.1 (intersección de σ-álgebras) y la construcción de <span class="math inline">\sigma(\mathcal F\cup\mathcal G)</span> que sigue son la σ-álgebra generada de Le Gall 1.1. - La completación se enuncia sin prueba («It can be shown», p.&nbsp;16). - El espacio producto también: que <span class="math inline">\mathbb P_{12}</span> se extienda de los rectángulos a <span class="math inline">\sigma(\mathcal F_1\times\mathcal F_2)</span> es un teorema de extensión que Le Gall prueba en los caps. 3 y 5. La <strong>unicidad</strong> de esa extensión es el Corolario 1.19 de Le Gall (M-01, §1.4), porque los rectángulos forman una clase cerrada por intersecciones finitas.</p>
+<p><strong>1.7.</strong> Ejemplos resueltos, para leer con lápiz. El Ejemplo 1.7.4 (paseo al azar con barreras absorbentes) arma una ecuación en diferencias condicionando en el primer paso; la idea vuelve en el cap. 3 y en martingalas.</p>
+<p><strong>2.1.</strong> La Def. 2.1.3 pide <span class="math inline">\{\omega:X(\omega)\le x\}\in\mathcal F</span> para todo <span class="math inline">x\in\mathbb R</span>. Es la medibilidad de Le Gall (Def. 1.8) con un detalle: solo se piden las semirrectas <span class="math inline">(-\infty,x]</span>. Que alcance con eso es la Prop. 1.10 de Le Gall, porque las semirrectas generan <span class="math inline">\mathcal B(\mathbb R)</span>. Grimmett y Stirzaker no lo dicen; se ve recién con M-01 hecha. - El Lema 2.1.6 da las tres propiedades de una función de distribución. Las partes (a) y (b) están probadas, y en las dos entra el Teorema 1.3.5 o la Def. 1.3.1. La parte (c), la continuidad a derecha, queda como ejercicio del texto: va por la escalera. - La recíproca (toda <span class="math inline">F</span> con esas tres propiedades es la función de distribución de alguna variable) se afirma en p.&nbsp;31 sin prueba. Es la construcción de medidas de Stieltjes, Le Gall 3.5 (M-03). - Que <span class="math inline">F_X</span> determine la ley <span class="math inline">\mathbb P\circ X^{-1}</span> sobre todo <span class="math inline">\mathcal B(\mathbb R)</span> es otra vez el Corolario 1.19 de Le Gall: dos medidas de probabilidad que coinciden en las semirrectas coinciden en los borelianos. La ley es la medida imagen de Le Gall (Def. 1.16).</p>
+<p><strong>2.2.</strong> El Teorema 2.2.1 es la ley débil para una sucesión de eventos independientes con la misma probabilidad. La prueba (pp.&nbsp;33–34) no usa varianza: acota la cola binomial con una exponencial, <span class="math inline">e^{\lambda k}\ge e^{\lambda n(p+\varepsilon)}</span> para <span class="math inline">k\ge n(p+\varepsilon)</span>, elige <span class="math inline">\lambda</span> y llega a la desigualdad de Bernstein (2.2.4), con decaimiento exponencial en <span class="math inline">n</span>. Después, con Bernstein y la desigualdad de Boole, la fórmula (2.2.6) prueba algo más fuerte que el teorema: la probabilidad de que <span class="math inline">n^{-1}S_n</span> quede cerca de <span class="math inline">p</span> <strong>para todo <span class="math inline">n\ge m</span> a la vez</strong> tiende a 1. Es la primera aparición de la ley fuerte, que vuelve en el cap. 7. Fijate también en la frase de pp.&nbsp;32–33: supone que existe un espacio de probabilidad con infinitos eventos independientes y avisa que no lo construye. La construcción es Le Gall 9.4.</p>
+<p><strong>2.3.</strong> Discretas (Def. 2.3.1) y continuas (Def. 2.3.2), y el Ejemplo 2.3.5 de una variable que no es ninguna de las dos. El texto de p.&nbsp;35 menciona además las variables <strong>singulares</strong> (con un ejemplo armado sobre el conjunto de Cantor) y las mezclas; vuelven con Radon–Nikodym en el eje M. «Continua» en el sentido del libro quiere decir <em>con densidad</em>, y el libro aclara que eso es más que tener <span class="math inline">F</span> continua.</p>
+<p><strong>2.5.</strong> El Ejemplo 2.5.8 (el alumno aplicado y el vago) muestra que las marginales no determinan la conjunta. Lo que sí la determina es la función de distribución conjunta (Def. 2.5.4), por el mismo argumento de clases monótonas, ahora con los «cuadrantes» <span class="math inline">(-\infty,x]\times(-\infty,y]</span>.</p>
+</section>
+<section id="puente-a-cálculo-avanzado" class="level2">
+<h2 data-anchor-id="puente-a-cálculo-avanzado">Puente a Cálculo Avanzado</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Acá</th>
+<th>En CA</th>
+<th>Relación</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>σ-álgebra, σ-álgebra generada, <span class="math inline">\sigma(\mathcal F\cup\mathcal G)</span> (Lema 1.6.1)</td>
+<td>topología generada por una subbase</td>
+<td>ya está en <a href="../m/M-01-lectura.html">M-01</a>: la misma construcción, por intersección</td>
+</tr>
+<tr class="even">
+<td>Teorema 1.3.5 (continuidad de <span class="math inline">\mathbb P</span>)</td>
+<td>sucesiones monótonas acotadas convergen</td>
+<td><span class="math inline">\mathbb P(A_n)</span> es una sucesión monótona en <span class="math inline">[0,1]</span>; el teorema dice que su límite es <span class="math inline">\mathbb P(\lim A_n)</span></td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\limsup A_n</span>, <span class="math inline">\liminf A_n</span> (Problema 1.8.16)</td>
+<td>límites de sucesiones de conjuntos</td>
+<td>ya está en <a href="../biblioteca/puente-calculo.html">el puente</a></td>
+</tr>
+<tr class="even">
+<td>Lema 2.1.6 (función de distribución)</td>
+<td>funciones monótonas: límites laterales, a lo sumo numerables discontinuidades</td>
+<td>una función de distribución es monótona y continua a derecha; sus saltos son los átomos <span class="math inline">\mathbb P(X=x)&gt;0</span></td>
+</tr>
+<tr class="odd">
+<td>Def. 2.1.3 (variable aleatoria)</td>
+<td><span class="math inline">f</span> continua ⇔ preimagen de abierto es abierto</td>
+<td>medibilidad con σ-álgebras, comprobada sobre una familia generadora</td>
+</tr>
+<tr class="even">
+<td>distancia de Lévy, distancia en variación total (Problema 2.7.13)</td>
+<td>espacios métricos, verificar los axiomas de distancia</td>
+<td>primera métrica sobre un espacio de distribuciones</td>
+</tr>
+</tbody>
+</table>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/agustinpatxot\.github\.io\/phd");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Agustín Patxot · doctorado en matemática, FCEN–UBA</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>Generado desde el vault con Quarto</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+<script src="../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

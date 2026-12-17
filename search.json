@@ -1,0 +1,471 @@
+[
+  {
+    "objectID": "trayecto.html",
+    "href": "trayecto.html",
+    "title": "Trayecto, de diciembre de 2026 a abril de 2027",
+    "section": "",
+    "text": "Dónde estamos: las cuatro unidades para empezar están armadas (16/12/2026). Se puede arrancar por cualquiera; cada una tiene su lectura y su tablero. De la bibliografía faltan Ziezold, Billingsley y Schötz, que no frenan nada.\nRitmo: ~10 h/semana hasta rendir Cálculo Avanzado, más después. Un reparto razonable de esas 10 h es 3 h para P, 3 h para M, 2 h para G y 2 h para L. No hay fechas por día: lo que importa es el orden, y los tiempos se ajustan en cada encuentro.\nterminadaen cursoarmada, sin empezarpor armar"
+  },
+  {
+    "objectID": "trayecto.html#etapas",
+    "href": "trayecto.html#etapas",
+    "title": "Trayecto, de diciembre de 2026 a abril de 2027",
+    "section": "Etapas",
+    "text": "Etapas\nLas fechas son aproximadas, a confirmar.\n\n\n\n\n\n\n\n\nEtapa\nCuándo\nCómo\n\n\n\n\n1\n21/12/2026 a 26/2/2027\ncon Cálculo Avanzado en paralelo (se rinde la semana del 22/2), ~10 h por semana\n\n\n2\nmarzo de 2027\nsin CA, más horas (cuántas, a confirmar)\n\n\n3\ndesde abril de 2027\nempieza Análisis Real; M acompaña la cursada"
+  },
+  {
+    "objectID": "trayecto.html#trayecto",
+    "href": "trayecto.html#trayecto",
+    "title": "Trayecto, de diciembre de 2026 a abril de 2027",
+    "section": "Trayecto",
+    "text": "Trayecto\nCada eje en orden. Las unidades que todavía no tienen carpeta en Unidades/ están por armar; el estado de las que sí la tienen sale de su tablero.\n\nM · Medida\nBase: Le Gall, caps. 1 a 6. Ejercicios y segunda lectura: Folland, caps. 1 a 3 y 6.\n\n\n\n\n\n\n\n\n\nUnidad\nQué\nTexto\nEtapa\n\n\n\n\nM-01\nEspacios medibles, medidas y funciones medibles\nLe Gall, cap. 1\n1\n\n\nM-02\nLa integral y los teoremas de convergencia\nLe Gall, cap. 2\n1\n\n\nM-03\nConstrucción de medidas; la medida de Lebesgue\nLe Gall, cap. 3\n1\n\n\nM-04\nEspacios L^p\nLe Gall, cap. 4\n2\n\n\nM-05\nMedidas producto y Fubini\nLe Gall, cap. 5\n2\n\n\nM-06\nMedidas con signo y Radon–Nikodym\nLe Gall, cap. 6\n2\n\n\n\nDesde abril, M sigue la cursada de Análisis Real. Si la cursada va por Folland, se invierten los roles de los dos libros (pregunta abierta para los directores).\n\n\nP · Probabilidad\nPrimero el curso básico como probabilista (Grimmett–Stirzaker); después, la versión con teoría de la medida (Le Gall, parte II), con Durrett caps. 1 a 4 para cotejar.\n\n\n\n\n\n\n\n\n\nUnidad\nQué\nTexto\nEtapa\n\n\n\n\nP-01\nEventos, probabilidad condicional, independencia y variables aleatorias\nGrimmett–Stirzaker, caps. 1 y 2\n1\n\n\nP-02\nVariables aleatorias discretas\nGrimmett–Stirzaker, cap. 3\n1\n\n\nP-03\nVariables aleatorias continuas\nGrimmett–Stirzaker, cap. 4\n1\n\n\nP-04\nFunciones generatrices y características\nGrimmett–Stirzaker, cap. 5\n2\n\n\nP-05\nConvergencia de variables aleatorias\nGrimmett–Stirzaker, cap. 7\n2\n\n\nP-06\nFundamentos de la probabilidad con medida\nLe Gall, cap. 8\n3\n\n\nP-07\nIndependencia\nLe Gall, cap. 9\n3\n\n\nP-08\nConvergencia: leyes de grandes números y TCL\nLe Gall, cap. 10\n3\n\n\nP-09\nEsperanza condicional\nLe Gall, cap. 11\n3\n\n\n\n\n\nG · Geometría métrica\n\n\n\n\n\n\n\n\n\nUnidad\nQué\nTexto\nEtapa\n\n\n\n\nG-01\nEspacios métricos, a la manera de la geometría métrica\nBurago–Burago–Ivanov, cap. 1\n1\n\n\nG-02\nEspacios de longitud\nBurago–Burago–Ivanov, cap. 2\n1\n\n\nG-03\nConstrucciones: pegados, cocientes, productos\nBurago–Burago–Ivanov, cap. 3\n2\n\n\nG-04\nCurvatura no positiva: espacios CAT(0)\nBridson–Haefliger II.1–II.2 o Burago–Burago–Ivanov, cap. 9\n2\n\n\nG-05\nCentros de masa en curvatura no positiva\nJost, §3.2\n3\n\n\n\n\n\nL · Lecturas\n\n\n\n\n\n\n\n\n\nUnidad\nQué\nTexto\nEtapa\n\n\n\n\nL-01\nEspacios geodésicos y funciones convexas\nSturm (2003), §1\n1\n\n\nL-02\nEspacios NPC globales\nSturm (2003), §2\n1\n\n\nL-03\nBaricentros\nSturm (2003), §4\n2\n\n\nL-04\nMedias convexas\nSturm (2003), §7\n2\n\n\nL-05\nMedias intrínsecas y extrínsecas en variedades\nBhattacharya–Patrangenaru I, §1–2\n2\n\n\nL-06\nMartingalas en espacios NPC\nSturm (2002), §1–2\n3\n\n\nL-07\nTeoremas límite para conjuntos de medias de Fréchet\nEvans–Jaffe, intro, §2 y §4\n3\n\n\nL-08\nEl TCL para medias en variedades\nBhattacharya–Patrangenaru II, §2.1\n3\n\n\n\nEl ejemplo de cinco puntos del plan CONICET vuelve con Evans–Jaffe (L-07)."
+  },
+  {
+    "objectID": "trayecto.html#encuentros",
+    "href": "trayecto.html#encuentros",
+    "title": "Trayecto, de diciembre de 2026 a abril de 2027",
+    "section": "Encuentros",
+    "text": "Encuentros\n\n\n\nFecha\nQué\nHoja\n\n\n\n\n16/12/2026\ncómo encarar el proyecto\n2026-12-16\n\n\na definir\nprimer control\n—"
+  },
+  {
+    "objectID": "p/index.html",
+    "href": "p/index.html",
+    "title": "Probabilidad",
+    "section": "",
+    "text": "Mi curso de probabilidad fue para estadística experimental, y la ley de los grandes números, el teorema central del límite y los modos de convergencia me quedaron por encima. Primero repaso el curso básico como lo piensa un probabilista. Después, la versión con teoría de la medida, a medida que avanza el eje M.\nLibro de base: Grimmett y Stirzaker, Probability and Random Processes (4.ª ed.), caps. 1 a 5 y 7. Después: Le Gall, parte II (caps. 8 a 11), con Durrett, Probability: Theory and Examples, caps. 1 a 4, para cotejar."
+  },
+  {
+    "objectID": "p/index.html#unidades",
+    "href": "p/index.html#unidades",
+    "title": "Probabilidad",
+    "section": "Unidades",
+    "text": "Unidades\n\nP-01Eventos, probabilidad condicional, independencia y variables aleatoriasGrimmett–Stirzaker, caps. 1 y 20 de 25 · sin empezar · etapa 1lecturaejercicios\nP-02Variables aleatorias discretasGrimmett–Stirzaker, cap. 3por armar · etapa 1\nP-03Variables aleatorias continuasGrimmett–Stirzaker, cap. 4por armar · etapa 1\nP-04Funciones generatrices y característicasGrimmett–Stirzaker, cap. 5por armar · etapa 2\nP-05Convergencia de variables aleatoriasGrimmett–Stirzaker, cap. 7por armar · etapa 2\nP-06Fundamentos de la probabilidad con medidaLe Gall, cap. 8por armar · etapa 3\nP-07IndependenciaLe Gall, cap. 9por armar · etapa 3\nP-08Convergencia: leyes de grandes números y TCLLe Gall, cap. 10por armar · etapa 3\nP-09Esperanza condicionalLe Gall, cap. 11por armar · etapa 3"
+  },
+  {
+    "objectID": "p/index.html#guía-de-ejercicios",
+    "href": "p/index.html#guía-de-ejercicios",
+    "title": "Probabilidad",
+    "section": "Guía de ejercicios",
+    "text": "Guía de ejercicios\nLos enunciados de todas las unidades de probabilidad, en el orden de los tableros.\nLa guía con los enunciados completos se comparte aparte."
+  },
+  {
+    "objectID": "p/P-01-ejercicios.html",
+    "href": "p/P-01-ejercicios.html",
+    "title": "P-01 · Ejercicios",
+    "section": "",
+    "text": "Lectura: guía de lectura de P-01\nLos enunciados están en los libros, en inglés, con la misma numeración en los dos:\nSe resuelven en ese orden: cada tanda va después de leer su sección.\nSi un libro trae una pista dentro del enunciado, es parte del enunciado: vale leerla.\nLos pasos que el texto deja como ejercicio (Teo. 1.3.5, parte decreciente; Lema 1.6.1; Lema 2.1.6(c); Lema 2.1.11(a) y (b); Lema 2.5.5) no están en el tablero, pero se hacen al leer. Si uno traba, va por la escalera como cualquier otro."
+  },
+  {
+    "objectID": "p/P-01-ejercicios.html#qué-necesitás-saber-por-tanda",
+    "href": "p/P-01-ejercicios.html#qué-necesitás-saber-por-tanda",
+    "title": "P-01 · Ejercicios",
+    "section": "Qué necesitás saber, por tanda",
+    "text": "Qué necesitás saber, por tanda\n\nTanda 1 · el espacio de probabilidad (después de G&S 1.2–1.3): Def. 1.2.5 (σ-álgebra), Def. 1.3.1 (medida de probabilidad), Lema 1.3.4, Teo. 1.3.5. Para GS 1.3.2, la Def. 1.5.1 de independencia (se puede leer antes), y la existencia de un espacio para infinitas tiradas, que se da por sentada como hace el libro en pp. 32–33. Para GS 1.8.16, \\limsup y \\liminf de conjuntos (CA; Le Gall 1.2 en M-01). GS 1.8.18 compara la Def. 1.3.1(b) con el Teo. 1.3.5.\nTanda 2 · probabilidad condicional (después de G&S 1.4): Def. 1.4.1, Lema 1.4.4, Ejemplo 1.4.3.\nTanda 3 · independencia (después de G&S 1.5–1.6): Def. 1.5.1 (familias e independencia de a pares), Ejemplo 1.5.2, independencia condicional (fórmula 1.5.5, p. 14). Para GS 1.5.4, divisibilidad de enteros. GS 1.8.17 usa el Problema 1.8.16, como dice su enunciado.\nTanda 4 · variables aleatorias (después de G&S 2.1–2.5): Defs. 2.1.3 y 2.1.4, Lemas 2.1.6 y 2.1.11, Defs. 2.3.1 y 2.3.2, Def. 2.5.4, Lema 2.5.5, Def. 2.5.10. Para GS 2.3.3, función inversa de una función continua y estrictamente creciente (CA). Para GS 2.7.11, supremo, ínfimo y límites laterales de funciones monótonas (CA). Para GS 2.7.13, los axiomas de distancia (los da el enunciado) y el ínfimo de un conjunto de reales (CA).\n\nAfuera de esta unidad: - Los de σ-álgebras (GS 1.2.2, 1.2.4, 1.8.3) son el terreno de M-01, tanda 1. - Los de la ley de los promedios (GS 2.2.1–2.2.3) vuelven con las leyes de grandes números (G&S cap. 7). - Los problemas de conteo de 1.7 y 1.8 (cartas, póker, cumpleaños, urnas) entrenan combinatoria y no el estándar; quedan como banco si hace falta práctica. - 2.6 (Monte Carlo) no tiene ejercicios en esta unidad."
+  },
+  {
+    "objectID": "p/P-01-ejercicios.html#tandas",
+    "href": "p/P-01-ejercicios.html#tandas",
+    "title": "P-01 · Ejercicios",
+    "section": "Tandas",
+    "text": "Tandas\n\n GS 1.8.4 · GS 1.3.5 · GS 1.8.9 · GS 1.8.10 · GS 1.5.4 · GS 1.5.10 · GS 2.1.1 · GS 2.1.4 · GS 2.7.10\n GS 1.3.2 · GS 1.8.16 · GS 1.8.18 · GS 1.4.4 · GS 1.4.5 · GS 1.4.8 · GS 1.5.2 · GS 1.5.3 · GS 1.5.5 · GS 1.8.35 · GS 2.3.3 · GS 2.7.2 · GS 2.7.11 · GS 2.7.20\n GS 1.8.17 · GS 2.7.13\n\n\n\n\n\n\n\nNotaDependencias\n\n\n\n\n\n\nGS 1.8.17 va después de GS 1.8.16 (usa su notación).\nGS 1.4.8 retoma el Ejemplo 1.4.3, como dice su título.\nGS 1.5.2 y GS 1.5.10 van juntos, después del Ejemplo 1.5.2.\nGS 2.7.13 tiene dos partes independientes, (a) distancia de Lévy y (b) variación total. Está en la unidad porque las distancias entre distribuciones vuelven en el eje L."
+  },
+  {
+    "objectID": "p/P-01-ejercicios.html#tablero",
+    "href": "p/P-01-ejercicios.html#tablero",
+    "title": "P-01 · Ejercicios",
+    "section": "Tablero",
+    "text": "Tablero\n\n\n\n\n\n\n\n\n\n\n\nEj\nTanda\nDif\nInt.\nPista\nEstado\n\n\n\n\nGS 1.8.4\n1\n\n0\n—\nsin empezar\n\n\nGS 1.3.5\n1\n\n0\n—\nsin empezar\n\n\nGS 1.3.2\n1\n\n0\n—\nsin empezar\n\n\nGS 1.8.16\n1\n\n0\n—\nsin empezar\n\n\nGS 1.8.18\n1\n\n0\n—\nsin empezar\n\n\nGS 1.8.9\n2\n\n0\n—\nsin empezar\n\n\nGS 1.8.10\n2\n\n0\n—\nsin empezar\n\n\nGS 1.4.4\n2\n\n0\n—\nsin empezar\n\n\nGS 1.4.5\n2\n\n0\n—\nsin empezar\n\n\nGS 1.4.8\n2\n\n0\n—\nsin empezar\n\n\nGS 1.5.4\n3\n\n0\n—\nsin empezar\n\n\nGS 1.5.10\n3\n\n0\n—\nsin empezar\n\n\nGS 1.5.2\n3\n\n0\n—\nsin empezar\n\n\nGS 1.5.3\n3\n\n0\n—\nsin empezar\n\n\nGS 1.5.5\n3\n\n0\n—\nsin empezar\n\n\nGS 1.8.35\n3\n\n0\n—\nsin empezar\n\n\nGS 1.8.17\n3\n\n0\n—\nsin empezar\n\n\nGS 2.1.1\n4\n\n0\n—\nsin empezar\n\n\nGS 2.1.4\n4\n\n0\n—\nsin empezar\n\n\nGS 2.7.10\n4\n\n0\n—\nsin empezar\n\n\nGS 2.3.3\n4\n\n0\n—\nsin empezar\n\n\nGS 2.7.2\n4\n\n0\n—\nsin empezar\n\n\nGS 2.7.11\n4\n\n0\n—\nsin empezar\n\n\nGS 2.7.20\n4\n\n0\n—\nsin empezar\n\n\nGS 2.7.13\n4\n\n0\n—\nsin empezar"
+  },
+  {
+    "objectID": "m/M-01-lectura.html",
+    "href": "m/M-01-lectura.html",
+    "title": "M-01 · Espacios medibles, medidas y funciones medibles",
+    "section": "",
+    "text": "Ejercicios: tablero de M-01\nTexto base: Le Gall, Measure Theory, Probability, and Stochastic Processes, cap. 1, pp. 3–15 (PDF 16–28; offset +13). Segunda lectura: Folland, Real Analysis, §1.2, §1.3 y §2.1 (offset +13). Las rutas y los offsets están en el mapa.\nTiempo estimado: dos o tres semanas a ~3 h por semana, con los ejercicios.\nVocabulario: Le Gall dice σ-field donde Folland y la cursada dicen σ-álgebra, y positive measure donde Folland dice measure. Es lo mismo.\nEn esta unidad todavía no hay integral ni medida de Lebesgue construida. Le Gall usa la medida de Lebesgue en ejemplos dando por sentado que existe; la construye en el cap. 3 (M-03)."
+  },
+  {
+    "objectID": "m/M-01-lectura.html#qué-leer-en-orden",
+    "href": "m/M-01-lectura.html#qué-leer-en-orden",
+    "title": "M-01 · Espacios medibles, medidas y funciones medibles",
+    "section": "Qué leer, en orden",
+    "text": "Qué leer, en orden\n\n\n\n\n\n\n\n\n\n\n§ Le Gall\nPágs. (PDF)\nQué es\nFolland, lo mismo\nPágs. (PDF)\n\n\n\n\n1.1 Measurable Sets\n3–6 (16–19)\nσ-álgebras, σ-álgebra generada, Borel, σ-álgebra producto\n§1.2 σ-algebras\n21–24 (34–37)\n\n\n1.2 Positive Measures\n6–10 (19–23)\nmedidas, propiedades básicas (Lema 1.7), ejemplos, σ-finitud, átomos, lim sup y lim inf de conjuntos\n§1.3 Measures\n24–28 (37–41)\n\n\n1.3 Measurable Functions\n10–13 (23–26)\nfunciones medibles, criterio por generadores, operaciones, límites, medida imagen\n§2.1 Measurable Functions\n43–49 (56–62)\n\n\n1.4 Monotone Class\n13–15 (26–28)\nteorema de clases monótonas y unicidad de medidas\nLema 2.35, en §2.5\n65–66 (78–79)"
+  },
+  {
+    "objectID": "m/M-01-lectura.html#qué-mirar-en-cada-sección",
+    "href": "m/M-01-lectura.html#qué-mirar-en-cada-sección",
+    "title": "M-01 · Espacios medibles, medidas y funciones medibles",
+    "section": "Qué mirar en cada sección",
+    "text": "Qué mirar en cada sección\n1.1. La σ-álgebra generada \\sigma(\\mathcal C) se define «desde arriba», como intersección de todas las σ-álgebras que contienen a \\mathcal C. No hay descripción explícita de sus elementos, y eso marca el estilo de todo el capítulo: para probar que algo vale en \\sigma(\\mathcal C), se prueba que la familia de los conjuntos donde vale es una σ-álgebra que contiene a \\mathcal C. En el Lema 1.5 (\\mathcal B(E\\times F)=\\mathcal B(E)\\otimes\\mathcal B(F)) mirá dónde entra la separabilidad: es lo que permite escribir cada abierto del producto como unión numerable de rectángulos abiertos. Sin numerabilidad, la σ-álgebra no ve uniones arbitrarias.\n1.2. El Lema 1.7 reúne las propiedades que se usan todo el tiempo: monotonía, σ-subaditividad y continuidad por arriba y por abajo. La continuidad por arriba pide medida finita en algún punto de la sucesión, y el Ejemplo (a), con la medida de contar, muestra por qué. Los \\limsup A_n y \\liminf A_n de conjuntos aparecen al final de la sección y vuelven en Borel–Cantelli (eje P).\n1.3. La Proposición 1.10 es la herramienta central: para ver que f es medible alcanza con mirar preimágenes de una familia que genera la σ-álgebra de llegada. Es el mismo principio de 1.1 aplicado a preimágenes. Con eso salen de inmediato el Corolario 1.11 (continua ⇒ Borel medible) y la medibilidad de \\sup_n f_n, \\limsup f_n, etc. La medida imagen (Def. 1.16) es lo que en probabilidad va a ser la ley de una variable aleatoria.\n1.4. El Teorema 1.18 (Dynkin, o π–λ) es el primer teorema con una prueba no trivial del libro. La prueba es ajena: si no se entiende un paso, se pregunta y se explica entero. Su uso principal es el Corolario 1.19: dos medidas que coinciden en una clase cerrada por intersecciones finitas que genera la σ-álgebra coinciden en toda la σ-álgebra (con la condición de finitud del enunciado). Folland lo enuncia para álgebras, no para clases cerradas por intersecciones finitas; la versión de Le Gall pide menos y es la que usan los probabilistas."
+  },
+  {
+    "objectID": "m/M-01-lectura.html#puente-a-cálculo-avanzado",
+    "href": "m/M-01-lectura.html#puente-a-cálculo-avanzado",
+    "title": "M-01 · Espacios medibles, medidas y funciones medibles",
+    "section": "Puente a Cálculo Avanzado",
+    "text": "Puente a Cálculo Avanzado\n\n\n\nAcá\nEn CA\nRelación\n\n\n\n\nσ-álgebra generada \\sigma(\\mathcal C)\ntopología generada por una subbase; subespacio generado\nmisma construcción: la intersección de todas las estructuras que contienen a \\mathcal C\n\n\nσ-álgebra de Borel \\mathcal B(E)\nabiertos de un espacio métrico\n\\mathcal B(E) es la σ-álgebra generada por la topología\n\n\nLema 1.5 (separabilidad)\nespacios métricos separables, base numerable\nen un métrico separable, todo abierto es unión numerable de bolas de una familia numerable\n\n\nProp. 1.10 y Cor. 1.11\nf continua ⇔ preimagen de abierto es abierto\nla medibilidad es la misma definición con σ-álgebras en lugar de topologías\n\n\n\\limsup A_n, \\liminf A_n\nlímites de sucesiones de conjuntos\nya está en el puente\n\n\n\\overline{\\mathbb R}=[-\\infty,\\infty]\nrecta extendida, \\sup e \\inf\nLe Gall trabaja con funciones a valores en \\overline{\\mathbb R} para que \\sup_n f_n exista siempre"
+  },
+  {
+    "objectID": "l/index.html",
+    "href": "l/index.html",
+    "title": "Lecturas",
+    "section": "",
+    "text": "Los papers que acordamos con Pablo y Sergio el 16/12/2026. Cada uno tiene su guía de lectura. En lugar de ejercicios de libro, el tablero junta los pasos que el paper deja sin probar.\nEl orden:"
+  },
+  {
+    "objectID": "l/index.html#unidades",
+    "href": "l/index.html#unidades",
+    "title": "Lecturas",
+    "section": "Unidades",
+    "text": "Unidades\n\nL-01Espacios geodésicos y funciones convexasSturm (2003), §10 de 5 · sin empezar · etapa 1lecturaejercicios\nL-02Espacios NPC globalesSturm (2003), §2por armar · etapa 1\nL-03BaricentrosSturm (2003), §4por armar · etapa 2\nL-04Medias convexasSturm (2003), §7por armar · etapa 2\nL-05Medias intrínsecas y extrínsecas en variedadesBhattacharya–Patrangenaru I, §1–2por armar · etapa 2\nL-06Martingalas en espacios NPCSturm (2002), §1–2por armar · etapa 3\nL-07Teoremas límite para conjuntos de medias de FréchetEvans–Jaffe, intro, §2 y §4por armar · etapa 3\nL-08El TCL para medias en variedadesBhattacharya–Patrangenaru II, §2.1por armar · etapa 3"
+  },
+  {
+    "objectID": "l/index.html#guía-de-ejercicios",
+    "href": "l/index.html#guía-de-ejercicios",
+    "title": "Lecturas",
+    "section": "Guía de ejercicios",
+    "text": "Guía de ejercicios\nLos enunciados de todas las unidades de lecturas, en el orden de los tableros.\nAbrir la guía (PDF)"
+  },
+  {
+    "objectID": "l/L-01-ejercicios.html",
+    "href": "l/L-01-ejercicios.html",
+    "title": "L-01 · Ejercicios",
+    "section": "",
+    "text": "Lectura: guía de lectura de L-01\nEl paper no trae ejercicios. Estos son los pasos que el §1 de Sturm afirma sin prueba («obviously», «hence», «it only remains», observaciones sin demostrar), escritos como enunciados. El ID es S más el número del resultado de Sturm donde está el hueco. Hecho cada uno, la prueba de ese resultado queda completa.\nConvención (la de «Qué mirar», Def. 1.4): una geodésica \\gamma:[0,1]\\to N es de velocidad constante, es decir, d(\\gamma_s,\\gamma_t)=|t-s|\\,d(\\gamma_0,\\gamma_1) para todos s,t\\in[0,1]."
+  },
+  {
+    "objectID": "l/L-01-ejercicios.html#enunciados",
+    "href": "l/L-01-ejercicios.html#enunciados",
+    "title": "L-01 · Ejercicios",
+    "section": "Enunciados",
+    "text": "Enunciados\nS 1.2 · la prueba de la Prop. 1.2. Sea (N,d) un espacio métrico.\n\n\nSi N es geodésico, entonces todo par de puntos de N tiene un punto medio.\n\n\nSean x_0,x_1\\in N y supongamos que todo par de puntos de N tiene punto medio. Sean x_t, para t diádico en [0,1], los puntos que construye la prueba: x_{(2k+1)/2^{n+1}} es un punto medio de x_{k/2^n} y x_{(k+1)/2^n}. Probar lo que el paper llama «obvio»: d(x_r,x_t)=d(x_r,x_s)+d(x_s,x_t) para todos los diádicos 0\\le r&lt;s&lt;t\\le1.\n\n\nSi además N es completo, la función t\\mapsto x_t de (b) se extiende a una geodésica x:[0,1]\\to N de x_0 a x_1, de velocidad constante.\n\n\nDar un espacio métrico en el que todo par de puntos tiene punto medio y que no es geodésico.\n\n\nS 1.3 · la Obs. 1.3. Sean (N,d) un espacio métrico, x_0,x_1\\in N y D=d(x_0,x_1).\n\n\nUn punto y\\in N es punto medio de x_0 y x_1 si y solo si d^2(x_0,y)+d^2(x_1,y)\\le\\frac12D^2.\n\n\nSon equivalentes:\n\n\n\npara todo \\varepsilon&gt;0 existe y\\in N con d^2(x_0,y)+d^2(x_1,y)\\le\\frac12D^2+\\varepsilon;\n\n\npara todo \\varepsilon&gt;0 existe z\\in N con \\max\\{d(x_0,z),d(x_1,z)\\}\\le\\frac12D+\\varepsilon.\n\n\n\nDeducir la Obs. 1.3 de la Prop. 1.2 y del Cor. 2.4.17 de Burago–Burago–Ivanov (p. 42).\n\n\nS 1.5 · las geodésicas de N\\times\\mathbb R. Sean (N,d) un espacio geodésico y \\hat N=N\\times\\mathbb R con la métrica \\hat d((x,r),(y,s))=\\big(d^2(x,y)+|r-s|^2\\big)^{1/2}. Sea \\hat\\gamma=(\\gamma,c):[0,1]\\to\\hat N. Probar que \\hat\\gamma es una geodésica de velocidad constante de \\hat N si y solo si \\gamma es una geodésica de velocidad constante de N y c(t)=c_0+c_1t para ciertos c_0,c_1\\in\\mathbb R. (Es el «Hence» de la prueba de la Prop. 1.5(i).)\nS 1.8 · la Obs. 1.8. Sean (N,d) un espacio geodésico y \\varphi:N\\to\\mathbb R.\n\n\nSi \\varphi es estrictamente convexa, tiene a lo sumo un minimizador.\n\n\nSi N es compacto y \\varphi es convexa y semicontinua inferiormente, \\varphi tiene un minimizador. Decidir si la convexidad hace falta.\n\n\nDar una \\varphi:\\mathbb R\\to\\mathbb R continua y estrictamente convexa que no tenga minimizador. ¿Qué dice esto de la Prop. 1.7 si se cambia «uniformemente convexa» por «estrictamente convexa»?\n\n\nS 1.10 · la Obs. 1.10(i). Sea (N,d) un espacio geodésico doblemente convexo (Def. 1.9).\n\n\nPara cada x,y\\in N hay una única geodésica de velocidad constante \\gamma^{xy}:[0,1]\\to N de x a y.\n\n\nSi x_n\\to x y y_n\\to y, entonces \\gamma^{x_ny_n}\\to\\gamma^{xy} uniformemente en [0,1]."
+  },
+  {
+    "objectID": "l/L-01-ejercicios.html#qué-necesitás-saber-por-tanda",
+    "href": "l/L-01-ejercicios.html#qué-necesitás-saber-por-tanda",
+    "title": "L-01 · Ejercicios",
+    "section": "Qué necesitás saber, por tanda",
+    "text": "Qué necesitás saber, por tanda\n\nTanda 1 (después de la p. 2, hasta la Obs. 1.3): definición de geodésica y de espacio geodésico (Sturm p. 2) y la convención de arriba. Para S 1.2, completitud, continuidad uniforme y densidad (CA). Para S 1.3, punto medio y \\varepsilon-punto medio (BBI Def. 2.4.7 y Lema 2.4.10, p. 41) y el enunciado del Cor. 2.4.17 (p. 42).\nTanda 2 (después de las pp. 3–4): convexidad en un espacio geodésico (Def. 1.4), convexidad estricta y uniforme (Def. 1.6), doble convexidad (Def. 1.9). Para S 1.5, la métrica producto (BBI §3.6.1, p. 87). Para S 1.8, semicontinuidad inferior (CA, Guía 3, Ej. 17) y compacidad (CA). Para S 1.10, convergencia uniforme (CA)."
+  },
+  {
+    "objectID": "l/L-01-ejercicios.html#tandas",
+    "href": "l/L-01-ejercicios.html#tandas",
+    "title": "L-01 · Ejercicios",
+    "section": "Tandas",
+    "text": "Tandas\n\n S 1.8 · S 1.10\n S 1.2 · S 1.3 · S 1.5\n\n\n\n\n\n\n\nNotaDependencias\n\n\n\n\n\n\nS 1.3 (c) usa la Prop. 1.2, así que va después de S 1.2.\nS 1.2 (b)–(c) es el mismo resultado que el Teo. 2.4.16 de BBI y la Obs. I.1.4(1) de BH. La prueba de BBI está en pp. 42–43: leela después de intentarlo.\nS 1.5 está probado en Bridson–Haefliger, Prop. I.5.3(3), p. 56. Leelo después de intentarlo."
+  },
+  {
+    "objectID": "l/L-01-ejercicios.html#tablero",
+    "href": "l/L-01-ejercicios.html#tablero",
+    "title": "L-01 · Ejercicios",
+    "section": "Tablero",
+    "text": "Tablero\n\n\n\n\n\n\n\n\n\n\n\nEj\nTanda\nDif\nInt.\nPista\nEstado\n\n\n\n\nS 1.2\n1\n\n0\n—\nsin empezar\n\n\nS 1.3\n1\n\n0\n—\nsin empezar\n\n\nS 1.5\n2\n\n0\n—\nsin empezar\n\n\nS 1.8\n2\n\n0\n—\nsin empezar\n\n\nS 1.10\n2\n\n0\n—\nsin empezar"
+  },
+  {
+    "objectID": "g/index.html",
+    "href": "g/index.html",
+    "title": "Geometría métrica",
+    "section": "",
+    "text": "Espacios de longitud, geodésicas y curvatura no positiva, que es donde viven las medias de Fréchet y donde se sabe más de ellas. En un espacio CAT(0) el baricentro es único; en curvatura positiva, como en el círculo de la portada, deja de serlo.\nLibro de base: Burago, Burago e Ivanov, A Course in Metric Geometry, caps. 1 a 3. Después: curvatura no positiva en Bridson–Haefliger (II.1 y II.2) o en el cap. 9 del mismo Burago–Burago–Ivanov, y los centros de masa de Jost, Nonpositive Curvature, §3.2."
+  },
+  {
+    "objectID": "g/index.html#unidades",
+    "href": "g/index.html#unidades",
+    "title": "Geometría métrica",
+    "section": "Unidades",
+    "text": "Unidades\n\nG-01Espacios métricos, a la manera de la geometría métricaBurago–Burago–Ivanov, cap. 10 de 18 · sin empezar · etapa 1lecturaejercicios\nG-02Espacios de longitudBurago–Burago–Ivanov, cap. 2por armar · etapa 1\nG-03Construcciones: pegados, cocientes, productosBurago–Burago–Ivanov, cap. 3por armar · etapa 2\nG-04Curvatura no positiva: espacios CAT(0)Bridson–Haefliger II.1–II.2 o Burago–Burago–Ivanov, cap. 9por armar · etapa 2\nG-05Centros de masa en curvatura no positivaJost, §3.2por armar · etapa 3"
+  },
+  {
+    "objectID": "g/index.html#guía-de-ejercicios",
+    "href": "g/index.html#guía-de-ejercicios",
+    "title": "Geometría métrica",
+    "section": "Guía de ejercicios",
+    "text": "Guía de ejercicios\nLos enunciados de todas las unidades de geometría métrica, en el orden de los tableros.\nAbrir la guía (PDF)"
+  },
+  {
+    "objectID": "g/G-01-ejercicios.html",
+    "href": "g/G-01-ejercicios.html",
+    "title": "G-01 · Ejercicios",
+    "section": "",
+    "text": "Lectura: guía de lectura de G-01\nLos enunciados están en BBI, en inglés, intercalados en el texto del cap. 1 (no hay lista al final del capítulo). Dónde está cada uno:\nSe resuelven en ese orden: cada tanda va después de leer su sección. La §1.5 no tiene tanda (ver abajo).\nSi el libro trae una pista dentro del enunciado, es parte del enunciado: vale leerla.\nErrata: el Ejercicio 1.4.5 habla de «the metric described in Exercise 1.2.9»; es el Ejemplo 1.2.9, la métrica del arco más corto."
+  },
+  {
+    "objectID": "g/G-01-ejercicios.html#qué-necesitás-saber-por-tanda",
+    "href": "g/G-01-ejercicios.html#qué-necesitás-saber-por-tanda",
+    "title": "G-01 · Ejercicios",
+    "section": "Qué necesitás saber, por tanda",
+    "text": "Qué necesitás saber, por tanda\n\nTanda 1 · métricas y semimétricas (después de §1.1): Def. 1.1.1 con el valor \\infty, Def. 1.1.3 (distance-preserving e isometry), Def. 1.1.4. Relación de equivalencia y conjunto cociente (CA, apéndice A).\nTanda 2 · ejemplos (después de §1.2): la métrica del arco en el círculo (Ejemplo 1.2.9) y la angular de la esfera (Ejemplo 1.2.25); normas, producto interno y Cauchy–Schwarz (CA, cap. 8); Defs. 1.2.11, 1.2.17 y 1.2.18; \\mathbb R^n_1, \\mathbb R^n_\\infty y \\ell^\\infty(X) (Ejemplos 1.2.12, 1.2.13 y 1.2.15); Prop. 1.2.22. Para 1.2.14 y 1.2.23, la definición de isometría de BBI (biyectiva).\nTanda 3 · bolas y Lipschitz (después de §1.3–1.4): Def. 1.3.1; Defs. 1.4.1 y 1.4.4 (\\operatorname{dil} f y \\operatorname{dil}_x f); Prop. 1.4.3. Las dos métricas del círculo: la del arco (Ejemplo 1.2.9) y la restringida de \\mathbb R^2.\n§1.5 · completitud: sin ejercicios en esta unidad. Los de BBI (1.5.2–1.5.8) son temas de CA, caps. 4 y 5: completitud bajo bi-Lipschitz, encaje de Cantor, punto fijo de Banach.\nTanda 4 · compacidad (después de §1.6): Def. 1.6.1 (\\varepsilon-red, totalmente acotado), Teorema 1.6.5, Teoremas 1.6.11 y 1.6.12 (CA, cap. 6); métricas con valores infinitos (§1.1); Def. 1.4.4.\nTanda 5 · medida y dimensión de Hausdorff (después de §1.7.2 y §1.7.4): Def. 1.7.7, con la convención 0^0=1; Prop. 1.7.8; Teorema 1.7.16, Def. 1.7.17 y Prop. 1.7.19. No hace falta teoría de la medida: \\mu_d se usa por su definición y por la Prop. 1.7.8, sin el Teorema 1.7.9. Para 1.7.11 (b), base numerable de una topología (CA, cap. 3).\n\nPostergados hasta después de M-03 (construcción de la medida de Lebesgue), con la §1.7.3: 1.7.6 (usa la medida de Lebesgue), 1.7.13 (es el Teorema 1.7.12) y 1.7.21 (dimensión del conjunto de Cantor y de los compactos autosemejantes). Vuelven en la unidad de G que lea BBI §2.6. Se saltea 1.7.4: es el Lema 1.7 de Le Gall, de M-01.\nNo entran, por ser temas de CA: 1.2.5, 1.2.19, 1.3.3, 1.3.4, 1.4.2, 1.4.9, 1.4.10, 1.5.2–1.5.8, 1.6.2, 1.6.3, 1.6.9, 1.6.10. También queda afuera 1.2.24."
+  },
+  {
+    "objectID": "g/G-01-ejercicios.html#tandas",
+    "href": "g/G-01-ejercicios.html#tandas",
+    "title": "G-01 · Ejercicios",
+    "section": "Tandas",
+    "text": "Tandas\n\n 1.1.2 · 1.1.5 · 1.1.6 · 1.2.16 · 1.2.21 · 1.3.2 · 1.6.4 · 1.6.8 · 1.7.10\n 1.2.10 · 1.2.23 · 1.4.5 · 1.6.13 · 1.7.11 · 1.7.20\n 1.2.14 · 1.2.20 · 1.7.22\n\n\n\n\n\n\n\nNotaDependencias\n\n\n\n\n\n\n1.2.21 va después de 1.2.20. Si 1.2.20 queda trabado, su enunciado se puede citar.\n1.7.22 puede citar la Prop. 1.7.19 entera, incluido el ítem (4), aunque su prueba dependa del Teorema 1.7.12, postergado."
+  },
+  {
+    "objectID": "g/G-01-ejercicios.html#tablero",
+    "href": "g/G-01-ejercicios.html#tablero",
+    "title": "G-01 · Ejercicios",
+    "section": "Tablero",
+    "text": "Tablero\n\n\n\n\n\n\n\n\n\n\n\nEj\nTanda\nDif\nInt.\nPista\nEstado\n\n\n\n\n1.1.2\n1\n\n0\n—\nsin empezar\n\n\n1.1.5\n1\n\n0\n—\nsin empezar\n\n\n1.1.6\n1\n\n0\n—\nsin empezar\n\n\n1.2.16\n2\n\n0\n—\nsin empezar\n\n\n1.2.21\n2\n\n0\n—\nsin empezar\n\n\n1.2.10\n2\n\n0\n—\nsin empezar\n\n\n1.2.23\n2\n\n0\n—\nsin empezar\n\n\n1.2.14\n2\n\n0\n—\nsin empezar\n\n\n1.2.20\n2\n\n0\n—\nsin empezar\n\n\n1.3.2\n3\n\n0\n—\nsin empezar\n\n\n1.4.5\n3\n\n0\n—\nsin empezar\n\n\n1.6.4\n4\n\n0\n—\nsin empezar\n\n\n1.6.8\n4\n\n0\n—\nsin empezar\n\n\n1.6.13\n4\n\n0\n—\nsin empezar\n\n\n1.7.10\n5\n\n0\n—\nsin empezar\n\n\n1.7.11\n5\n\n0\n—\nsin empezar\n\n\n1.7.20\n5\n\n0\n—\nsin empezar\n\n\n1.7.22\n5\n\n0\n—\nsin empezar"
+  },
+  {
+    "objectID": "encuentros/2026-12-16.html",
+    "href": "encuentros/2026-12-16.html",
+    "title": "Encuentro del 16/12/2026 — cómo encarar el proyecto",
+    "section": "",
+    "text": "Lecturas para empezar (en Bibliografia/Papers/):\n\nSturm 2003, Probability measures on metric spaces of nonpositive curvature.\nSturm 2002, Nonlinear martingale theory for processes with values in metric spaces of nonpositive curvature.\nBhattacharya–Patrangenaru 2003 y 2005, Large sample theory of intrinsic and extrinsic sample means on manifolds I y II.\nEvans–Jaffe 2024, Limit theorems for Fréchet mean sets.\n\nAnálisis Real (DM, 1.er cuatrimestre de 2027). Programa: medida de Lebesgue en \\mathbb R^n, funciones medibles, integral, Fubini, cambio de variables, L^p, diferenciación, medidas abstractas, medidas con signo y Radon–Nikodym.\nEl proyecto es una excusa. Con lo que está pasando con la IA y cómo cambia la forma de hacer matemática, lo central es formarse bien en el área que más le guste. El plan sigue en pie, pero puede ir hacia donde lleve el interés, y se puede dejar de lado lo que no guste.\nPrimera parte: el foco no es tanto probabilidad sino espacios métricos y geometría. Igual hay que refrescar probabilidad y empezar a pensar como probabilista.\nEncuentros periódicos para controlar que entiende. La periodicidad está a definir."
+  },
+  {
+    "objectID": "encuentros/2026-12-16.html#lo-que-se-acordó",
+    "href": "encuentros/2026-12-16.html#lo-que-se-acordó",
+    "title": "Encuentro del 16/12/2026 — cómo encarar el proyecto",
+    "section": "",
+    "text": "Lecturas para empezar (en Bibliografia/Papers/):\n\nSturm 2003, Probability measures on metric spaces of nonpositive curvature.\nSturm 2002, Nonlinear martingale theory for processes with values in metric spaces of nonpositive curvature.\nBhattacharya–Patrangenaru 2003 y 2005, Large sample theory of intrinsic and extrinsic sample means on manifolds I y II.\nEvans–Jaffe 2024, Limit theorems for Fréchet mean sets.\n\nAnálisis Real (DM, 1.er cuatrimestre de 2027). Programa: medida de Lebesgue en \\mathbb R^n, funciones medibles, integral, Fubini, cambio de variables, L^p, diferenciación, medidas abstractas, medidas con signo y Radon–Nikodym.\nEl proyecto es una excusa. Con lo que está pasando con la IA y cómo cambia la forma de hacer matemática, lo central es formarse bien en el área que más le guste. El plan sigue en pie, pero puede ir hacia donde lleve el interés, y se puede dejar de lado lo que no guste.\nPrimera parte: el foco no es tanto probabilidad sino espacios métricos y geometría. Igual hay que refrescar probabilidad y empezar a pensar como probabilista.\nEncuentros periódicos para controlar que entiende. La periodicidad está a definir."
+  },
+  {
+    "objectID": "encuentros/2026-12-16.html#lo-que-se-decidió-después-sesión-con-claude-mismo-día",
+    "href": "encuentros/2026-12-16.html#lo-que-se-decidió-después-sesión-con-claude-mismo-día",
+    "title": "Encuentro del 16/12/2026 — cómo encarar el proyecto",
+    "section": "Lo que se decidió después (sesión con Claude, mismo día)",
+    "text": "Lo que se decidió después (sesión con Claude, mismo día)\n\nEl estudio se organiza como una materia autodidacta, en cuatro ejes: M (medida), P (probabilidad), G (geometría métrica) y L (lecturas). Va con unidades, ejercicios y una brújula de intereses. Detalle en CLAUDE.md §2.\nRitmo: ~10 h/semana hasta el final de Cálculo Avanzado; más después.\nEl proyecto se separó de Cálculo Avanzado (repo propio). La lectura guiada del plan quedó archivada."
+  },
+  {
+    "objectID": "encuentros/2026-12-16.html#pendiente-para-el-próximo-encuentro",
+    "href": "encuentros/2026-12-16.html#pendiente-para-el-próximo-encuentro",
+    "title": "Encuentro del 16/12/2026 — cómo encarar el proyecto",
+    "section": "Pendiente para el próximo encuentro",
+    "text": "Pendiente para el próximo encuentro\n\nAcordar la periodicidad de los encuentros.\nErratas del plan anotadas en la lectura de septiembre:\n\n“las treinta ternas”: con 5 puntos hay \\binom53=10 ternas; las 30 son las desigualdades (10 × 3).\n“Holbrook [13] probó el teorema no dice”: [13] se titula No dice: a deterministic approach to the Cartan centroid; faltan las comillas.\n\nPregunta de la lectura de septiembre (bloque 1). La frase del plan “B(P)_n converge a B(P) en sentidos apropiados (Kuratowski, Fell, Hausdorff)”, ¿se refiere a la inclusión superior de Ziezold (\\mathrm{Ls}\\,B(P_n)\\subseteq B(P)), o a enunciados a dos puntas con conjuntos relajados? Evans–Jaffe (Teo. 4.13–4.15) parece contestar parte de esto: chequearlo al leerlo.\nEn el Dropbox compartido hay dos PDFs con el nombre cambiado:\n\nJaffe - 1-means.pdf es en realidad Evans–Jaffe, Limit theorems for Fréchet mean sets (igual a jaffe2023.pdf).\nSturm - Uniqueness and convergence Frechet Means.pdf es en realidad Sturm 2003, Probability measures on metric spaces of nonpositive curvature."
+  },
+  {
+    "objectID": "biblioteca/index.html",
+    "href": "biblioteca/index.html",
+    "title": "Biblioteca",
+    "section": "",
+    "text": "Los libros y papers con los que trabajo, por eje. Los libros son la teórica: de cada uno leo lo que indica la guía de lectura de la unidad."
+  },
+  {
+    "objectID": "biblioteca/index.html#medida",
+    "href": "biblioteca/index.html#medida",
+    "title": "Biblioteca",
+    "section": "Medida",
+    "text": "Medida\n\nLe Gall, Measure Theory, Probability, and Stochastic Processes. Springer, GTM 295, 2022. Libro de base, caps. 1 a 6.\nFolland, Real Analysis: Modern Techniques and Their Applications, 2.ª ed. Wiley, 1999. Ejercicios y segunda lectura.\nStein y Shakarchi, Real Analysis: Measure Theory, Integration, and Hilbert Spaces. Princeton, 2005. La medida de Lebesgue en \\mathbb R^d, de consulta.\nAxler, Measure, Integration & Real Analysis. Springer, GTM 282, 2022. Solo como banco de ejercicios."
+  },
+  {
+    "objectID": "biblioteca/index.html#probabilidad",
+    "href": "biblioteca/index.html#probabilidad",
+    "title": "Biblioteca",
+    "section": "Probabilidad",
+    "text": "Probabilidad\n\nGrimmett y Stirzaker, Probability and Random Processes, 4.ª ed. Oxford, 2020. Libro de base del primer curso.\nStirzaker y Grimmett, One Thousand Exercises in Probability, 3.ª ed. Oxford, 2020. Las soluciones del anterior; no las abro antes de intentar.\nLe Gall, el mismo de Medida, parte II (caps. 8 a 11): la probabilidad con teoría de la medida.\nDurrett, Probability: Theory and Examples, 5.ª ed. Cambridge, 2019. Para cotejar.\nWilliams, Probability with Martingales. Cambridge, 1991. Para martingalas, más adelante.\nFeller, An Introduction to Probability Theory and Its Applications, vols. I y II. Wiley. De consulta."
+  },
+  {
+    "objectID": "biblioteca/index.html#geometría-métrica",
+    "href": "biblioteca/index.html#geometría-métrica",
+    "title": "Biblioteca",
+    "section": "Geometría métrica",
+    "text": "Geometría métrica\n\nBurago, Burago e Ivanov, A Course in Metric Geometry. AMS, GSM 33, 2001. Libro de base.\nBridson y Haefliger, Metric Spaces of Non-Positive Curvature. Springer, Grundlehren 319,\n\nCurvatura no positiva.\n\nJost, Nonpositive Curvature: Geometric and Analytic Aspects. Birkhäuser, 1997. Centros de masa."
+  },
+  {
+    "objectID": "biblioteca/index.html#papers",
+    "href": "biblioteca/index.html#papers",
+    "title": "Biblioteca",
+    "section": "Papers",
+    "text": "Papers\n\nSturm (2003), Probability measures on metric spaces of nonpositive curvature. Contemp. Math. 338.\nSturm (2002), Nonlinear martingale theory for processes with values in metric spaces of nonpositive curvature. Ann. Probab. 30.\nBhattacharya y Patrangenaru (2003 y 2005), Large sample theory of intrinsic and extrinsic sample means on manifolds I y II. Ann. Statist. 31 y 33.\nEvans y Jaffe (2024), Limit theorems for Fréchet mean sets. Bernoulli 30."
+  },
+  {
+    "objectID": "biblioteca/index.html#herramientas",
+    "href": "biblioteca/index.html#herramientas",
+    "title": "Biblioteca",
+    "section": "Herramientas",
+    "text": "Herramientas\n\nPuente a Cálculo Avanzado: qué de lo que aparece acá ya estaba en la materia, y dónde."
+  },
+  {
+    "objectID": "biblioteca/puente-calculo.html",
+    "href": "biblioteca/puente-calculo.html",
+    "title": "Puente a Cálculo Avanzado",
+    "section": "",
+    "text": "Cuando un objeto de la lectura ya apareció en Cálculo Avanzado, se anota acá dónde. Los libros de CA están compilados en ../Calculo_avanzado/PDF/. Se llena de forma reactiva, cuando aparece; no se adelanta. Si algo es generalización de lo visto en CA, la última columna dice de qué.\n\n\n\n\n\n\n\n\n\nConcepto (acá)\nDónde aparece acá\nEn Cálculo Avanzado\nRelación\n\n\n\n\n\\limsup/\\liminf de conjuntos (Kuratowski)\nEvans–Jaffe §2; plan, bloque 1\nlímites de sucesiones de conjuntos\nmisma fórmula \\bigcap_N\\bigcup_{n\\ge N} con clausura"
+  },
+  {
+    "objectID": "encuentros/index.html",
+    "href": "encuentros/index.html",
+    "title": "Encuentros",
+    "section": "",
+    "text": "Antes de cada encuentro con Pablo y Sergio preparo una hoja con lo que leí, los ejercicios que hice y las preguntas. Después, en la misma hoja, queda lo que se decidió.\nPróximo: primer control · a definir.\n\n\n\nFecha\nQué\n\n\n\n\n16/12/2026\ncómo encarar el proyecto"
+  },
+  {
+    "objectID": "g/G-01-lectura.html",
+    "href": "g/G-01-lectura.html",
+    "title": "G-01 · Espacios métricos, a la manera de la geometría métrica",
+    "section": "",
+    "text": "Ejercicios: tablero de G-01\nTexto base: Burago, Burago & Ivanov (BBI), A Course in Metric Geometry, cap. 1, pp. 1–23 (PDF 12–34; offset +11, constante). La ruta y el índice están en el mapa. No hay segunda lectura: el capítulo es de repaso y lo nuevo está en pocos lugares.\nTiempo estimado: dos semanas a ~3 h por semana, con los ejercicios. La mitad del capítulo se lee en una sentada.\nQué es este capítulo. Los propios autores dicen que es para fijar notación y repasar espacios métricos, y que se puede hojear y volver a él como referencia (BBI, p. 1). Para vos, después de Cálculo Avanzado, eso vale para las §1.3, 1.5 y casi toda la 1.6. Lo nuevo está en cuatro lugares:\nNotación y vocabulario. BBI escribe |xy| por d(x,y), y lo usa en todo el libro."
+  },
+  {
+    "objectID": "g/G-01-lectura.html#qué-leer-en-orden",
+    "href": "g/G-01-lectura.html#qué-leer-en-orden",
+    "title": "G-01 · Espacios métricos, a la manera de la geometría métrica",
+    "section": "Qué leer, en orden",
+    "text": "Qué leer, en orden\n\n\n\n\n\n\n\n\n\n\n§ BBI\nPágs. (PDF)\nQué es\nCómo se lee\nEn CA\n\n\n\n\n1.1 Definitions\n1–2 (12–13)\nmétricas con \\infty, isometrías, semimétricas y su cociente\ncon cuidado: es nuevo\nmétrica finita, cap. 2\n\n\n1.2 Examples\n3–7 (14–18)\nmétrica discreta, productos, dilatación, el círculo, normas, espacios euclídeos, la esfera\ncon cuidado desde 1.2.9; lo anterior, rápido\nnormas, \\ell^p, Hölder–Minkowski, cap. 8\n\n\n1.3 Metrics and Topology\n7–8 (18–19)\nbolas, topología, sucesiones\nrápido\ncap. 2 entero\n\n\n1.4 Lipschitz Maps\n9–10 (20–21)\ndilatación, Lipschitz local, bi-Lipschitz, equivalencia Lipschitz\ncon cuidado desde la Def. 1.4.4\nLipschitz y métricas equivalentes, cap. 2\n\n\n1.5 Complete Spaces\n10–13 (21–24)\ncompletitud, extensión desde un denso, completación, Baire\nrápido, salvo la prueba del Teorema 1.5.10\ncaps. 4 y 5; completación, cap. 8\n\n\n1.6 Compact Spaces\n13–17 (24–28)\n\\varepsilon-redes, caracterizaciones, Lebesgue, isometrías de compactos\nrápido hasta 1.6.13; con cuidado los Teoremas 1.6.14 y 1.6.15\ncap. 6\n\n\n1.7 Hausdorff Measure and Dimension\n17–23 (28–34)\nmedida y dimensión de Hausdorff\nen parte: ver abajo\n—\n\n\n\nLa §1.7, partida. Una parte se lee ahora y otra vuelve cuando el eje M haya construido la medida de Lebesgue (M-03, Le Gall cap. 3):\n\n§1.7.1 (pp. 17–18): se saltea. Es la definición de σ-álgebra y de medida, que ya está en M-01 (Le Gall §1.1–1.2). El Ejercicio 1.7.4 es el Lema 1.7 de Le Gall. El Teorema 1.7.5 (existencia y unicidad de la medida de Lebesgue) se toma como dato.\n§1.7.2 (pp. 18–20): se lee ahora, hasta la Prop. 1.7.8 inclusive. La Def. 1.7.7 se entiende con lo que ya sabés: \\mu_d es un ínfimo sobre cubrimientos. El Teorema 1.7.9 (\\mu_d es una medida sobre los borelianos) se toma como dato; su prueba es el criterio de Carathéodory, que vuelve con M-03.\n§1.7.3 (pp. 20–22): se posterga hasta después de M-03. El Teorema 1.7.12, el de Vitali (1.7.14) y el Corolario 1.7.15 comparan \\mu_n con la medida de Lebesgue.\n§1.7.4 (pp. 22–23): se lee ahora. El Teorema 1.7.16 usa solo la definición, y la Prop. 1.7.19 se puede citar entera (su ítem (4) depende del Teorema 1.7.12, que se toma como dato).\n\nEn esta unidad, entonces, \\mu_d se usa como función de conjuntos definida por una fórmula, con las propiedades de la Prop. 1.7.8, y nunca hace falta que sea una medida. La §1.7.3 y los ejercicios postergados vuelven en la unidad de G que lea BBI §2.6 (Length and Hausdorff measure, p. 53), que es donde el libro la usa."
+  },
+  {
+    "objectID": "g/G-01-lectura.html#qué-mirar-en-cada-sección",
+    "href": "g/G-01-lectura.html#qué-mirar-en-cada-sección",
+    "title": "G-01 · Espacios métricos, a la manera de la geometría métrica",
+    "section": "Qué mirar en cada sección",
+    "text": "Qué mirar en cada sección\n1.1. Dos ideas nuevas. La primera: una métrica puede valer \\infty, y entonces el espacio se parte en pedazos a distancia finita entre sí y a distancia infinita unos de otros (el texto previo al Ejercicio 1.1.2, p. 2). Casi todo lo de CA sigue valiendo, pero conviene mirar qué definiciones cambian cuando aparece \\infty (diámetro, acotación). La segunda: la Prop. 1.1.5, el cociente de una semimétrica, cuya prueba el libro deja como ejercicio. Esta construcción reaparece en la prueba de la completación (Teorema 1.5.10).\n1.2. Hasta el Ejemplo 1.2.8 es lo de CA. Lo que interesa empieza en el Ejemplo 1.2.9: el mismo conjunto, el círculo, con dos métricas distintas, la restringida del plano y la del arco más corto. Esa diferencia, métrica restringida contra métrica intrínseca, es el tema del cap. 2 (espacios de longitud). En la §1.2.2, la pregunta es qué distingue a una norma que viene de un producto interno de una norma cualquiera. La Prop. 1.2.22 dice que, en dimensión finita, la geometría euclídea es una sola. En el Ejemplo 1.2.25, la métrica angular de la esfera \\arccos\\langle x,y\\rangle lleva la métrica del arco del círculo (1.2.9) a toda dimensión.\n1.3. Repaso de CA. Lo único a notar: con métricas que valen \\infty, la definición de abierto es la misma y la topología no cambia de naturaleza.\n1.4. La dilatación \\operatorname{dil} f (Def. 1.4.1) y la Prop. 1.4.3 (composición: los \\operatorname{dil} se multiplican) son el lenguaje que BBI usa en todo el libro. Lo nuevo es la dilatación local \\operatorname{dil}_x f (Def. 1.4.4) y la pregunta de cuándo la dilatación global es el supremo de las locales (Ejercicio 1.4.5). La equivalencia Lipschitz de métricas (Def. 1.4.7) es más fuerte que la equivalencia de CA, que pedía solo los mismos abiertos: conserva además la acotación y las sucesiones de Cauchy. El Teorema 1.4.11 viene sin prueba; su parte 2 (todas las normas en dimensión finita son equivalentes) ya está en CA, cap. 8.\n1.5. Repaso de CA, con dos cosas para mirar. La Prop. 1.5.9 (extensión de una Lipschitz desde un denso, con la misma dilatación) es la que el libro dice usar «muchas veces». La prueba del Teorema 1.5.10 construye la completación de otra forma que CA: con sucesiones de Cauchy y el cociente de la Prop. 1.1.5. Es una prueba ajena: si un paso no se entiende, se pregunta y se explica entero. Mirá cómo trata el caso en que |x_ny_n|=\\infty.\n1.6. Hasta el Teorema 1.6.12, repaso de CA (Teorema 1.6.5 = las caracterizaciones de compacidad; Teorema 1.6.11 = número de Lebesgue). Lo nuevo son las \\varepsilon-redes y los conjuntos \\varepsilon-separados (Def. 1.6.1 y Ejercicio 1.6.4), que son la forma cuantitativa de la acotación total y la herramienta de los dos teoremas que siguen. Los Teoremas 1.6.14 y 1.6.15 (p. 16) son la parte más linda del capítulo: un compacto no es isométrico a una parte propia de sí mismo, y una aplicación que no achica distancias de un compacto en sí mismo es una isometría. Son pruebas ajenas, de lectura lenta. En la de 1.6.15 (1), mirá qué papel cumple la función D y por qué se la minimiza sobre las \\varepsilon-redes y no sobre todo X^n.\n1.7. En la Def. 1.7.7, notá que se cubre con conjuntos arbitrarios y se mide su diámetro, no con bolas y radios: el libro lo comenta en el párrafo anterior (p. 19). Notá la convención 0^0=1 para d=0. La Prop. 1.7.8 tiene una errata en (5): donde dice |c_1x_2| va |x_1x_2|. El Teorema 1.7.16 es el que permite definir la dimensión: la función d\\mapsto\\mu_d(X) salta de \\infty a 0 en un solo punto, y en ese punto puede valer cualquier cosa. La Observación 1.7.18 (la dimensión no tiene por qué ser entera) se ve en el conjunto de Cantor, que vuelve en el Ejercicio 1.7.21, postergado."
+  },
+  {
+    "objectID": "g/G-01-lectura.html#puente-a-cálculo-avanzado",
+    "href": "g/G-01-lectura.html#puente-a-cálculo-avanzado",
+    "title": "G-01 · Espacios métricos, a la manera de la geometría métrica",
+    "section": "Puente a Cálculo Avanzado",
+    "text": "Puente a Cálculo Avanzado\nLos PDF de CA están en ../Calculo_avanzado/PDF/Teoricas/.\n\n\n\n\n\n\n\n\nAcá\nEn CA\nRelación\n\n\n\n\nmétrica con valores en [0,\\infty] (Def. 1.1.1)\nmétrica finita, cap. 2\ngeneraliza: cada clase de puntos a distancia finita es un espacio métrico de CA\n\n\nsemimétrica y cociente X/d (Def. 1.1.4, Prop. 1.1.5)\nrelación de equivalencia y cociente, apéndice A\nes nueva; el cociente es el de conjuntos, con la métrica que baja\n\n\ndistance-preserving / isometry (Def. 1.1.3)\n«isometría» de Pinasco, cap. 8\nmismo objeto, otro nombre: la isometría de CA no pide sobreyectividad, la de BBI sí\n\n\nequivalencia Lipschitz (Def. 1.4.7)\nmétricas equivalentes, cap. 2\nmás fuerte: la de CA pide mismos abiertos; la de BBI conserva además acotación y Cauchy\n\n\n\\operatorname{dil} f (Def. 1.4.1)\nfunciones Lipschitz, cap. 2\nla menor constante de Lipschitz, con nombre\n\n\nProp. 1.5.9 (extensión desde un denso)\nextensión de una uniformemente continua desde un denso, cap. 8\nla de CA es más general; la de BBI agrega que se conserva la dilatación\n\n\ncompletación por sucesiones de Cauchy (Teorema 1.5.10)\ncompletación por inmersión en C(E), cap. 8\notra construcción del mismo objeto; la unicidad sale igual, por extensión desde un denso\n\n\n\\varepsilon-red, totalmente acotado (Def. 1.6.1)\nconjuntos totalmente acotados, cap. 6\nlo mismo; los \\varepsilon-separados son nuevos\n\n\nTeorema 1.6.5 y Lema de Lebesgue 1.6.11\ncaracterizaciones de la compacidad y número de Lebesgue, cap. 6\nlo mismo\n\n\n\\ell^\\infty(X) (Ejemplo 1.2.15)\nB(E) con d_\\infty, cap. 8\nlo mismo, con otro nombre"
+  },
+  {
+    "objectID": "index.html#el-tema",
+    "href": "index.html#el-tema",
+    "title": "Cuando el baricentro no es único",
+    "section": "El tema",
+    "text": "El tema\nDado un espacio métrico (X,d) y una probabilidad P sobre X, el baricentro de P es el punto que minimiza F(x)=\\int d(x,y)^2\\,dP(y). En \\mathbb R^n es la esperanza; en un espacio métrico cualquiera puede haber varios, y en el círculo, en la esfera o en espacios de Wasserstein eso es lo habitual.\nSi el baricentro es uno solo, el de la muestra converge a él: lo probaron Ziezold, Bhattacharya–Patrangenaru y Sturm. Si hay varios, se sabe que el de la muestra termina cerca del conjunto de baricentros, pero no cómo se reparte entre ellos. Esa es la pregunta del plan."
+  },
+  {
+    "objectID": "index.html#cómo-estudio",
+    "href": "index.html#cómo-estudio",
+    "title": "Cuando el baricentro no es único",
+    "section": "Cómo estudio",
+    "text": "Cómo estudio\nLos primeros meses son de formación. Lo organizo como una materia, en los cuatro ejes de arriba, cada uno con su libro de base. Cada unidad tiene una guía de lectura y un tablero de ejercicios, y cada eje, una guía con todos los enunciados.\nHasta rendir Cálculo Avanzado, a fines de febrero, le dedico unas diez horas por semana. Después, más. En abril empiezo Análisis Real en el DM.\nEl orden de las unidades y en qué etapa va cada una está en el trayecto."
+  },
+  {
+    "objectID": "index.html#datos",
+    "href": "index.html#datos",
+    "title": "Cuando el baricentro no es único",
+    "section": "Datos",
+    "text": "Datos\n\n\n\n\n\n\n\nDirector\nPablo\n\n\nCodirector\nSergio\n\n\nLugar\nIMAS (UBA–CONICET)\n\n\nInicio\nabril de 2027\n\n\nPlan de beca\nBaricentros empíricos y medias inductivas en espacios métricos medidos en ausencia de unicidad (CONICET)\n\n\n\nCon Pablo y Sergio nos juntamos cada tanto a ver cómo va. Lo que preparo para cada encuentro y lo que se decide queda en Encuentros."
+  },
+  {
+    "objectID": "l/L-01-lectura.html",
+    "href": "l/L-01-lectura.html",
+    "title": "L-01 · Espacios geodésicos y funciones convexas",
+    "section": "",
+    "text": "Ejercicios: tablero de L-01\nTexto: K.-T. Sturm, Probability measures on metric spaces of nonpositive curvature (Contemp. Math., 2003), §1 «Geodesic Spaces», pp. 2–4. Está en Bibliografia/Papers/. Las páginas son las del PDF del repo, que es el preprint: la página impresa coincide con la del PDF.\nTiempo estimado: dos semanas a ~2 h por semana, con las lecturas de afuera y los ejercicios.\nCuánto se lee con lo de CA: casi todo. El §1 usa espacios métricos, completitud, compacidad y semicontinuidad, todo de CA. Lo nuevo son tres palabras (longitud de una curva, espacio de longitud, espacio geodésico), que el paper define en la misma página. El último párrafo, sobre funciones medibles a valores en un espacio métrico, pide M-01 §1.3. El §1 no usa curvatura: NPC, CAT(0) y comparación de triángulos aparecen recién en el §2 (L-02)."
+  },
+  {
+    "objectID": "l/L-01-lectura.html#qué-leer-en-orden",
+    "href": "l/L-01-lectura.html#qué-leer-en-orden",
+    "title": "L-01 · Espacios geodésicos y funciones convexas",
+    "section": "Qué leer, en orden",
+    "text": "Qué leer, en orden\n\n\n\n\n\n\n\n\nParte\nPág.\nQué es\n\n\n\n\nCurvas, longitud, geodésicas\n2\nlongitud L_d(\\gamma) como supremo sobre particiones; geodésica = curva que realiza la distancia entre cualquier par de sus puntos\n\n\nDef. 1.1\n2\nespacio de longitud (length space) y espacio geodésico\n\n\nProp. 1.2 y prueba\n2\nun completo es geodésico si y solo si todo par de puntos tiene punto medio\n\n\nObs. 1.3\n2\nlo mismo con puntos medios aproximados, para espacios de longitud\n\n\nDef. 1.4\n2\nconjunto convexo y función convexa en un espacio geodésico\n\n\nProp. 1.5 y prueba\n2–3\n\\varphi convexa ⇔ epígrafe convexo; \\varphi s.c.i. ⇔ epígrafe cerrado\n\n\nDef. 1.6\n3\nfunción uniformemente convexa y estrictamente convexa\n\n\nProp. 1.7 y prueba\n3\nuniformemente convexa + s.c.i. en un completo ⇒ minimizador único\n\n\nObs. 1.8\n4\nqué hipótesis alcanzan para unicidad y para existencia\n\n\nDef. 1.9 y Obs. 1.10\n4\nespacio doblemente convexo; geodésicas únicas\n\n\nPárrafo final\n4\nfunciones medibles, elementalmente medibles y fuertemente medibles a valores en N\n\n\n\nEn el PDF, el OCR del texto plano se come algunos símbolos: donde dice \\gamma_0 = \\gamma_1 en la Def. 1.6 y z_0 = z_1 en la prueba de la Prop. 1.7, es \\neq."
+  },
+  {
+    "objectID": "l/L-01-lectura.html#qué-necesitás-de-afuera",
+    "href": "l/L-01-lectura.html#qué-necesitás-de-afuera",
+    "title": "L-01 · Espacios geodésicos y funciones convexas",
+    "section": "Qué necesitás de afuera",
+    "text": "Qué necesitás de afuera\nEl §1 define casi todo lo que usa. Lo que no define, o define con otra palabra que los libros, está acá. Las páginas son impresas, con la del PDF entre paréntesis; los offsets están en el mapa.\nVocabulario, que cambia de libro a libro. Es lo que más confunde al pasar de Sturm a los libros:\n\n\n\n\n\n\n\n\n\nSturm\nBurago–Burago–Ivanov\nBridson–Haefliger\nRiemanniana\n\n\n\n\ngeodesic (minimiza globalmente)\nshortest path (Def. 2.5.15, p. 48)\ngeodesic (Def. I.1.3, p. 4)\ngeodésica minimizante\n\n\n— (solo minimiza localmente)\ngeodesic (Def. 2.5.27, p. 51)\nlocal geodesic\ngeodésica\n\n\nlength space, inner metric space\nlength space, métrica intrinsic (Def. 2.1.6, p. 29)\nlength space (Def. I.3.1, p. 32)\n—\n\n\ngeodesic space\nmétrica strictly intrinsic (p. 30)\ngeodesic space (Def. I.1.3, p. 4)\nuna variedad conexa y completa lo es (Hopf–Rinow)\n\n\ndoubly convex\n—\nmétrica convexa (Prop. II.2.2, p. 176)\n—\n\n\n\n1 · Longitud de una curva. Sturm la define en una línea. La versión con detalle es Burago–Burago–Ivanov (BBI) §2.3.1, Def. 2.3.1, p. 34 (PDF 45), y Prop. 2.3.4 (p. 35), que prueba que la longitud es semicontinua inferiormente.\n2 · Espacios de longitud y geodésicos. BBI §2.1, Def. 2.1.6 (p. 29, PDF 40) y la definición de métrica estrictamente intrínseca (p. 30, PDF 41). Bridson–Haefliger (BH) Def. I.1.3 (p. 4, PDF 27) para geodésico y Def. I.3.1 (p. 32, PDF 55) para longitud.\n3 · Puntos medios. BBI §2.4.3: punto medio (Def. 2.4.7), Lema 2.4.8, \\varepsilon-punto medio (Lema 2.4.10), todos en p. 41 (PDF 52); el criterio para completos es el Teo. 2.4.16 y el Cor. 2.4.17, p. 42 (PDF 53). En BH, la Obs. I.1.4(1), p. 4, y el enunciado al pie de la Def. I.3.1, p. 32. Es el mismo resultado que la Prop. 1.2 y la Obs. 1.3 de Sturm: si querés probar la Prop. 1.2 vos (es S 1.2), leé esto después.\n4 · Parametrización con velocidad constante. BBI Def. 2.5.7 y lo que sigue (p. 45, PDF 56): parametrización natural y velocidad constante; Prop. 2.5.9 (p. 46). En BH, el párrafo final de la Def. I.1.3 (p. 4): linearly reparametrized geodesic. Hace falta por lo que se explica abajo en «Qué mirar», Def. 1.4.\n5 · Producto de espacios métricos. La prueba de la Prop. 1.5 usa N\\times\\mathbb R con la métrica \\hat d((x,r),(y,s))=\\big(d^2(x,y)+|r-s|^2\\big)^{1/2}. BBI §3.6.1, pp. 87–88 (PDF 98–99), con la Prop. 3.6.1. La descripción de las geodésicas del producto, que Sturm usa sin prueba, es BH Prop. I.5.3(3), p. 56 (PDF 79). Si querés probarla vos (es S 1.5), no la leas todavía.\n6 · Geodésicas riemannianas. El primer párrafo del §1 compara con la geometría riemanniana. Lee, Introduction to Riemannian Manifolds, cap. 6, «Geodesics and Minimizing Curves», pp. 151–163 (PDF 163–175): toda curva minimizante es geodésica (Teo. 6.4, p. 157) y las geodésicas minimizan localmente (pp. 158–161). Hopf–Rinow (Teo. 6.19, p. 169) dice cuándo una variedad es un espacio geodésico en el sentido de Sturm. El libro está en ../Geometria-riemanniana/bibliografia/, y el ejemplo de la esfera está en BH Obs. I.1.4(2), p. 4.\n7 · Medibilidad a valores en un espacio métrico. El párrafo final pide σ-álgebra de Borel y función medible: Le Gall §1.1 y §1.3 (Def. 1.8, Prop. 1.10), que son M-01. «Basta mirar preimágenes de abiertos» es la Prop. 1.10 de Le Gall con los abiertos como familia generadora. La equivalencia entre fuertemente medible y medible con imagen separable la manda a [St02], que es Sturm 2002 (también en Bibliografia/Papers/, eje L más adelante). Este párrafo se puede dejar para después de M-01: el §2 no lo usa.\nPara el §2, no para el §1. La Obs. 1.10(ii) cita un teorema de tipo Cartan–Hadamard (local más simplemente conexo da global). La versión para curvatura acotada está en BBI §9.2 (p. 325, PDF 336) y BH II.4 (p. 193, PDF 216); la riemanniana, en las notas de ../Geometria-riemanniana/fuentes/ (Teorema de Hadamard). En primera lectura se acepta como dato."
+  },
+  {
+    "objectID": "l/L-01-lectura.html#qué-mirar-en-cada-parte",
+    "href": "l/L-01-lectura.html#qué-mirar-en-cada-parte",
+    "title": "L-01 · Espacios geodésicos y funciones convexas",
+    "section": "Qué mirar en cada parte",
+    "text": "Qué mirar en cada parte\nGeodésicas (p. 2). La definición de Sturm pide que \\gamma realice la distancia entre cualquier par de sus puntos, no solo entre los extremos. Las dos formulaciones que da (la igualdad triangular en tres puntos y L_d(\\gamma|_{[s,t]})=d(\\gamma_s,\\gamma_t)) son equivalentes; vale la pena ver por qué antes de seguir. El contraste con la geometría riemanniana es el punto 6 de arriba: un arco de círculo máximo en S^2 de longitud mayor que \\pi es geodésica riemanniana y no es geodésica de Sturm.\nDef. 1.1. En un espacio de longitud la distancia es un ínfimo de longitudes; en uno geodésico, ese ínfimo se alcanza. \\mathbb R^2\\setminus\\{0\\} es de longitud y no geodésico (los puntos x y -x no tienen una curva de longitud 2|x| que los una). La Def. 1.1 no pide unicidad, y la Obs. 1.10 dice cuándo se tiene.\nProp. 1.2. La prueba construye la curva sobre los diádicos y la extiende por completitud. Tiene dos pasos afirmados sin prueba: la igualdad en los diádicos («obviously») y la extensión a todo [0,1] («by completeness»). La implicación de ida («it only remains») tampoco está escrita. Las tres cosas son S 1.2. Mirá además qué curva sale: no es cualquier geodésica, sino una recorrida a velocidad constante.\nObs. 1.3. Notá que la condición está escrita con cuadrados de distancias, y no con \\max\\{d(x_0,y),d(x_1,y)\\} como en BBI y BH. Que las dos formas digan lo mismo no está probado en el paper (es S 1.3). La forma con cuadrados es la que va a volver en el §2: la desigualdad NPC (2.1), evaluada en z=x_0 y en z=x_1 y sumada, da exactamente esta condición.\nDef. 1.4 · la convención que el paper no escribe. Con la definición de geodésica de la p. 2, toda reparametrización monótona de una geodésica es otra geodésica. Pero la convexidad de \\varphi\\circ\\gamma depende de la parametrización: en \\mathbb R, \\varphi(x)=x compuesta con \\gamma(t)=t^2 da una función convexa, y compuesta con \\gamma(t)=\\sqrt t, una que no lo es. Así que en la Def. 1.4, en la Def. 1.6 y en todo el paper, una geodésica \\gamma:[0,1]\\to N es de velocidad constante: d(\\gamma_s,\\gamma_t)=|t-s|\\,d(\\gamma_0,\\gamma_1)\\quad\\text{para todos } s,t\\in[0,1]. Con esa convención, \\gamma_{1/2} es un punto medio de \\gamma_0 y \\gamma_1, que es lo que usan la Def. 1.6 y la prueba de la Prop. 1.7. Fijate también que un conjunto convexo tiene que contener todas las geodésicas entre dos de sus puntos, no una: si hay varias, es una condición fuerte.\nProp. 1.5. (i) es la traducción de «\\varphi convexa» a «el epígrafe es convexo» en N\\times\\mathbb R, y la prueba es directa una vez que se sabe cómo son las geodésicas del producto. Eso último es la afirmación del «Hence», que el paper no prueba (punto 5 de arriba, y S 1.5). (ii) es la caracterización de la semicontinuidad inferior por sucesiones: en el epígrafe, «cerrado» se lee como «si (x_n,r_n)\\to(x,r) con \\varphi(x_n)\\le r_n, entonces \\varphi(x)\\le r».\nDef. 1.6. El prototipo de función uniformemente convexa es \\varphi=\\|\\cdot-z\\|^2 en un espacio de Hilbert: la identidad del paralelogramo da la Def. 1.6 con \\eta(r)=r^2/4. Conviene hacer esa cuenta: da la desigualdad (2.1) del §2, con igualdad. Un espacio global NPC va a ser, por definición, uno donde para cada par x_0,x_1 hay un punto y que cumple (2.1) para todo z (Def. 2.1, p. 4).\nProp. 1.7. Es el resultado del §1 que más se usa después: es la razón por la que el baricentro del §4 existe y es único (la Prop. 4.3, p. 14, aplica la Prop. 1.7 a z\\mapsto\\int[d^2(z,x)-d^2(y,x)]\\,q(dx), que para q con segundo momento es \\int d^2(z,x)\\,q(dx) menos una constante). En la prueba, mirá:\n\ndónde entra cada hipótesis: la convexidad uniforme hace que la sucesión minimizante sea de Cauchy; la completitud da el límite; la semicontinuidad inferior hace que el límite sea minimizador. Que \\eta sea estrictamente creciente es lo que permite pasar de \\eta(d(z_n,z_k))\\to0 a d(z_n,z_k)\\to0;\nque en un espacio de Hilbert esta prueba es la del teorema de la proyección sobre un convexo cerrado, con la misma idea;\nque la prueba escribe \\alpha=\\inf\\varphi y lo trata como número real. Que \\alpha no sea -\\infty no se discute en el paper. Si te llama la atención, es pregunta para el chat.\n\nObs. 1.8. Dos afirmaciones sin prueba; son S 1.8. Leela junto con la Prop. 1.7: dice cuánto se puede aflojar cada hipótesis.\nDef. 1.9 y Obs. 1.10. «Doblemente convexo» es convexidad de d como función en N\\times N, con las geodésicas de velocidad constante de N\\times N, que son pares de geodésicas de N. (i) son dos consecuencias cortas (S 1.10). (ii) se acepta como dato (ver «Para el §2»). En el §2 se va a ver que todo espacio global NPC es doblemente convexo (Cor. 2.5, desigualdad (2.6), p. 7), y en BH es la Prop. II.2.2.\nMedibilidad (p. 4). Tres nociones: medible (preimagen de boreliano es medible), elementalmente medible (medible con imagen finita) y fuertemente medible (límite puntual de elementalmente medibles). Las elementalmente medibles hacen el papel de las funciones simples de la teoría de integración (Le Gall cap. 2); en un espacio métrico no hay suma, así que no se las escribe como combinación de indicadoras, sino como funciones con imagen finita. Para leer con M-01 terminado."
+  },
+  {
+    "objectID": "l/L-01-lectura.html#puente-a-cálculo-avanzado",
+    "href": "l/L-01-lectura.html#puente-a-cálculo-avanzado",
+    "title": "L-01 · Espacios geodésicos y funciones convexas",
+    "section": "Puente a Cálculo Avanzado",
+    "text": "Puente a Cálculo Avanzado\n\n\n\n\n\n\n\n\nAcá\nEn CA\nRelación\n\n\n\n\ncompletitud en Prop. 1.2, Obs. 1.3 y Prop. 1.7\nespacios métricos completos, sucesiones de Cauchy\nse usa igual: una sucesión construida (de puntos o de curvas) es de Cauchy y tiene límite\n\n\nsemicontinuidad inferior (Prop. 1.5(ii), Prop. 1.7)\nGuía 3, Ej. 17\nmisma definición; Sturm usa la versión por sucesiones, \\varphi(x)\\le\\liminf\\varphi(x_n)\n\n\nepígrafe cerrado (Prop. 1.5(ii))\ncerrados en un métrico por sucesiones\n«cerrado ⇔ contiene los límites de sus sucesiones», aplicado en N\\times\\mathbb R\n\n\nmétrica producto \\hat d en N\\times\\mathbb R\nmétricas en el producto, Guía 3 «Continuidad y topología producto»\nla métrica euclídea de dos coordenadas; induce la topología producto\n\n\nimagen separable (fuertemente medible)\nseparabilidad\nel mismo concepto, aplicado a f(M)\\subset N\n\n\nProp. 1.7 en un espacio de Hilbert\nteorema de la proyección (si se vio en CA o en Funcional)\nla Prop. 1.7 lo generaliza: misma prueba, sin estructura lineal"
+  },
+  {
+    "objectID": "m/M-01-ejercicios.html",
+    "href": "m/M-01-ejercicios.html",
+    "title": "M-01 · Ejercicios",
+    "section": "",
+    "text": "Lectura: guía de lectura de M-01\nLos enunciados están en los libros, en inglés:\nSe resuelven en ese orden: cada tanda va después de leer su sección.\nSi un libro trae una pista dentro del enunciado, es parte del enunciado: vale leerla."
+  },
+  {
+    "objectID": "m/M-01-ejercicios.html#qué-necesitás-saber-por-tanda",
+    "href": "m/M-01-ejercicios.html#qué-necesitás-saber-por-tanda",
+    "title": "M-01 · Ejercicios",
+    "section": "Qué necesitás saber, por tanda",
+    "text": "Qué necesitás saber, por tanda\n\nTanda 1 · σ-álgebras (después de Le Gall 1.1): definición de σ-álgebra y de álgebra, σ-álgebra generada, σ-álgebra de Borel. Para F 1.3 y LG 1.5, cardinalidad (CA). Para LG 1.3, el espacio C([0,1],\\mathbb R^d) con la norma del supremo y su separabilidad (CA).\nTanda 2 · medidas (después de Le Gall 1.2): definición de medida, Lema 1.7, σ-finitud. Para F 1.12, espacio métrico cociente (CA). F 1.13 y F 1.14 usan la definición de medida semifinita de Folland (p. 25, PDF 38), que Le Gall no trae.\nTanda 3 · funciones medibles (después de Le Gall 1.3): Def. 1.8, Prop. 1.10, Cor. 1.13, Prop. 1.14, \\overline{\\mathbb R} con sus convenciones (0\\cdot\\infty=0). Para LG 1.6 (Egoroff), convergencia puntual y convergencia uniforme (CA).\n§1.4 · clases monótonas: sin ejercicios en esta unidad. El Corolario 1.19 se usa en M-03 para la unicidad de la medida de Lebesgue.\n\nPostergado: LG 1.8 usa la medida de Lebesgue y pasa a M-03."
+  },
+  {
+    "objectID": "m/M-01-ejercicios.html#tandas",
+    "href": "m/M-01-ejercicios.html#tandas",
+    "title": "M-01 · Ejercicios",
+    "section": "Tandas",
+    "text": "Tandas\n\n LG 1.1 · LG 1.2 · F 1.4 · F 1.7 · F 1.9 · F 1.10 · F 1.13 · F 2.1 · F 2.4 · F 2.5 · F 2.8\n F 1.1 · LG 1.5 · F 1.11 · F 1.12 · F 2.2 · F 2.6 · LG 1.4 · LG 1.6\n F 1.3 · F 1.5 · LG 1.3 · F 1.14 · LG 1.7 · F 2.11\n\n\n\n\n\n\n\nNotaDependencias\n\n\n\n\n\n\nF 1.3 y LG 1.5 son el mismo tema (cuán grande puede ser una σ-álgebra). F 1.3 pide más. Con uno de los dos alcanza; si salen los dos, mejor.\nF 1.14 va después de F 1.13 (usa la misma definición).\nF 2.2 supone F 2.1."
+  },
+  {
+    "objectID": "m/M-01-ejercicios.html#tablero",
+    "href": "m/M-01-ejercicios.html#tablero",
+    "title": "M-01 · Ejercicios",
+    "section": "Tablero",
+    "text": "Tablero\n\n\n\n\n\n\n\n\n\n\n\nEj\nTanda\nDif\nInt.\nPista\nEstado\n\n\n\n\nLG 1.1\n1\n\n0\n—\nsin empezar\n\n\nLG 1.2\n1\n\n0\n—\nsin empezar\n\n\nF 1.4\n1\n\n0\n—\nsin empezar\n\n\nF 1.1\n1\n\n0\n—\nsin empezar\n\n\nLG 1.5\n1\n\n0\n—\nsin empezar\n\n\nF 1.3\n1\n\n0\n—\nsin empezar\n\n\nF 1.5\n1\n\n0\n—\nsin empezar\n\n\nLG 1.3\n1\n\n0\n—\nsin empezar\n\n\nF 1.7\n2\n\n0\n—\nsin empezar\n\n\nF 1.9\n2\n\n0\n—\nsin empezar\n\n\nF 1.10\n2\n\n0\n—\nsin empezar\n\n\nF 1.13\n2\n\n0\n—\nsin empezar\n\n\nF 1.11\n2\n\n0\n—\nsin empezar\n\n\nF 1.12\n2\n\n0\n—\nsin empezar\n\n\nF 1.14\n2\n\n0\n—\nsin empezar\n\n\nF 2.1\n3\n\n0\n—\nsin empezar\n\n\nF 2.4\n3\n\n0\n—\nsin empezar\n\n\nF 2.5\n3\n\n0\n—\nsin empezar\n\n\nF 2.8\n3\n\n0\n—\nsin empezar\n\n\nF 2.2\n3\n\n0\n—\nsin empezar\n\n\nF 2.6\n3\n\n0\n—\nsin empezar\n\n\nLG 1.4\n3\n\n0\n—\nsin empezar\n\n\nLG 1.6\n3\n\n0\n—\nsin empezar\n\n\nLG 1.7\n3\n\n0\n—\nsin empezar\n\n\nF 2.11\n3\n\n0\n—\nsin empezar"
+  },
+  {
+    "objectID": "m/index.html",
+    "href": "m/index.html",
+    "title": "Medida",
+    "section": "",
+    "text": "La parte abstracta de Análisis Real: σ-álgebras, medidas, la integral de Lebesgue y sus teoremas de convergencia, L^p, Fubini y Radon–Nikodym. Quiero llegar a la cursada de abril con estas nociones ya vistas. Todo lo demás se apoya acá: la probabilidad que necesito es la de teoría de la medida, y el baricentro se define con una integral contra P.\nLibro de base: Le Gall, Measure Theory, Probability, and Stochastic Processes (Springer, 2022), caps. 1 a 6. Ejercicios y segunda lectura: Folland, Real Analysis (2.ª ed.), caps. 1 a 3 y 6. Para la medida de Lebesgue en \\mathbb R^d vista de forma concreta, Stein–Shakarchi.\nCuando empiece la cursada, este eje pasa a acompañarla."
+  },
+  {
+    "objectID": "m/index.html#unidades",
+    "href": "m/index.html#unidades",
+    "title": "Medida",
+    "section": "Unidades",
+    "text": "Unidades\n\nM-01Espacios medibles, medidas y funciones mediblesLe Gall, cap. 10 de 25 · sin empezar · etapa 1lecturaejercicios\nM-02La integral y los teoremas de convergenciaLe Gall, cap. 2por armar · etapa 1\nM-03Construcción de medidas; la medida de LebesgueLe Gall, cap. 3por armar · etapa 1\nM-04Espacios LpLe Gall, cap. 4por armar · etapa 2\nM-05Medidas producto y FubiniLe Gall, cap. 5por armar · etapa 2\nM-06Medidas con signo y Radon–NikodymLe Gall, cap. 6por armar · etapa 2"
+  },
+  {
+    "objectID": "m/index.html#guía-de-ejercicios",
+    "href": "m/index.html#guía-de-ejercicios",
+    "title": "Medida",
+    "section": "Guía de ejercicios",
+    "text": "Guía de ejercicios\nLos enunciados de todas las unidades de medida, en el orden de los tableros.\nLa guía con los enunciados completos se comparte aparte."
+  },
+  {
+    "objectID": "p/P-01-lectura.html",
+    "href": "p/P-01-lectura.html",
+    "title": "P-01 · Eventos, probabilidad condicional, independencia y variables aleatorias",
+    "section": "",
+    "text": "Ejercicios: tablero de P-01\nTexto base: Grimmett & Stirzaker, Probability and Random Processes (4.ª ed., 2020), caps. 1–2, pp. 1–48 (PDF 14–61; offset +13). Cotejo puntual: Durrett, Probability: Theory and Examples, §1.1–1.3 (pp. 1–15, PDF 14–28), cuando M-01 esté hecha. Las rutas y los offsets están en el mapa.\nTiempo estimado: tres semanas a ~3 h por semana, con los ejercicios.\nQué es esta unidad: el primer curso repasado como probabilista. Casi todo el contenido ya lo viste; lo nuevo es el estándar. Cada enunciado vive en un espacio de probabilidad (\\Omega,\\mathcal F,\\mathbb P) que hay que poder escribir, y cada «independiente» es una igualdad que hay que poder verificar.\nVocabulario: Grimmett y Stirzaker dicen σ-field (como Le Gall) donde la cursada dice σ-álgebra, y null event para un evento de probabilidad cero. Escriben \\mathbb P y \\Omega como todos.\nRelación con M-01: el libro limita la teoría de la medida a propósito (prefacio, p. vii). Lo que en Grimmett y Stirzaker se enuncia sin prueba o se menciona de pasada (σ-álgebra generada, completación, espacio producto, que la función de distribución determina la ley) está probado en Le Gall cap. 1. Acá se enlaza con M-01 en lugar de repetirlo."
+  },
+  {
+    "objectID": "p/P-01-lectura.html#qué-leer-en-orden",
+    "href": "p/P-01-lectura.html#qué-leer-en-orden",
+    "title": "P-01 · Eventos, probabilidad condicional, independencia y variables aleatorias",
+    "section": "Qué leer, en orden",
+    "text": "Qué leer, en orden\n\n\n\n\n\n\n\n\n\n§ G&S\nPágs. (PDF)\nQué es\nEn M-01 / Le Gall\n\n\n\n\n1.1–1.2 Events as sets\n1–4 (14–17)\nespacio muestral, eventos, σ-álgebra (Def. 1.2.5)\nLe Gall 1.1\n\n\n1.3 Probability\n4–8 (17–21)\nmedida de probabilidad (Def. 1.3.1), propiedades (Lema 1.3.4), continuidad (Teo. 1.3.5)\nLe Gall 1.2, Lema 1.7\n\n\n1.4 Conditional probability\n8–12 (21–25)\nprobabilidad condicional (Def. 1.4.1), probabilidad total (Lema 1.4.4)\n—\n\n\n1.5 Independence\n13–14 (26–27)\nindependencia de dos eventos y de familias (Def. 1.5.1), independencia de a pares, independencia condicional\n—\n\n\n1.6 Completeness and product spaces\n15–16 (28–29)\nintersección de σ-álgebras (Lema 1.6.1), espacios completos (Def. 1.6.2), espacio producto\nLe Gall 1.1 (σ-álgebra generada y producto)\n\n\n1.7 Worked examples\n16–21 (29–34)\nejemplos: paseo al azar con absorción, Simpson, falsos positivos\n—\n\n\n2.1 Random variables\n28–32 (41–45)\nvariable aleatoria (Def. 2.1.3), función de distribución (Def. 2.1.4, Lemas 2.1.6 y 2.1.11)\nLe Gall 1.3\n\n\n2.2 The law of averages\n32–34 (45–47)\nla ley débil para eventos independientes (Teo. 2.2.1)\n— (vuelve con las leyes de grandes números)\n\n\n2.3 Discrete and continuous variables\n35–37 (48–50)\ndiscretas y continuas (Defs. 2.3.1 y 2.3.2), una variable que no es ninguna de las dos (Ej. 2.3.5)\n—\n\n\n2.4 Worked examples\n37–40 (50–53)\ndardos: cuentas con funciones de distribución\n—\n\n\n2.5 Random vectors\n40–43 (53–56)\nfunción de distribución conjunta (Def. 2.5.4, Lema 2.5.5), conjuntamente discretas y continuas (Defs. 2.5.9 y 2.5.10)\nLe Gall 1.1, σ-álgebra producto\n\n\n2.6 Monte Carlo simulation\n43–45 (56–58)\nse hojea; sin ejercicios en esta unidad\n—"
+  },
+  {
+    "objectID": "p/P-01-lectura.html#qué-mirar-en-cada-sección",
+    "href": "p/P-01-lectura.html#qué-mirar-en-cada-sección",
+    "title": "P-01 · Eventos, probabilidad condicional, independencia y variables aleatorias",
+    "section": "Qué mirar en cada sección",
+    "text": "Qué mirar en cada sección\n1.2. El libro empieza con el álgebra de conjuntos (cerrada por uniones finitas) y explica con el Ejemplo 1.2.4 por qué hace falta cerrar por uniones numerables: «la primera cara sale en una tirada par» es una unión infinita de eventos. El Ejemplo 1.2.8 dice que, si \\Omega es infinito, el conjunto de partes puede ser «demasiado grande» para asignarle probabilidades razonables, y no lo justifica («for reasons beyond the scope of this book»). El ejemplo que lo justifica es Le Gall 3.4 (un subconjunto no medible de \\mathbb R), que llega en M-03.\n1.3. La Def. 1.3.1 es la de medida de Le Gall con \\mathbb P(\\Omega)=1. Mirá la prueba del Teorema 1.3.5 (continuidad), parte creciente: escribe la unión creciente como unión disjunta de las diferencias A_{i+1}\\setminus A_i y aplica σ-aditividad. Es la misma maniobra del Lema 1.7 de Le Gall. La parte decreciente queda como ejercicio del texto, y va por la escalera como cualquier ejercicio. Le Gall pide medida finita en algún término de la sucesión decreciente; acá la medida total es 1.\n1.4. La Def. 1.4.1 pide \\mathbb P(B)&gt;0. El Lema 1.4.4 (probabilidad total, o «partition theorem») es la herramienta de toda la sección. El Ejemplo 1.4.3 (dos hijos: «al menos uno es varón» contra «el mayor es varón») es el primer lugar donde importa qué evento exactamente se condiciona; los ejercicios de la tanda 2 vuelven sobre eso.\n1.5. La Def. 1.5.1 de independencia de una familia pide la factorización para todo subconjunto finito J\\subseteq I, no solo para el total ni solo para los pares. El Ejemplo 1.5.2 muestra una familia independiente de a pares que no es independiente. La independencia condicional (fórmula 1.5.5, p. 14) es independencia respecto de la medida \\mathbb P(\\,\\cdot\\mid C). El Remark de p. 13 vale anotarlo: disjuntos no es independientes.\n1.6. El libro pide omitirla en una primera lectura; acá se lee porque M-01 ya da la base. - El Lema 1.6.1 (intersección de σ-álgebras) y la construcción de \\sigma(\\mathcal F\\cup\\mathcal G) que sigue son la σ-álgebra generada de Le Gall 1.1. - La completación se enuncia sin prueba («It can be shown», p. 16). - El espacio producto también: que \\mathbb P_{12} se extienda de los rectángulos a \\sigma(\\mathcal F_1\\times\\mathcal F_2) es un teorema de extensión que Le Gall prueba en los caps. 3 y 5. La unicidad de esa extensión es el Corolario 1.19 de Le Gall (M-01, §1.4), porque los rectángulos forman una clase cerrada por intersecciones finitas.\n1.7. Ejemplos resueltos, para leer con lápiz. El Ejemplo 1.7.4 (paseo al azar con barreras absorbentes) arma una ecuación en diferencias condicionando en el primer paso; la idea vuelve en el cap. 3 y en martingalas.\n2.1. La Def. 2.1.3 pide \\{\\omega:X(\\omega)\\le x\\}\\in\\mathcal F para todo x\\in\\mathbb R. Es la medibilidad de Le Gall (Def. 1.8) con un detalle: solo se piden las semirrectas (-\\infty,x]. Que alcance con eso es la Prop. 1.10 de Le Gall, porque las semirrectas generan \\mathcal B(\\mathbb R). Grimmett y Stirzaker no lo dicen; se ve recién con M-01 hecha. - El Lema 2.1.6 da las tres propiedades de una función de distribución. Las partes (a) y (b) están probadas, y en las dos entra el Teorema 1.3.5 o la Def. 1.3.1. La parte (c), la continuidad a derecha, queda como ejercicio del texto: va por la escalera. - La recíproca (toda F con esas tres propiedades es la función de distribución de alguna variable) se afirma en p. 31 sin prueba. Es la construcción de medidas de Stieltjes, Le Gall 3.5 (M-03). - Que F_X determine la ley \\mathbb P\\circ X^{-1} sobre todo \\mathcal B(\\mathbb R) es otra vez el Corolario 1.19 de Le Gall: dos medidas de probabilidad que coinciden en las semirrectas coinciden en los borelianos. La ley es la medida imagen de Le Gall (Def. 1.16).\n2.2. El Teorema 2.2.1 es la ley débil para una sucesión de eventos independientes con la misma probabilidad. La prueba (pp. 33–34) no usa varianza: acota la cola binomial con una exponencial, e^{\\lambda k}\\ge e^{\\lambda n(p+\\varepsilon)} para k\\ge n(p+\\varepsilon), elige \\lambda y llega a la desigualdad de Bernstein (2.2.4), con decaimiento exponencial en n. Después, con Bernstein y la desigualdad de Boole, la fórmula (2.2.6) prueba algo más fuerte que el teorema: la probabilidad de que n^{-1}S_n quede cerca de p para todo n\\ge m a la vez tiende a 1. Es la primera aparición de la ley fuerte, que vuelve en el cap. 7. Fijate también en la frase de pp. 32–33: supone que existe un espacio de probabilidad con infinitos eventos independientes y avisa que no lo construye. La construcción es Le Gall 9.4.\n2.3. Discretas (Def. 2.3.1) y continuas (Def. 2.3.2), y el Ejemplo 2.3.5 de una variable que no es ninguna de las dos. El texto de p. 35 menciona además las variables singulares (con un ejemplo armado sobre el conjunto de Cantor) y las mezclas; vuelven con Radon–Nikodym en el eje M. «Continua» en el sentido del libro quiere decir con densidad, y el libro aclara que eso es más que tener F continua.\n2.5. El Ejemplo 2.5.8 (el alumno aplicado y el vago) muestra que las marginales no determinan la conjunta. Lo que sí la determina es la función de distribución conjunta (Def. 2.5.4), por el mismo argumento de clases monótonas, ahora con los «cuadrantes» (-\\infty,x]\\times(-\\infty,y]."
+  },
+  {
+    "objectID": "p/P-01-lectura.html#puente-a-cálculo-avanzado",
+    "href": "p/P-01-lectura.html#puente-a-cálculo-avanzado",
+    "title": "P-01 · Eventos, probabilidad condicional, independencia y variables aleatorias",
+    "section": "Puente a Cálculo Avanzado",
+    "text": "Puente a Cálculo Avanzado\n\n\n\nAcá\nEn CA\nRelación\n\n\n\n\nσ-álgebra, σ-álgebra generada, \\sigma(\\mathcal F\\cup\\mathcal G) (Lema 1.6.1)\ntopología generada por una subbase\nya está en M-01: la misma construcción, por intersección\n\n\nTeorema 1.3.5 (continuidad de \\mathbb P)\nsucesiones monótonas acotadas convergen\n\\mathbb P(A_n) es una sucesión monótona en [0,1]; el teorema dice que su límite es \\mathbb P(\\lim A_n)\n\n\n\\limsup A_n, \\liminf A_n (Problema 1.8.16)\nlímites de sucesiones de conjuntos\nya está en el puente\n\n\nLema 2.1.6 (función de distribución)\nfunciones monótonas: límites laterales, a lo sumo numerables discontinuidades\nuna función de distribución es monótona y continua a derecha; sus saltos son los átomos \\mathbb P(X=x)&gt;0\n\n\nDef. 2.1.3 (variable aleatoria)\nf continua ⇔ preimagen de abierto es abierto\nmedibilidad con σ-álgebras, comprobada sobre una familia generadora\n\n\ndistancia de Lévy, distancia en variación total (Problema 2.7.13)\nespacios métricos, verificar los axiomas de distancia\nprimera métrica sobre un espacio de distribuciones"
+  },
+  {
+    "objectID": "simulaciones.html",
+    "href": "simulaciones.html",
+    "title": "Simulaciones",
+    "section": "",
+    "text": "Sobre el círculo, con la distancia medida por el arco, tomo una distribución P que pone la mitad de la masa en un arco alrededor del ángulo 0 y la otra mitad en un arco alrededor de \\pi-\\delta. Con \\delta=0, P es simétrica respecto de los dos ejes y la función F(x)=\\int d(x,y)^2\\,dP(y) tiene dos mínimos, cerca de \\pm\\pi/2.\nLa media de una muestra Y_1,\\dots,Y_n minimiza F_n(x)=\\frac1n\\sum_{i=1}^n d(x,Y_i)^2. Con \\delta=0 salta entre los dos baricentros y no se queda en ninguno: termina cerca del conjunto de baricentros, pero como punto no converge. Repetir 400 veces sortea muchas muestras del mismo tamaño y cuenta de qué lado cae la media; por la simetría, tiene que salir mitad y mitad. Con \\delta&gt;0 el baricentro es uno solo y la media se queda cerca de él."
+  },
+  {
+    "objectID": "simulaciones.html#la-media-de-fréchet-en-el-círculo",
+    "href": "simulaciones.html#la-media-de-fréchet-en-el-círculo",
+    "title": "Simulaciones",
+    "section": "",
+    "text": "Sobre el círculo, con la distancia medida por el arco, tomo una distribución P que pone la mitad de la masa en un arco alrededor del ángulo 0 y la otra mitad en un arco alrededor de \\pi-\\delta. Con \\delta=0, P es simétrica respecto de los dos ejes y la función F(x)=\\int d(x,y)^2\\,dP(y) tiene dos mínimos, cerca de \\pm\\pi/2.\nLa media de una muestra Y_1,\\dots,Y_n minimiza F_n(x)=\\frac1n\\sum_{i=1}^n d(x,Y_i)^2. Con \\delta=0 salta entre los dos baricentros y no se queda en ninguno: termina cerca del conjunto de baricentros, pero como punto no converge. Repetir 400 veces sortea muchas muestras del mismo tamaño y cuenta de qué lado cae la media; por la simetría, tiene que salir mitad y mitad. Con \\delta&gt;0 el baricentro es uno solo y la media se queda cerca de él."
+  }
+]

@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.19">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>L-01 · Espacios geodésicos y funciones convexas – Medias de Fréchet</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-f78e77189fd14508039200815f341496.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-d998d25e5a03bea54fd11244c8a7b592.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "language": {
+    "search-no-results-text": "No se han encontrado resultados",
+    "search-matching-documents-text": "documentos encontrados",
+    "search-copy-link-title": "Copiar el enlace en la búsqueda",
+    "search-hide-matches-text": "Ocultar resultados adicionales",
+    "search-more-match-text": "resultado adicional en este documento",
+    "search-more-matches-text": "resultados adicionales en este documento",
+    "search-clear-button-title": "Borrar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Buscar"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Instrument+Serif:ital@0;1&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;display=swap" rel="stylesheet">
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script><script src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
+  <script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+  </script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.css">
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="floating nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">Medias de Fréchet</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Buscar"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Navegación de palanca" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../trayecto.html"> 
+<span class="menu-text">Trayecto</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../m/index.html"> 
+<span class="menu-text">Medida</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../p/index.html"> 
+<span class="menu-text">Probabilidad</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../g/index.html"> 
+<span class="menu-text">Geometría</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../l/index.html"> 
+<span class="menu-text">Lecturas</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../encuentros/index.html"> 
+<span class="menu-text">Encuentros</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../simulaciones.html"> 
+<span class="menu-text">Simulaciones</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../biblioteca/index.html"> 
+<span class="menu-text">Biblioteca</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-cuaderno" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Cuaderno</span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-cuaderno">    
+        <li>
+    <a class="dropdown-item" href="../cuaderno/brujula.html">
+ <span class="dropdown-text">Brújula</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../cuaderno/preguntas.html">
+ <span class="dropdown-text">Preguntas para los directores</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../cuaderno/errores.html">
+ <span class="dropdown-text">Errores recurrentes</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../cuaderno/pedido.html">
+ <span class="dropdown-text">Pedido de bibliografía</span></a>
+  </li>  
+    </ul>
+  </li>
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">En esta página</h2>
+   
+  <ul>
+  <li><a href="#qué-leer-en-orden" id="toc-qué-leer-en-orden" class="nav-link active" data-scroll-target="#qué-leer-en-orden">Qué leer, en orden</a></li>
+  <li><a href="#qué-necesitás-de-afuera" id="toc-qué-necesitás-de-afuera" class="nav-link" data-scroll-target="#qué-necesitás-de-afuera">Qué necesitás de afuera</a></li>
+  <li><a href="#qué-mirar-en-cada-parte" id="toc-qué-mirar-en-cada-parte" class="nav-link" data-scroll-target="#qué-mirar-en-cada-parte">Qué mirar en cada parte</a></li>
+  <li><a href="#puente-a-cálculo-avanzado" id="toc-puente-a-cálculo-avanzado" class="nav-link" data-scroll-target="#puente-a-cálculo-avanzado">Puente a Cálculo Avanzado</a></li>
+  </ul>
+</nav>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<p class="eyebrow">Eje L · Lecturas</p>
+<h1 class="title">L-01 · Espacios geodésicos y funciones convexas</h1>
+</div>
+</header>
+
+
+
+<p>Ejercicios: <a href="../l/L-01-ejercicios.html">tablero de L-01</a></p>
+<p><strong>Texto:</strong> K.-T. Sturm, <em>Probability measures on metric spaces of nonpositive curvature</em> (Contemp. Math., 2003), §1 «Geodesic Spaces», pp.&nbsp;2–4. Está en <code>Bibliografia/Papers/</code>. Las páginas son las del PDF del repo, que es el preprint: la página impresa coincide con la del PDF.</p>
+<p><strong>Tiempo estimado:</strong> dos semanas a ~2 h por semana, con las lecturas de afuera y los ejercicios.</p>
+<p><strong>Cuánto se lee con lo de CA:</strong> casi todo. El §1 usa espacios métricos, completitud, compacidad y semicontinuidad, todo de CA. Lo nuevo son tres palabras (longitud de una curva, espacio de longitud, espacio geodésico), que el paper define en la misma página. El último párrafo, sobre funciones medibles a valores en un espacio métrico, pide M-01 §1.3. <strong>El §1 no usa curvatura</strong>: NPC, CAT(0) y comparación de triángulos aparecen recién en el §2 (L-02).</p>
+<hr>
+<section id="qué-leer-en-orden" class="level2">
+<h2 data-anchor-id="qué-leer-en-orden">Qué leer, en orden</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Parte</th>
+<th>Pág.</th>
+<th>Qué es</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Curvas, longitud, geodésicas</td>
+<td>2</td>
+<td>longitud <span class="math inline">L_d(\gamma)</span> como supremo sobre particiones; geodésica = curva que realiza la distancia entre cualquier par de sus puntos</td>
+</tr>
+<tr class="even">
+<td>Def. 1.1</td>
+<td>2</td>
+<td>espacio de longitud (<em>length space</em>) y espacio geodésico</td>
+</tr>
+<tr class="odd">
+<td>Prop. 1.2 y prueba</td>
+<td>2</td>
+<td>un completo es geodésico si y solo si todo par de puntos tiene punto medio</td>
+</tr>
+<tr class="even">
+<td>Obs. 1.3</td>
+<td>2</td>
+<td>lo mismo con puntos medios aproximados, para espacios de longitud</td>
+</tr>
+<tr class="odd">
+<td>Def. 1.4</td>
+<td>2</td>
+<td>conjunto convexo y función convexa en un espacio geodésico</td>
+</tr>
+<tr class="even">
+<td>Prop. 1.5 y prueba</td>
+<td>2–3</td>
+<td><span class="math inline">\varphi</span> convexa ⇔ epígrafe convexo; <span class="math inline">\varphi</span> s.c.i. ⇔ epígrafe cerrado</td>
+</tr>
+<tr class="odd">
+<td>Def. 1.6</td>
+<td>3</td>
+<td>función uniformemente convexa y estrictamente convexa</td>
+</tr>
+<tr class="even">
+<td>Prop. 1.7 y prueba</td>
+<td>3</td>
+<td>uniformemente convexa + s.c.i. en un completo ⇒ minimizador único</td>
+</tr>
+<tr class="odd">
+<td>Obs. 1.8</td>
+<td>4</td>
+<td>qué hipótesis alcanzan para unicidad y para existencia</td>
+</tr>
+<tr class="even">
+<td>Def. 1.9 y Obs. 1.10</td>
+<td>4</td>
+<td>espacio doblemente convexo; geodésicas únicas</td>
+</tr>
+<tr class="odd">
+<td>Párrafo final</td>
+<td>4</td>
+<td>funciones medibles, elementalmente medibles y fuertemente medibles a valores en <span class="math inline">N</span></td>
+</tr>
+</tbody>
+</table>
+<p>En el PDF, el OCR del texto plano se come algunos símbolos: donde dice <span class="math inline">\gamma_0 = \gamma_1</span> en la Def. 1.6 y <span class="math inline">z_0 = z_1</span> en la prueba de la Prop. 1.7, es <span class="math inline">\neq</span>.</p>
+</section>
+<section id="qué-necesitás-de-afuera" class="level2">
+<h2 data-anchor-id="qué-necesitás-de-afuera">Qué necesitás de afuera</h2>
+<p>El §1 define casi todo lo que usa. Lo que no define, o define con otra palabra que los libros, está acá. Las páginas son impresas, con la del PDF entre paréntesis; los offsets están en el mapa.</p>
+<p><strong>Vocabulario, que cambia de libro a libro.</strong> Es lo que más confunde al pasar de Sturm a los libros:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Sturm</th>
+<th>Burago–Burago–Ivanov</th>
+<th>Bridson–Haefliger</th>
+<th>Riemanniana</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><em>geodesic</em> (minimiza globalmente)</td>
+<td><em>shortest path</em> (Def. 2.5.15, p.&nbsp;48)</td>
+<td><em>geodesic</em> (Def. I.1.3, p.&nbsp;4)</td>
+<td>geodésica minimizante</td>
+</tr>
+<tr class="even">
+<td>— (solo minimiza localmente)</td>
+<td><em>geodesic</em> (Def. 2.5.27, p.&nbsp;51)</td>
+<td><em>local geodesic</em></td>
+<td>geodésica</td>
+</tr>
+<tr class="odd">
+<td><em>length space</em>, <em>inner metric space</em></td>
+<td><em>length space</em>, métrica <em>intrinsic</em> (Def. 2.1.6, p.&nbsp;29)</td>
+<td><em>length space</em> (Def. I.3.1, p.&nbsp;32)</td>
+<td>—</td>
+</tr>
+<tr class="even">
+<td><em>geodesic space</em></td>
+<td>métrica <em>strictly intrinsic</em> (p.&nbsp;30)</td>
+<td><em>geodesic space</em> (Def. I.1.3, p.&nbsp;4)</td>
+<td>una variedad conexa y completa lo es (Hopf–Rinow)</td>
+</tr>
+<tr class="odd">
+<td><em>doubly convex</em></td>
+<td>—</td>
+<td>métrica convexa (Prop. II.2.2, p.&nbsp;176)</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p><strong>1 · Longitud de una curva.</strong> Sturm la define en una línea. La versión con detalle es Burago–Burago–Ivanov (BBI) §2.3.1, Def. 2.3.1, p.&nbsp;34 (PDF 45), y Prop. 2.3.4 (p.&nbsp;35), que prueba que la longitud es semicontinua inferiormente.</p>
+<p><strong>2 · Espacios de longitud y geodésicos.</strong> BBI §2.1, Def. 2.1.6 (p.&nbsp;29, PDF 40) y la definición de métrica estrictamente intrínseca (p.&nbsp;30, PDF 41). Bridson–Haefliger (BH) Def. I.1.3 (p.&nbsp;4, PDF 27) para geodésico y Def. I.3.1 (p.&nbsp;32, PDF 55) para longitud.</p>
+<p><strong>3 · Puntos medios.</strong> BBI §2.4.3: punto medio (Def. 2.4.7), Lema 2.4.8, <span class="math inline">\varepsilon</span>-punto medio (Lema 2.4.10), todos en p.&nbsp;41 (PDF 52); el criterio para completos es el Teo. 2.4.16 y el Cor. 2.4.17, p.&nbsp;42 (PDF 53). En BH, la Obs. I.1.4(1), p.&nbsp;4, y el enunciado al pie de la Def. I.3.1, p.&nbsp;32. <strong>Es el mismo resultado que la Prop. 1.2 y la Obs. 1.3 de Sturm</strong>: si querés probar la Prop. 1.2 vos (es S 1.2), leé esto después.</p>
+<p><strong>4 · Parametrización con velocidad constante.</strong> BBI Def. 2.5.7 y lo que sigue (p.&nbsp;45, PDF 56): parametrización natural y velocidad constante; Prop. 2.5.9 (p.&nbsp;46). En BH, el párrafo final de la Def. I.1.3 (p.&nbsp;4): <em>linearly reparametrized geodesic</em>. Hace falta por lo que se explica abajo en «Qué mirar», Def. 1.4.</p>
+<p><strong>5 · Producto de espacios métricos.</strong> La prueba de la Prop. 1.5 usa <span class="math inline">N\times\mathbb R</span> con la métrica <span class="math inline">\hat d((x,r),(y,s))=\big(d^2(x,y)+|r-s|^2\big)^{1/2}</span>. BBI §3.6.1, pp.&nbsp;87–88 (PDF 98–99), con la Prop. 3.6.1. La descripción de las geodésicas del producto, que Sturm usa sin prueba, es BH Prop. I.5.3(3), p.&nbsp;56 (PDF 79). <strong>Si querés probarla vos (es S 1.5), no la leas todavía.</strong></p>
+<p><strong>6 · Geodésicas riemannianas.</strong> El primer párrafo del §1 compara con la geometría riemanniana. Lee, <em>Introduction to Riemannian Manifolds</em>, cap. 6, «Geodesics and Minimizing Curves», pp.&nbsp;151–163 (PDF 163–175): toda curva minimizante es geodésica (Teo. 6.4, p.&nbsp;157) y las geodésicas minimizan localmente (pp.&nbsp;158–161). Hopf–Rinow (Teo. 6.19, p.&nbsp;169) dice cuándo una variedad es un espacio geodésico en el sentido de Sturm. El libro está en <code>../Geometria-riemanniana/bibliografia/</code>, y el ejemplo de la esfera está en BH Obs. I.1.4(2), p.&nbsp;4.</p>
+<p><strong>7 · Medibilidad a valores en un espacio métrico.</strong> El párrafo final pide σ-álgebra de Borel y función medible: Le Gall §1.1 y §1.3 (Def. 1.8, Prop. 1.10), que son <a href="../m/M-01-lectura.html">M-01</a>. «Basta mirar preimágenes de abiertos» es la Prop. 1.10 de Le Gall con los abiertos como familia generadora. La equivalencia entre fuertemente medible y medible con imagen separable la manda a [St02], que es Sturm 2002 (también en <code>Bibliografia/Papers/</code>, eje L más adelante). <strong>Este párrafo se puede dejar para después de M-01</strong>: el §2 no lo usa.</p>
+<p><strong>Para el §2, no para el §1.</strong> La Obs. 1.10(ii) cita un teorema de tipo Cartan–Hadamard (local más simplemente conexo da global). La versión para curvatura acotada está en BBI §9.2 (p.&nbsp;325, PDF 336) y BH II.4 (p.&nbsp;193, PDF 216); la riemanniana, en las notas de <code>../Geometria-riemanniana/fuentes/</code> (Teorema de Hadamard). En primera lectura se acepta como dato.</p>
+</section>
+<section id="qué-mirar-en-cada-parte" class="level2">
+<h2 data-anchor-id="qué-mirar-en-cada-parte">Qué mirar en cada parte</h2>
+<p><strong>Geodésicas (p.&nbsp;2).</strong> La definición de Sturm pide que <span class="math inline">\gamma</span> realice la distancia entre <strong>cualquier</strong> par de sus puntos, no solo entre los extremos. Las dos formulaciones que da (la igualdad triangular en tres puntos y <span class="math inline">L_d(\gamma|_{[s,t]})=d(\gamma_s,\gamma_t)</span>) son equivalentes; vale la pena ver por qué antes de seguir. El contraste con la geometría riemanniana es el punto 6 de arriba: un arco de círculo máximo en <span class="math inline">S^2</span> de longitud mayor que <span class="math inline">\pi</span> es geodésica riemanniana y no es geodésica de Sturm.</p>
+<p><strong>Def. 1.1.</strong> En un espacio de longitud la distancia es un ínfimo de longitudes; en uno geodésico, ese ínfimo se alcanza. <span class="math inline">\mathbb R^2\setminus\{0\}</span> es de longitud y no geodésico (los puntos <span class="math inline">x</span> y <span class="math inline">-x</span> no tienen una curva de longitud <span class="math inline">2|x|</span> que los una). La Def. 1.1 no pide unicidad, y la Obs. 1.10 dice cuándo se tiene.</p>
+<p><strong>Prop. 1.2.</strong> La prueba construye la curva sobre los diádicos y la extiende por completitud. Tiene dos pasos afirmados sin prueba: la igualdad en los diádicos («obviously») y la extensión a todo <span class="math inline">[0,1]</span> («by completeness»). La implicación de ida («it only remains») tampoco está escrita. Las tres cosas son S 1.2. Mirá además <strong>qué curva</strong> sale: no es cualquier geodésica, sino una recorrida a velocidad constante.</p>
+<p><strong>Obs. 1.3.</strong> Notá que la condición está escrita con <strong>cuadrados</strong> de distancias, y no con <span class="math inline">\max\{d(x_0,y),d(x_1,y)\}</span> como en BBI y BH. Que las dos formas digan lo mismo no está probado en el paper (es S 1.3). La forma con cuadrados es la que va a volver en el §2: la desigualdad NPC (2.1), evaluada en <span class="math inline">z=x_0</span> y en <span class="math inline">z=x_1</span> y sumada, da exactamente esta condición.</p>
+<p><strong>Def. 1.4 · la convención que el paper no escribe.</strong> Con la definición de geodésica de la p.&nbsp;2, toda reparametrización monótona de una geodésica es otra geodésica. Pero la convexidad de <span class="math inline">\varphi\circ\gamma</span> <strong>depende de la parametrización</strong>: en <span class="math inline">\mathbb R</span>, <span class="math inline">\varphi(x)=x</span> compuesta con <span class="math inline">\gamma(t)=t^2</span> da una función convexa, y compuesta con <span class="math inline">\gamma(t)=\sqrt t</span>, una que no lo es. Así que en la Def. 1.4, en la Def. 1.6 y en todo el paper, una geodésica <span class="math inline">\gamma:[0,1]\to N</span> es <strong>de velocidad constante</strong>: <span class="math display">d(\gamma_s,\gamma_t)=|t-s|\,d(\gamma_0,\gamma_1)\quad\text{para todos } s,t\in[0,1].</span> Con esa convención, <span class="math inline">\gamma_{1/2}</span> es un punto medio de <span class="math inline">\gamma_0</span> y <span class="math inline">\gamma_1</span>, que es lo que usan la Def. 1.6 y la prueba de la Prop. 1.7. Fijate también que un conjunto convexo tiene que contener <strong>todas</strong> las geodésicas entre dos de sus puntos, no una: si hay varias, es una condición fuerte.</p>
+<p><strong>Prop. 1.5.</strong> (i) es la traducción de «<span class="math inline">\varphi</span> convexa» a «el epígrafe es convexo» en <span class="math inline">N\times\mathbb R</span>, y la prueba es directa una vez que se sabe cómo son las geodésicas del producto. Eso último es la afirmación del «Hence», que el paper no prueba (punto 5 de arriba, y S 1.5). (ii) es la caracterización de la semicontinuidad inferior por sucesiones: en el epígrafe, «cerrado» se lee como «si <span class="math inline">(x_n,r_n)\to(x,r)</span> con <span class="math inline">\varphi(x_n)\le r_n</span>, entonces <span class="math inline">\varphi(x)\le r</span>».</p>
+<p><strong>Def. 1.6.</strong> El prototipo de función uniformemente convexa es <span class="math inline">\varphi=\|\cdot-z\|^2</span> en un espacio de Hilbert: la identidad del paralelogramo da la Def. 1.6 con <span class="math inline">\eta(r)=r^2/4</span>. Conviene hacer esa cuenta: da la desigualdad (2.1) del §2, con igualdad. Un espacio global NPC va a ser, por definición, uno donde para cada par <span class="math inline">x_0,x_1</span> hay un punto <span class="math inline">y</span> que cumple (2.1) para todo <span class="math inline">z</span> (Def. 2.1, p.&nbsp;4).</p>
+<p><strong>Prop. 1.7.</strong> Es el resultado del §1 que más se usa después: es la razón por la que el <strong>baricentro</strong> del §4 existe y es único (la Prop. 4.3, p.&nbsp;14, aplica la Prop. 1.7 a <span class="math inline">z\mapsto\int[d^2(z,x)-d^2(y,x)]\,q(dx)</span>, que para <span class="math inline">q</span> con segundo momento es <span class="math inline">\int d^2(z,x)\,q(dx)</span> menos una constante). En la prueba, mirá:</p>
+<ul>
+<li><strong>dónde entra cada hipótesis</strong>: la convexidad uniforme hace que la sucesión minimizante sea de Cauchy; la completitud da el límite; la semicontinuidad inferior hace que el límite sea minimizador. Que <span class="math inline">\eta</span> sea estrictamente creciente es lo que permite pasar de <span class="math inline">\eta(d(z_n,z_k))\to0</span> a <span class="math inline">d(z_n,z_k)\to0</span>;</li>
+<li>que en un espacio de Hilbert esta prueba es la del teorema de la proyección sobre un convexo cerrado, con la misma idea;</li>
+<li>que la prueba escribe <span class="math inline">\alpha=\inf\varphi</span> y lo trata como número real. Que <span class="math inline">\alpha</span> no sea <span class="math inline">-\infty</span> no se discute en el paper. Si te llama la atención, es pregunta para el chat.</li>
+</ul>
+<p><strong>Obs. 1.8.</strong> Dos afirmaciones sin prueba; son S 1.8. Leela junto con la Prop. 1.7: dice cuánto se puede aflojar cada hipótesis.</p>
+<p><strong>Def. 1.9 y Obs. 1.10.</strong> «Doblemente convexo» es convexidad de <span class="math inline">d</span> como función en <span class="math inline">N\times N</span>, con las geodésicas de velocidad constante de <span class="math inline">N\times N</span>, que son pares de geodésicas de <span class="math inline">N</span>. (i) son dos consecuencias cortas (S 1.10). (ii) se acepta como dato (ver «Para el §2»). En el §2 se va a ver que todo espacio global NPC es doblemente convexo (Cor. 2.5, desigualdad (2.6), p.&nbsp;7), y en BH es la Prop. II.2.2.</p>
+<p><strong>Medibilidad (p.&nbsp;4).</strong> Tres nociones: medible (preimagen de boreliano es medible), elementalmente medible (medible con imagen finita) y fuertemente medible (límite puntual de elementalmente medibles). Las elementalmente medibles hacen el papel de las funciones simples de la teoría de integración (Le Gall cap. 2); en un espacio métrico no hay suma, así que no se las escribe como combinación de indicadoras, sino como funciones con imagen finita. Para leer con M-01 terminado.</p>
+</section>
+<section id="puente-a-cálculo-avanzado" class="level2">
+<h2 data-anchor-id="puente-a-cálculo-avanzado">Puente a Cálculo Avanzado</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Acá</th>
+<th>En CA</th>
+<th>Relación</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>completitud en Prop. 1.2, Obs. 1.3 y Prop. 1.7</td>
+<td>espacios métricos completos, sucesiones de Cauchy</td>
+<td>se usa igual: una sucesión construida (de puntos o de curvas) es de Cauchy y tiene límite</td>
+</tr>
+<tr class="even">
+<td>semicontinuidad inferior (Prop. 1.5(ii), Prop. 1.7)</td>
+<td>Guía 3, Ej. 17</td>
+<td>misma definición; Sturm usa la versión por sucesiones, <span class="math inline">\varphi(x)\le\liminf\varphi(x_n)</span></td>
+</tr>
+<tr class="odd">
+<td>epígrafe cerrado (Prop. 1.5(ii))</td>
+<td>cerrados en un métrico por sucesiones</td>
+<td>«cerrado ⇔ contiene los límites de sus sucesiones», aplicado en <span class="math inline">N\times\mathbb R</span></td>
+</tr>
+<tr class="even">
+<td>métrica producto <span class="math inline">\hat d</span> en <span class="math inline">N\times\mathbb R</span></td>
+<td>métricas en el producto, Guía 3 «Continuidad y topología producto»</td>
+<td>la métrica euclídea de dos coordenadas; induce la topología producto</td>
+</tr>
+<tr class="odd">
+<td>imagen separable (fuertemente medible)</td>
+<td>separabilidad</td>
+<td>el mismo concepto, aplicado a <span class="math inline">f(M)\subset N</span></td>
+</tr>
+<tr class="even">
+<td>Prop. 1.7 en un espacio de Hilbert</td>
+<td>teorema de la proyección (si se vio en CA o en Funcional)</td>
+<td>la Prop. 1.7 lo generaliza: misma prueba, sin estructura lineal</td>
+</tr>
+</tbody>
+</table>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/agustinpatxot\.github\.io\/phd");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Agustín Patxot · doctorado en matemática, FCEN–UBA</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>Generado desde el vault con Quarto</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+<script src="../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>
