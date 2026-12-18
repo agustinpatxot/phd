@@ -11,35 +11,21 @@
     "href": "trayecto.html#contenidos",
     "title": "Recorrido",
     "section": "Contenidos",
-    "text": "Contenidos\nPreparaciónDiciembre, enero y febreroMedidaEspacios medibles, medidas y funciones mediblesLa integral y los teoremas de convergenciaConstrucción de medidas; la medida de LebesgueProbabilidadEventos, probabilidad condicional, independencia y variables aleatoriasVariables aleatorias discretasGeometría métricaEspacios métricos, a la manera de la geometría métricaEspacios de longitudLecturasEspacios geodésicos y funciones convexasEspacios NPC globalesHorizonteA partir de marzo de 2027CursadasAnálisis Real (DM) · confirmadaTeoría Geométrica de la Medida (optativa del DM) · a confirmarMedidaEspacios LpMedidas producto y FubiniMedidas con signo y Radon–NikodymCambio de variables en ℝdProbabilidadVariables aleatorias continuasFunciones generatrices y característicasConvergencia de variables aleatoriasFundamentos de la probabilidad con medidaIndependenciaConvergencia: leyes de grandes números y TCLEsperanza condicionalGeometría métricaConstrucciones: pegados, cocientes, productosCurvatura no positiva: espacios CAT(0)Centros de masa en curvatura no positivaLecturasBaricentrosMedias convexasMedias intrínsecas y extrínsecas en variedadesTeoremas límite para conjuntos de medias de FréchetEl TCL para medias en variedades"
+    "text": "Contenidos\nPreparaciónDiciembre, enero y febreroMedidaEspacios medibles, medidas y funciones mediblesLa integral y los teoremas de convergenciaConstrucción de medidas; la medida de LebesgueGeometría métricaEspacios métricos, a la manera de la geometría métricaEspacios de longitudLecturasEspacios geodésicos y funciones convexasEspacios NPC globalesHorizonteA partir de marzo de 2027CursadasAnálisis Real (DM) · confirmadaTeoría Geométrica de la Medida (optativa del DM) · a confirmarMedidaEspacios LpMedidas producto y FubiniMedidas con signo y Radon–NikodymCambio de variables en ℝdProbabilidadEspacios de probabilidad, variables aleatorias y sus leyesMomentos, función característica y transformadasIndependenciaModos de convergencia y ley fuerte de los grandes númerosConvergencia en distribución y teorema central del límiteEsperanza condicionalMartingalasGeometría métricaConstrucciones: pegados, cocientes, productosCurvatura no positiva: espacios CAT(0)Centros de masa en curvatura no positivaLecturasBaricentrosMedias convexasMedias intrínsecas y extrínsecas en variedadesTeoremas límite para conjuntos de medias de FréchetEl TCL para medias en variedades"
   },
   {
     "objectID": "p/index.html",
     "href": "p/index.html",
     "title": "Probabilidad",
     "section": "",
-    "text": "Mi formación en probabilidad viene a través del curso Métodos Estadísticos de Física Experimental y lo que suele verse en un curso usual de Mecánica Estadística, ambos dictados por el Departamento de Física. En ambos, el enfoque es físico, y consta principalmente de saber plantear y resolver problemas relevantes para estas áreas. Por lo tanto, tengo que cubrir algunos aspectos un poco más formales de la teoría. De ello consta esta primera unidad de probabilidad. La idea es repasar los conceptos conocidos, darle un enfoque más riguroso matemáticamente y recuperar un poco la intuición probabilística desgastada con el pasar del tiempo. Luego, a medida que avanza el eje M, pasaré al estudio riguroso propiamente dicho, con teoría de la medida.\nTexto principal: Grimmett y Stirzaker, Probability and Random Processes (4.ª ed.), caps. 1 a 5 y 7.\nProbabilidad con teoría de la medida: Le Gall, parte II (caps. 8 a 11).\nPara cotejar: Durrett, Probability: Theory and Examples, caps. 1 a 4."
-  },
-  {
-    "objectID": "p/index.html#preparación-diciembre-enero-y-febrero",
-    "href": "p/index.html#preparación-diciembre-enero-y-febrero",
-    "title": "Probabilidad",
-    "section": "Preparación · diciembre, enero y febrero",
-    "text": "Preparación · diciembre, enero y febrero\n\nP-01Eventos, probabilidad condicional, independencia y variables aleatoriasGrimmett–Stirzaker, caps. 1 y 2\nP-02Variables aleatorias discretasGrimmett–Stirzaker, cap. 3"
+    "text": "Mi formación en probabilidad viene del curso Métodos Estadísticos de Física Experimental y de lo que suele verse en un curso usual de Mecánica Estadística, los dos del Departamento de Física. En ambos el enfoque es físico: consiste sobre todo en saber plantear y resolver los problemas de esas áreas. Me falta la parte formal de la teoría.\nPor eso primero paso por la teoría de la medida (el eje M), y después la uso para construir la probabilidad de manera rigurosa. Además, para recuperar un poco la intuición probabilística, desgastada con el paso del tiempo, la idea es hacer problemas y ejemplos del Grimmett y el Feller.\nProbabilidad con teoría de la medida: Le Gall, parte II (caps. 8 a 12).\nPara cotejar: Durrett, Probability: Theory and Examples, caps. 1 a 4.\nProblemas y ejemplos: Grimmett y Stirzaker, Probability and Random Processes (4.ª ed.), y Feller, An Introduction to Probability Theory and Its Applications, vols. I y II."
   },
   {
     "objectID": "p/index.html#horizonte-a-partir-de-marzo-de-2027",
     "href": "p/index.html#horizonte-a-partir-de-marzo-de-2027",
     "title": "Probabilidad",
     "section": "Horizonte · a partir de marzo de 2027",
-    "text": "Horizonte · a partir de marzo de 2027\nSin orden fijo: lo ordeno en marzo, con Análisis Real en curso.\n\nP-03 Variables aleatorias continuas · Grimmett–Stirzaker, cap. 4\nP-04 Funciones generatrices y características · Grimmett–Stirzaker, cap. 5\nP-05 Convergencia de variables aleatorias · Grimmett–Stirzaker, cap. 7\nP-06 Fundamentos de la probabilidad con medida · Le Gall, cap. 8\nP-07 Independencia · Le Gall, cap. 9\nP-08 Convergencia: leyes de grandes números y TCL · Le Gall, cap. 10\nP-09 Esperanza condicional · Le Gall, cap. 11"
-  },
-  {
-    "objectID": "p/index.html#guía-de-ejercicios",
-    "href": "p/index.html#guía-de-ejercicios",
-    "title": "Probabilidad",
-    "section": "Guía de ejercicios",
-    "text": "Guía de ejercicios\nLos enunciados de todas las unidades de probabilidad, en el orden de los tableros.\nLa guía con los enunciados completos se comparte aparte."
+    "text": "Horizonte · a partir de marzo de 2027\n\nP-01 Espacios de probabilidad, variables aleatorias y sus leyes · Le Gall, §8.1\nP-02 Momentos, función característica y transformadas · Le Gall, §8.2\nP-03 Independencia · Le Gall, cap. 9\nP-04 Modos de convergencia y ley fuerte de los grandes números · Le Gall, §10.1–10.2\nP-05 Convergencia en distribución y teorema central del límite · Le Gall, §10.3–10.4\nP-06 Esperanza condicional · Le Gall, cap. 11\nP-07 Martingalas · Le Gall, cap. 12"
   },
   {
     "objectID": "l/index.html",
@@ -60,7 +46,7 @@
     "href": "l/index.html#horizonte-a-partir-de-marzo-de-2027",
     "title": "Lecturas",
     "section": "Horizonte · a partir de marzo de 2027",
-    "text": "Horizonte · a partir de marzo de 2027\nSin orden fijo: lo ordeno en marzo, con Análisis Real en curso.\n\nL-03 Baricentros · Sturm (2003), §4\nL-04 Medias convexas · Sturm (2003), §7\nL-05 Medias intrínsecas y extrínsecas en variedades · Bhattacharya–Patrangenaru I, §1–2\nL-06 Teoremas límite para conjuntos de medias de Fréchet · Evans–Jaffe, intro, §2 y §4\nL-07 El TCL para medias en variedades · Bhattacharya–Patrangenaru II, §2.1"
+    "text": "Horizonte · a partir de marzo de 2027\n\nL-03 Baricentros · Sturm (2003), §4\nL-04 Medias convexas · Sturm (2003), §7\nL-05 Medias intrínsecas y extrínsecas en variedades · Bhattacharya–Patrangenaru I, §1–2\nL-06 Teoremas límite para conjuntos de medias de Fréchet · Evans–Jaffe, intro, §2 y §4\nL-07 El TCL para medias en variedades · Bhattacharya–Patrangenaru II, §2.1"
   },
   {
     "objectID": "l/index.html#guía-de-ejercicios",
@@ -88,7 +74,7 @@
     "href": "g/index.html#horizonte-a-partir-de-marzo-de-2027",
     "title": "Geometría métrica",
     "section": "Horizonte · a partir de marzo de 2027",
-    "text": "Horizonte · a partir de marzo de 2027\nSin orden fijo: lo ordeno en marzo, con Análisis Real en curso.\n\nG-03 Construcciones: pegados, cocientes, productos · Burago–Burago–Ivanov, cap. 3\nG-04 Curvatura no positiva: espacios CAT(0) · Bridson–Haefliger II.1–II.2 o Burago–Burago–Ivanov, cap. 9\nG-05 Centros de masa en curvatura no positiva · Jost, §3.2"
+    "text": "Horizonte · a partir de marzo de 2027\n\nG-03 Construcciones: pegados, cocientes, productos · Burago–Burago–Ivanov, cap. 3\nG-04 Curvatura no positiva: espacios CAT(0) · Bridson–Haefliger II.1–II.2 o Burago–Burago–Ivanov, cap. 9\nG-05 Centros de masa en curvatura no positiva · Jost, §3.2"
   },
   {
     "objectID": "g/index.html#guía-de-ejercicios",
@@ -116,7 +102,7 @@
     "href": "biblioteca/index.html#probabilidad",
     "title": "Biblioteca",
     "section": "Probabilidad",
-    "text": "Probabilidad\n\nGrimmett y Stirzaker, Probability and Random Processes, 4.ª ed. Oxford, 2020. Texto principal del primer curso.\nLe Gall, el mismo de Medida, parte II (caps. 8 a 11): probabilidad con teoría de la medida.\nDurrett, Probability: Theory and Examples, 5.ª ed. Cambridge, 2019. Para cotejar.\nFeller, An Introduction to Probability Theory and Its Applications, vols. I y II. Wiley. De consulta."
+    "text": "Probabilidad\n\nLe Gall, el mismo de Medida, parte II (caps. 8 a 12). Texto principal.\nDurrett, Probability: Theory and Examples, 5.ª ed. Cambridge, 2019. De consulta.\nDudley, Real Analysis and Probability. Cambridge, 2002. De consulta.\nGrimmett y Stirzaker, Probability and Random Processes, 4.ª ed. Oxford, 2020. Problemas y ejemplos.\nFeller, An Introduction to Probability Theory and Its Applications, vols. I y II. Wiley. Problemas y ejemplos."
   },
   {
     "objectID": "biblioteca/index.html#geometría-métrica",
@@ -186,7 +172,7 @@
     "href": "m/index.html#horizonte-a-partir-de-marzo-de-2027",
     "title": "Medida",
     "section": "Horizonte · a partir de marzo de 2027",
-    "text": "Horizonte · a partir de marzo de 2027\nSin orden fijo: lo ordeno en marzo, con Análisis Real en curso.\n\nM-04 Espacios Lp · Le Gall, cap. 4\nM-05 Medidas producto y Fubini · Le Gall, cap. 5\nM-06 Medidas con signo y Radon–Nikodym · Le Gall, cap. 6\nM-07 Cambio de variables en ℝd · Le Gall, cap. 7"
+    "text": "Horizonte · a partir de marzo de 2027\n\nM-04 Espacios Lp · Le Gall, cap. 4\nM-05 Medidas producto y Fubini · Le Gall, cap. 5\nM-06 Medidas con signo y Radon–Nikodym · Le Gall, cap. 6\nM-07 Cambio de variables en ℝd · Le Gall, cap. 7"
   },
   {
     "objectID": "m/index.html#guía-de-ejercicios",
