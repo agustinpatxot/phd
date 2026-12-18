@@ -77,6 +77,49 @@ ul.task-list li input[type="checkbox"] {
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Instrument+Serif:ital@0;1&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;display=swap" rel="stylesheet">
 <meta name="robots" content="noindex, nofollow">
 
+  <script>window.backupDefine = window.define; window.define = undefined;</script><script src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
+  <script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+  </script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.css">
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -162,7 +205,12 @@ ul.task-list li input[type="checkbox"] {
 
 
 
-<p>Espacios de longitud, geodésicas y curvatura no positiva, que es donde viven las medias de Fréchet y donde se sabe más de ellas. En un espacio CAT(0) el baricentro es único; en curvatura positiva, como en el círculo de la portada, deja de serlo.</p>
+<p>La geometría métrica trabaja con espacios donde lo único que hay es una distancia. Con eso ya se puede hablar de la longitud de una curva, de geodésicas y hasta de curvatura, sin coordenadas y sin derivar nada. Burago, Burago e Ivanov lo explican en el prefacio de su libro (p.&nbsp;ix) a través de la siguiente comparación. Una función es convexa si <span class="math inline">f''\ge 0</span>, pero esa definición ya supone que <span class="math inline">f</span> es derivable y, por ejemplo, deja afuera a la función <span class="math inline">|x|</span>. También se puede pedir que el segmento que une dos puntos cualesquiera del gráfico quede por encima del gráfico, y para eso no hacen falta derivadas. Con la curvatura pasa algo parecido: se la puede caracterizar a través de una desigualdad entre las distancias de unos pocos puntos, dándole sentido en espacios que no son variedades suaves, como un árbol o un grafo.</p>
+<p>Para el proyecto importan los promedios. En <span class="math inline">\mathbb R^d</span>, el promedio de <span class="math inline">y_1,\dots,y_n</span> es el punto que minimiza</p>
+<p><span class="math display">
+x \longmapsto \frac1n\sum_{i=1}^n d(x,y_i)^2 ,
+</span></p>
+<p>y para escribir esa función alcanza con la distancia. En un espacio métrico cualquiera, el minimizador se llama media de Fréchet de la muestra, y es el baricentro empírico del <a href="../index.html#resumen">resumen</a>. Que haya uno solo depende de la curvatura del espacio. En un espacio completo de curvatura no positiva, por ejemplo, hay exactamente uno. En la esfera, que tiene curvatura positiva, si se toman dos polos opuestos con el mismo peso, todo punto del ecuador minimiza, y el conjunto de medias de Fréchet es el ecuador entero. Los dos casos se pueden mover a mano en las simulaciones del <a href="../simulaciones.html#arbol">árbol</a> y de la <a href="../simulaciones.html#esfera">esfera</a>.</p>
 <p><strong>Texto principal:</strong> Burago, Burago e Ivanov, <em>A Course in Metric Geometry</em>, caps. 1 a 3.<br>
 <strong>Curvatura no positiva:</strong> Bridson–Haefliger (II.1 y II.2), o el cap. 9 de Burago–Burago–Ivanov.<br>
 <strong>Centros de masa:</strong> Jost, <em>Nonpositive Curvature</em>, §3.2.</p>
